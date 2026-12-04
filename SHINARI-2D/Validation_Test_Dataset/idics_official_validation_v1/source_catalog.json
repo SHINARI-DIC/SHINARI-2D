@@ -1,0 +1,3113 @@
+{
+  "schema": "shinari/idics-official-source-catalog/3",
+  "suite_id": "idics_official_validation_v1",
+  "expected_set_count": 25,
+  "expected_challenge_counts": {
+    "1.0": 19,
+    "2.0": 6
+  },
+  "official_sources": {
+    "index_url": "https://idics.org/challenge/",
+    "challenge_1_0": {
+      "folder_id": "1tNUKPJ7UJOm23JhERtkrIy5gSBiwV3Dj",
+      "folder_url": "https://drive.google.com/drive/folders/1tNUKPJ7UJOm23JhERtkrIy5gSBiwV3Dj",
+      "listing_evidence_sha256": "de951d70664ded8737cc1470fbdde6c01dfb5f7aba15fb6af108845db94b2e2f"
+    },
+    "challenge_2_0": {
+      "folder_id": "1ASWZZZjV1SPnjiFncb5ofOtfrrRfFhSw",
+      "folder_url": "https://drive.google.com/drive/folders/1ASWZZZjV1SPnjiFncb5ofOtfrrRfFhSw",
+      "listing_evidence_sha256": "5ccbf8c10b83b2b8cf697d34df49d149ae097c3e7248bdb92f50480fd4694ca0"
+    }
+  },
+  "redistribution_policy": "Catalog metadata and hashes only. Official archives, images, truth data, and extracted files are local-only and must not be committed or redistributed.",
+  "pixel_hash_contract": "SHA-256 of the decoded NumPy array in contiguous C order; decoded shape and dtype are verified separately.",
+  "auxiliary_truth_assets": [
+    {
+      "asset_id": "challenge1_set_descriptions",
+      "purpose": "Sample14 Euler-corrected commanded displacement and strain truth",
+      "storage": "standalone_file",
+      "official_drive_file_id": "1vEFb6IbAhsq80PB0gbba3ozD6263aEv8",
+      "official_download_url": "https://drive.google.com/uc?id=1vEFb6IbAhsq80PB0gbba3ozD6263aEv8",
+      "relative_path": "challenge_1/2D Challenge 1.0 set descriptions.xlsx",
+      "bytes": 320058,
+      "sha256": "9be065629b91ace879141f1fef021f7baada141634228180fd3aeb8b1b52552c"
+    },
+    {
+      "asset_id": "challenge1_sample14_commanded",
+      "purpose": "high-precision Sample14 commanded MATLAB truth",
+      "storage": "zip_member",
+      "official_drive_file_id": "1347IO2DzmFnTaBhpN-z3-AL4WiQVc4ot",
+      "official_download_url": "https://drive.google.com/uc?id=1347IO2DzmFnTaBhpN-z3-AL4WiQVc4ot",
+      "source_archive_relative_path": "challenge_1/2D-DIC-Challenge-Matlab-Analysis.zip",
+      "source_archive_bytes": 2770131,
+      "source_archive_sha256": "06b53d86e11379a4d0b7d994e55bcbe39b61fcdf52b78fc90fef7afb4041f261",
+      "member_path": "Sample14/Sample14Commanded.mat",
+      "member_bytes": 26473,
+      "member_sha256": "8e0b34833abcb091e411bf4280a826f39e269428d7bb85c267691cb7a89e9449"
+    },
+    {
+      "asset_id": "challenge1_sample15_commanded_line_cut",
+      "purpose": "Sample15 commanded displacement line-cut truth",
+      "storage": "zip_member",
+      "official_drive_file_id": "1atXVEI7cx6MlwXexrZn7MohbY_RP0mHF",
+      "official_download_url": "https://drive.google.com/uc?id=1atXVEI7cx6MlwXexrZn7MohbY_RP0mHF",
+      "source_archive_relative_path": "challenge_1/Sample15.zip",
+      "source_archive_bytes": 14808750,
+      "source_archive_sha256": "e4722963075c90fbf69df7658fc80760f34482f1c5ea223bfa571d21198eb1ff",
+      "member_path": "CommandedDisplacementLineCut.xlsx",
+      "member_bytes": 74664,
+      "member_sha256": "d658721ebb94a615d63f8b1d5556868e6edb33baaa14d99d720192144adf77fd"
+    },
+    {
+      "asset_id": "challenge1_sample16_stage_positions",
+      "purpose": "Sample16 commanded stage-position truth",
+      "storage": "zip_member",
+      "official_drive_file_id": "1Sc0pPlU24UUBnOXx2esNp5U0gN2QPRP1",
+      "official_download_url": "https://drive.google.com/uc?id=1Sc0pPlU24UUBnOXx2esNp5U0gN2QPRP1",
+      "source_archive_relative_path": "challenge_1/Sample16.zip",
+      "source_archive_bytes": 1404635,
+      "source_archive_sha256": "55b1c75d254367054fdbb3c5159886688358ddf7593416dc7dcc0642b9fe3a54",
+      "member_path": "Sample16/Stage position information.xlsx",
+      "member_bytes": 9651,
+      "member_sha256": "bf666348e70c456cb8d36add83e73c822155ad7115fb2a8d077cab4b71454583"
+    }
+  ],
+  "assets": [
+    {
+      "set_id": "challenge_1_0_sample1",
+      "challenge": "1.0",
+      "official_drive_file_id": "1UUL4-mzJhp0Ffl1E0e6gcbXdGSP_VXUh",
+      "official_download_url": "https://drive.google.com/uc?id=1UUL4-mzJhp0Ffl1E0e6gcbXdGSP_VXUh",
+      "relative_archive_path": "challenge_1/Sample1.zip",
+      "archive_name": "Sample1.zip",
+      "archive_bytes": 4899697,
+      "archive_sha256": "b439db10a4b03ec34eae7482a4844b7ab603131f0863e366929ad5f3a8911c45",
+      "member_count": 21,
+      "tiff_count": 21,
+      "members": [
+        {
+          "path": "trxy_s2_04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d1f68f3a740f207d407504301bbbf0e97b0f586e18feb52b1d16f7298f09da93"
+        },
+        {
+          "path": "trxy_s2_05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e03694733f9f1e2b44e909953eae6c7b52f46ffcdb0230aa9ac31c63d2f42b91"
+        },
+        {
+          "path": "trxy_s2_06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "78a3267dbd1308782c94fad37d90ab5bbf1f0ab63701fbdeb40e9a07b1c48a91"
+        },
+        {
+          "path": "trxy_s2_07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "765185fe41626e7ce98cc882c9b5a36ca69089b60015482f2aa4f7fce7f7ea6e"
+        },
+        {
+          "path": "trxy_s2_08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ee9b2cb0037fce118abb351c713c3003b73bc1d6e4d98633fbc78e73c25d2c06"
+        },
+        {
+          "path": "trxy_s2_09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f14ce9f6280243599c62a7e14d0fb8656d9fe9182865490d057c4203174341f3"
+        },
+        {
+          "path": "trxy_s2_10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d3910045c1196b9c20c61d4b680034e878606e14b38b9ecb366e731ffb95b16e"
+        },
+        {
+          "path": "trxy_s2_11.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1ba70a45ead083320e86c1bd9c353c0c6dd42fe3553da292137494e75b7e5243"
+        },
+        {
+          "path": "trxy_s2_12.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "c549d5d91559e4939200ed0c403cde4111f526ae74e5289493666bf028e2e6a9"
+        },
+        {
+          "path": "trxy_s2_13.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f41348719b6ca7f88c46fd26ead09648e9aba45e5d67aa403d894c7b6fb9a32c"
+        },
+        {
+          "path": "trxy_s2_14.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "773a7a6c7165f44d0a195666472ec42bc4b9ca1ba8be4fd9b2bec615a7ad0c88"
+        },
+        {
+          "path": "trxy_s2_15.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a07ab298f884d5dfb25f9f790be5534047a6b308816f589b0b79581d26767695"
+        },
+        {
+          "path": "trxy_s2_16.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b022b5fdef16311b54875c5670aa5898608f1126365b3a3181fe1d9ef0eac01b"
+        },
+        {
+          "path": "trxy_s2_17.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1b2d01b21a4c755b9d244e606ce381383d4c1fb258b1ca967d3a9634d333d962"
+        },
+        {
+          "path": "trxy_s2_18.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e43efcb93e366684582abb7ba71b5646fae69e0eff397dcfeef1556bf5141906"
+        },
+        {
+          "path": "trxy_s2_19.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5cbce9d3cfe477598d4f718e2fabc27b17ab33106efa872a1a0db50c5378cb03"
+        },
+        {
+          "path": "trxy_s2_20.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "7d0f303eb54a0580009418a39c49f97a5e1d0e086551cddfb81e6c62180a00a6"
+        },
+        {
+          "path": "trxy_s2_00.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e3b72b20b5f98b97193867a86b27d810faac570244c80f61d119f7b512d82ef3"
+        },
+        {
+          "path": "trxy_s2_01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b15381ebdb9c335ccfb176deb83ebb5f28d77000b3f5619861bc16206f87d731"
+        },
+        {
+          "path": "trxy_s2_02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4c4cbdd4a4905583d8d4e100e0b276f898d5e3cb5005ac7096df9d8cc6cb50a3"
+        },
+        {
+          "path": "trxy_s2_03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "04af1472ae8a35d3b533dd78fbe0d61699f16e537c13a91c04b46bb3b936d9f0"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample2",
+      "challenge": "1.0",
+      "official_drive_file_id": "1Ri_VyujPXYgfNoiIBD13xfPrN09Eu0pz",
+      "official_download_url": "https://drive.google.com/uc?id=1Ri_VyujPXYgfNoiIBD13xfPrN09Eu0pz",
+      "relative_archive_path": "challenge_1/Sample2.zip",
+      "archive_name": "Sample2.zip",
+      "archive_bytes": 3798589,
+      "archive_sha256": "cfed1ec647ea127d8834e97300fd67a29b78a8051aa74f9f2db31bedd2ba6854",
+      "member_count": 21,
+      "tiff_count": 21,
+      "members": [
+        {
+          "path": "trs2_b8_00.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "138ed0dc260421768fa4e36615b07de73e15b567fd3337d2111472139a8e6103"
+        },
+        {
+          "path": "trs2_b8_01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3cf7a3137f6ebcb0c284efe90021b22983275159c4719cbe8061067cf926e1b8"
+        },
+        {
+          "path": "trs2_b8_02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "50cf7aa704ea59539a75696a75db71f56925cfbe5d22e303bfe8be976349e574"
+        },
+        {
+          "path": "trs2_b8_03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "996b3d0b2cfb6dd4941ac8305bb6874676a740722d2cc43bbcd841b19cb5b9d5"
+        },
+        {
+          "path": "trs2_b8_04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "36e6813eb803cb5dd62567a264ecd22fd677ec43f73a0585705a35d502ab09de"
+        },
+        {
+          "path": "trs2_b8_05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b42f2cd51269fc0f775faa8d1ce5b538cff792974596c9e2bc71bcbd94279641"
+        },
+        {
+          "path": "trs2_b8_06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "abd92428f615d3d6c09ea0211cc5da641cf60b1464a361f3abba16e604059119"
+        },
+        {
+          "path": "trs2_b8_07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1e0a2318e2797c392ce48e88be970a7f8058ecde5dff7fe0ee231592fcb379c2"
+        },
+        {
+          "path": "trs2_b8_08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "7b8bab758bafe83ad87bfc7743cc2504a68c6881c39cea7b10e4d189e926f4b9"
+        },
+        {
+          "path": "trs2_b8_09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "85cde968c9d8c67b874881ccd27dc0caeba3b4ab1d0d51822116eb418ca2e982"
+        },
+        {
+          "path": "trs2_b8_10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ab4f5c9c9404e77a8638d7eefd12cc636112abf3deb259008da556f32ee8a4ef"
+        },
+        {
+          "path": "trs2_b8_11.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "edc013c331978e1806953aa908c2db23386e7623afe3c61ec9b37f1a7f44d445"
+        },
+        {
+          "path": "trs2_b8_12.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "c64003b2988193e97bb783e5921dacbaa008854123789db8db331daf849ee559"
+        },
+        {
+          "path": "trs2_b8_13.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "856bf7c869dc3efd4601f7434efbf8566f2afba45d79fec343d188b5c1147ddb"
+        },
+        {
+          "path": "trs2_b8_14.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "85a7c9bf1630e80d32865d8cef58aaff6294a01ad65ef299570bdbb5838f1f7f"
+        },
+        {
+          "path": "trs2_b8_15.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3c6a1da5816bc8052bf2f86055fe33b27cf324b6df81efaa66b314bf4106be22"
+        },
+        {
+          "path": "trs2_b8_16.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "bbca2d22275b3791efc249df7b0be18d455658b07865b3744e44061e6cdaa0fc"
+        },
+        {
+          "path": "trs2_b8_17.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "eeedc1b212f742eead6130d1e0efc093d9ecdeb413938262f6ad4b7164b8353c"
+        },
+        {
+          "path": "trs2_b8_18.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d6a9ed6a39dc369e1dffa28abf7d2267aafe55c2af75104a7a77f9759ea86775"
+        },
+        {
+          "path": "trs2_b8_19.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f81e56bbd665db8595e8776ed1429da3e69b15c1f32fd3f71d794892af203302"
+        },
+        {
+          "path": "trs2_b8_20.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "58faf3222333fa369d77c41bf322a747e7eb5124a337bfa4eb9d0c6803059026"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample3",
+      "challenge": "1.0",
+      "official_drive_file_id": "15KE1UcxWE7hs_SI-Bjwi0RbM6By6OkXf",
+      "official_download_url": "https://drive.google.com/uc?id=15KE1UcxWE7hs_SI-Bjwi0RbM6By6OkXf",
+      "relative_archive_path": "challenge_1/Sample3.zip",
+      "archive_name": "Sample3.zip",
+      "archive_bytes": 2956685,
+      "archive_sha256": "e6ad777082d05d9b0b390d05df0d343b5b9ac8785eb695de31d128fad943c5a3",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "Sample3-010 X1.00 Y1.00 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "02d4263c31d91ff7be57d0a8ff83bbc5fa8afeb20729ba0335b5a30afba9d982"
+        },
+        {
+          "path": "Sample3 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b7e7135ac84240ffc2b248acc6c28aa842143854ffc312c82bbc08f0b543b0aa"
+        },
+        {
+          "path": "Sample3-000 X0.00 Y0.00 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "19d51f81db6142f72d0fe22418e8351d2822c784c512cae69ecebd299970c825"
+        },
+        {
+          "path": "Sample3-001 X0.10 Y0.10 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cfc199894987c53dde28a25b781e62695af0705e5603afad04fda5aa8c6f695f"
+        },
+        {
+          "path": "Sample3-002 X0.20 Y0.20 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "590ba0afb8c77f2e7d06b3aa6e04c7ac5d416b170df46cec1de4eaf5556f8581"
+        },
+        {
+          "path": "Sample3-003 X0.30 Y0.30 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "9014eef7b3303567b1916a85b9112ee63add26a4e3a0141959f5ea4b81dd8a66"
+        },
+        {
+          "path": "Sample3-004 X0.40 Y0.40 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "9a5445f68aadfc35af243d5472127e0c1a087eeb9ce94ae4db812a018889f77c"
+        },
+        {
+          "path": "Sample3-005 X0.50 Y0.50 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ef4eea5ab408cacee366d192c536dfdcb3afc0e939fb9b318431623989842082"
+        },
+        {
+          "path": "Sample3-006 X0.60 Y0.60 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ec7d7497b04f12f641dc54bb51aa1da5a0b3d8fac672ff723d0c91d0ae4632e4"
+        },
+        {
+          "path": "Sample3-007 X0.70 Y0.70 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "7b1e9d4260b0bbd3e83490e86851d6d5472cb4c1ff322f61d8912c5827d7d97f"
+        },
+        {
+          "path": "Sample3-008 X0.80 Y0.80 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cd7be13238487e707cc2713699a55717673a4c725d8c51bfdc14fb10494eb3b0"
+        },
+        {
+          "path": "Sample3-009 X0.90 Y0.90 N2 C0 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8445557b06413ba903aba3a7f339b71dcd05dba4be110270dac22465950c803b"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample3b",
+      "challenge": "1.0",
+      "official_drive_file_id": "1JpQ7ZUZeFCCUNf-qW1-iz8L8JUOJKDnQ",
+      "official_download_url": "https://drive.google.com/uc?id=1JpQ7ZUZeFCCUNf-qW1-iz8L8JUOJKDnQ",
+      "relative_archive_path": "challenge_1/Sample3b.zip",
+      "archive_name": "Sample3b.zip",
+      "archive_bytes": 1715119,
+      "archive_sha256": "ef2c72f4cd4f88691e0c16a72fb4a87eb32a88c8256bb744dffbc084d1804d7c",
+      "member_count": 7,
+      "tiff_count": 7,
+      "members": [
+        {
+          "path": "Sample3b/Sample3 Half005.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "29e5090bbf6c5a637ae1ebfe9b108a5fc58628d5dc4318664125d71d90a90388"
+        },
+        {
+          "path": "Sample3b/Sample3 Half01 02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3e1453db8f0f6a04ba41651df7fde8438e7ace0e0a0df1e9092f5301cecd52af"
+        },
+        {
+          "path": "Sample3b/Sample3 Half01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "90ad971bdcc8bab54749ff5faa419107976b442bee51c1a82ebdf2ea327ae431"
+        },
+        {
+          "path": "Sample3b/Sample3 Half02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8a124e2c483af1e98cd17eac1335ebbaf801a225d432613f28ee07479c88455f"
+        },
+        {
+          "path": "Sample3b/Sample3 Half025.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1676f432f10c0cdc8f2f0e0cc4503115116448392fa12ce1aac4c81f7bf9ccce"
+        },
+        {
+          "path": "Sample3b/Sample3 Half05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cfd6a0753965fefadf0f3f33ace94e93f152259f2f1deecd54c428d809263cba"
+        },
+        {
+          "path": "Sample3b/Sample3 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b7e7135ac84240ffc2b248acc6c28aa842143854ffc312c82bbc08f0b543b0aa"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample4",
+      "challenge": "1.0",
+      "official_drive_file_id": "1X3i6mjNqTPvtpdnoqLNsEbS5_u2K6d44",
+      "official_download_url": "https://drive.google.com/uc?id=1X3i6mjNqTPvtpdnoqLNsEbS5_u2K6d44",
+      "relative_archive_path": "challenge_1/Sample4.zip",
+      "archive_name": "Sample4.zip",
+      "archive_bytes": 1706115,
+      "archive_sha256": "d2f1df00b7c563fe01bc5cf15a7feee4d54c57088aada3a59aa4330b34aa593d",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "Sample 4 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "fcf730b2112242dfa5e87ed0b3e1fb58dd243c70e55f674f5a8c1cb80fe67b32"
+        },
+        {
+          "path": "Sample4-000 X0.00 Y0.00 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "84511eb84b8704ea5ef86c5e760a1e4ea4a04425b05383bb0427cd675e8e3de5"
+        },
+        {
+          "path": "Sample4-001 X0.10 Y0.10 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5850b64d520f38f2d5f5161570739a3f6dec9dc11b97f4d73f62adda26769582"
+        },
+        {
+          "path": "Sample4-002 X0.20 Y0.20 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "52ec1bb8af87bf1484229bca0655fac13efb0a1861bd507358aa28ae66f6c257"
+        },
+        {
+          "path": "Sample4-003 X0.30 Y0.30 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e9da307c56bffffd722a74217a20d732922e4cc5f6c2524c30833496b07b316a"
+        },
+        {
+          "path": "Sample4-004 X0.40 Y0.40 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d63b2b9a969e21f19c6539228bacb38e54dca90576c9fe85de7ec553cd935660"
+        },
+        {
+          "path": "Sample4-005 X0.50 Y0.50 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ced2a47951c3c297e9907bb9d99c68773ec25f0efd9b502f66c53313b94b354b"
+        },
+        {
+          "path": "Sample4-006 X0.60 Y0.60 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "54393708543a38b2ee6337206f2c65dd859a5a06f9e8bfb9cd9564c18bcc37e2"
+        },
+        {
+          "path": "Sample4-007 X0.70 Y0.70 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "697db19f61c97bac4b4b7a5d0c674fd54f1f0c9d3edbc9c1a1fa06a625d20911"
+        },
+        {
+          "path": "Sample4-008 X0.80 Y0.80 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0700731bb9c0855dabbe125b745e01e281f59044ae6a9ce767c3b0ee71156029"
+        },
+        {
+          "path": "Sample4-009 X0.90 Y0.90 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "09926d799f98054d371989e5025a7368cfd25c76eab82f1448209a1b9569ea46"
+        },
+        {
+          "path": "Sample4-010 X1.00 Y1.00 N8 C50 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "edafb320760bb1fdf67e8cb39f6c8776cfaa582f3f43b422dcd44e452817a9f3"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample5",
+      "challenge": "1.0",
+      "official_drive_file_id": "1scWn-WSm2RdVW1Y2wNsXOgeDhLLMs7ax",
+      "official_download_url": "https://drive.google.com/uc?id=1scWn-WSm2RdVW1Y2wNsXOgeDhLLMs7ax",
+      "relative_archive_path": "challenge_1/Sample5.zip",
+      "archive_name": "Sample5.zip",
+      "archive_bytes": 2422537,
+      "archive_sha256": "0b1b87204f14c56ae0900f0f846a0e067b14ab411c53ab0e413b49caf268a2ef",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "Sample5-008 X0.80 Y0.80 N2 C75 R25.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5674bcefd5692a2ec0d5183066231046e39602915b9f875a9d45e91b3f4173ab"
+        },
+        {
+          "path": "Sample5-009 X0.90 Y0.90 N2 C100 R10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1fe5b162b8cd77e7fcba1fe2000d55b17040ad6213047bb406417fcdb4be69ef"
+        },
+        {
+          "path": "Sample5-010 X1.00 Y1.00 N2 C200 R5.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "97594e2f2c98e9617968ebf805893ce1b6bc30a122eee04dc459fd311ba78c6e"
+        },
+        {
+          "path": "Sample5 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "471759bf9ca508deb1f19a25d84f4f553b1db4cf6aa02bc216904d887a8c465d"
+        },
+        {
+          "path": "Sample5-000 X0.00 Y0.00 N2 C75 R10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "394e0110ff3161493ecb17599129e771615319c6a92c761bf919a6901f809470"
+        },
+        {
+          "path": "Sample5-001 X0.10 Y0.10 N2 C100 R20.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "9cd1538530b0840bb20ac000221ed1ece2d543458f0fd1fc3279560c2d7f424b"
+        },
+        {
+          "path": "Sample5-002 X0.20 Y0.20 N2 C50 R50.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ba7c4df3e24ed172f00bbf56b67133c2339e88cd529bdbee82b129fe6ea88bfd"
+        },
+        {
+          "path": "Sample5-003 X0.30 Y0.30 N2 C150 R10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "342e714f274beb604d18a38d0f6124b9ac9e5f9ab17efa21509d47644ee96951"
+        },
+        {
+          "path": "Sample5-004 X0.40 Y0.40 N2 C75 R50.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "caec70b6efcd370d59b2777547e23f393ea460dbe58fc59a8c98952c4da9feb7"
+        },
+        {
+          "path": "Sample5-005 X0.50 Y0.50 N2 C150 R10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6f2848e13bba4f2e6250551140caac684313f0a521e0ccceb8b43e656f265464"
+        },
+        {
+          "path": "Sample5-006 X0.60 Y0.60 N2 C200 R0.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4d593fe122efecdaad024faf316dc71e0354ead42e396244c75d51cea743914c"
+        },
+        {
+          "path": "Sample5-007 X0.70 Y0.70 N2 C50 R25.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b604030edc3892628af639fa6ff8b4956761582b6d1503bc273b22fe5960010b"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample6",
+      "challenge": "1.0",
+      "official_drive_file_id": "1dGME-Pu8hbzBJ5hpR8lowW2VElw3KHtt",
+      "official_download_url": "https://drive.google.com/uc?id=1dGME-Pu8hbzBJ5hpR8lowW2VElw3KHtt",
+      "relative_archive_path": "challenge_1/Sample6.zip",
+      "archive_name": "Sample6.zip",
+      "archive_bytes": 1417141,
+      "archive_sha256": "20ea1e2e443a006e02cb76c53aa5f07e5180d578e964bfb6935511f8517da8ca",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "Sample 6 Reference Image.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "68e496bed86518b80526d7863a347a2952a459b2becbd10e16e97f46eca336cf"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y00 X00.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "54390a5f981b9f166bee54f0256669a666111f28b4b7ef916993f5a3929a3009"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y01 X01.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d96f9a41827fdbb182a343015bc57504a1f2533a055f025c6aced1b59adabff3"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y02 X02.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "be881f7c077620b6de98639464bde7747dcf7a70cf0121d74724b7bf710593a1"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y03 X03.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "df3c739b1194e917eee29041b1c7aa762caaf645acfbbc35df9db9a1c4217c9d"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y04 X04.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6b6fe1a362d48d5470a384f3a94197f4b88f2cce054c7e411a803025d4261c34"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y05 X05.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "22667db0035994dee23714f191c1ef2b24c97b853d7d05cdfce85f70a567545d"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y06 X06.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "fd89fd34bba53794a47370e75a30a293318e34a08b9c99ccf9a76e2a39d1c852"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y07 X07.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "08138076978999536dd1ce8e9126b1c307b3b41211d3ec3a4586442b8e13265a"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y08 X08.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0610d9d36092930ecb45c0756095f42661984f15adcff7616afa2c50a0fd7ca4"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y09 X09.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "9adc6213ef8926a3ac90da72580ad7251cde69219c2eee2698ac62c14704899b"
+        },
+        {
+          "path": "Sample6-Pro Dot G0_Y10 X10.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e8bb89bbb6992eda61500fd0df3c8f2a5e6c55b87449bf64b809ac85dd88fcc5"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample7",
+      "challenge": "1.0",
+      "official_drive_file_id": "1bLYMspa8_kVf-992TCYo7zVakCSp5G9h",
+      "official_download_url": "https://drive.google.com/uc?id=1bLYMspa8_kVf-992TCYo7zVakCSp5G9h",
+      "relative_archive_path": "challenge_1/Sample7.zip",
+      "archive_name": "Sample7.zip",
+      "archive_bytes": 1408518,
+      "archive_sha256": "305adc8af49a42def09dfe47ec63735596b7ba666d5301747a3f25adf680d080",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "Sample7-LCG24-Y03 X03.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "69b35b99f3f3e53aa377f9c0a867d2339c187ee6d7dbe018ecff907ec080ab1a"
+        },
+        {
+          "path": "Sample7-LCG24-Y04 X04.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "296e87236192d2c46de294c1677a6be423e55bf3fb01654d0200e410fc433d21"
+        },
+        {
+          "path": "Sample7-LCG24-Y05 X05.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "11d70820b4041e4240a7f3c9773ee26e4d5b42288ee7bd5e5f8363b8eb12db7b"
+        },
+        {
+          "path": "Sample7-LCG24-Y06 X06.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2796848dc28d68a91c0cd2c6dae31404e221b71938a407b7823d28c102735119"
+        },
+        {
+          "path": "Sample7-LCG24-Y07 X07.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "fd73bb1fe46bbc9c8ff237ef4a0765d8c2b7102506bb604d67f05c3ef1cb7cf9"
+        },
+        {
+          "path": "Sample7-LCG24-Y08 X08.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "187f4c2dc606c842037126ff2a1e37c209a14b1adbcf44fa25e1db0aebe6f628"
+        },
+        {
+          "path": "Sample7-LCG24-Y09 X09.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "390b1d14ce116edb3c39d3d2faa365accb55c7b8db01490025f6a934697ffdf0"
+        },
+        {
+          "path": "Sample7-LCG24-Y10 X10.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "222e26ef7de1409d6e7a60a9120407d2d9faadd1cb39136c38bf83729b59f1bb"
+        },
+        {
+          "path": "Sample7-Reference Image.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4d681219e8719f0c048655f46ed82250bc9bf73549427e1d907d1aba4576e600"
+        },
+        {
+          "path": "Sample7-LCG24-Y00 X00.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "39b69634b941b3ec1c6adfe20cf897f86531dc1f91698699038aafb61fb09f3d"
+        },
+        {
+          "path": "Sample7-LCG24-Y01 X01.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "264990a9bae359488d7f861d6df7b05191f3a607b87359615dd1051a158374d2"
+        },
+        {
+          "path": "Sample7-LCG24-Y02 X02.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "7d9e5d72ceee8ad2329fd009c606f3ee9d47c7bfa4f6ceff2a9925263635ea32"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample8",
+      "challenge": "1.0",
+      "official_drive_file_id": "1X4j6MipjF_6T_isbC9Di_xqo6qZpkr4p",
+      "official_download_url": "https://drive.google.com/uc?id=1X4j6MipjF_6T_isbC9Di_xqo6qZpkr4p",
+      "relative_archive_path": "challenge_1/Sample8.zip",
+      "archive_name": "Sample8.zip",
+      "archive_bytes": 2412252,
+      "archive_sha256": "1db5daf506ded244571cd97d3a629cfed10316639bc9a926e629ade23b259104",
+      "member_count": 12,
+      "tiff_count": 11,
+      "members": [
+        {
+          "path": "Rot_s1/",
+          "kind": "directory"
+        },
+        {
+          "path": "Rot_s1/rot_s1_00.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3cfba28c426704f67169af1035509bdd57260d87304ed32b7e661def2e8f206d"
+        },
+        {
+          "path": "Rot_s1/rot_s1_01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "256b8df4e6b05f3e77530e44e08518225902a1c5bd3d800b045187a91f4c6ea7"
+        },
+        {
+          "path": "Rot_s1/rot_s1_02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "164482159b94d2db049f2c37637c3738d9234767eed11d35b062a6b61d5164f4"
+        },
+        {
+          "path": "Rot_s1/rot_s1_03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0b9a5378c1e043189137243b7d6133dc20e01cf29be61df16ba53aecb606ca46"
+        },
+        {
+          "path": "Rot_s1/rot_s1_04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "268b126aa165970177f69fbe3014d75dc73dc7b25af9100f281ecf353428428f"
+        },
+        {
+          "path": "Rot_s1/rot_s1_05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b4143f2f1b0f6d530cc53049236635dbcda51e04b7b7c3629a6c64e42cc340c9"
+        },
+        {
+          "path": "Rot_s1/rot_s1_06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a98cb06f6551dc0703191127b1678012336ee8c3eccd2020e6ab25baf426ab9a"
+        },
+        {
+          "path": "Rot_s1/rot_s1_07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f507cecb112e33ce568634cff12617e24b1edb9e2fdf7f51b07ca98e0a7dcaf8"
+        },
+        {
+          "path": "Rot_s1/rot_s1_08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3c5b3f8215f490e96b03995dc1433775095135aacd71fa6ef9746cc1a577ad18"
+        },
+        {
+          "path": "Rot_s1/rot_s1_09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cbd25dcbd130c44d521f774069c8ce94f50dd8969ed6df21651d0538a921a5fe"
+        },
+        {
+          "path": "Rot_s1/rot_s1_10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "647196cad549a8db7ad1aa1053b3d65036619cad3bd3da66a622c89bc8d18e5c"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample9",
+      "challenge": "1.0",
+      "official_drive_file_id": "1T-c8SrJZntj9AsEqe9gfT8KnP7F9WgT6",
+      "official_download_url": "https://drive.google.com/uc?id=1T-c8SrJZntj9AsEqe9gfT8KnP7F9WgT6",
+      "relative_archive_path": "challenge_1/Sample9.zip",
+      "archive_name": "Sample9.zip",
+      "archive_bytes": 2495066,
+      "archive_sha256": "11f83ce3158c871b08436d438c30041cdc476f95402490294a78dee22987d32f",
+      "member_count": 11,
+      "tiff_count": 11,
+      "members": [
+        {
+          "path": "Sample9-07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b23ae1357d5f8f03743dc79afb59b2c0625cc05b0255fbfbb67c59387ea2e0b7"
+        },
+        {
+          "path": "Sample9-08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ad643d0782e2267f8f9155c3ae4e3b7abe488bca796ffa519254fc336d4afac3"
+        },
+        {
+          "path": "Sample9-09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a20dae37048d227d962351312fcfb0127a38ba57fe024e02bfee4cad413382bd"
+        },
+        {
+          "path": "Sample9-10.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d4d2caef99ce29b0310fdef4d381a0c7dd670c02f6c487f6ba8fc362b9fa3d68"
+        },
+        {
+          "path": "Sample9 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e3b5ec39a7774b13c54e682fea8f9aea51ebd9d33aa6f8d9c7d3c49437de7563"
+        },
+        {
+          "path": "Sample9-01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "744f2ea06a2e3bf57caaeab3013e7d042aa64167576e381c6e38387acdc34dec"
+        },
+        {
+          "path": "Sample9-02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "966a800625ac600eff1faa0cb77acffbe4350d71ae8da8c584e4e8b5db1e623e"
+        },
+        {
+          "path": "Sample9-03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ba428c5711ec0f7b523ba01e0bb5bd4f5a2b88412a00f3fdcfc430fde3770468"
+        },
+        {
+          "path": "Sample9-04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "09b182cf017899ffd8f09c6ba71f022201ff59dabbe16e71310c8ad6b3636717"
+        },
+        {
+          "path": "Sample9-05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "293cf2a9423335853853e92847657d438c19d51af76cf2626302d2ff1db6c30a"
+        },
+        {
+          "path": "Sample9-06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "635b41bbde7b13a840d66634a39c42b644b94c9b5cba2e87f0ea859e412ec012"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample10",
+      "challenge": "1.0",
+      "official_drive_file_id": "1o5HNEm_lHXsJy-VXk81mSuB9wptT4Fi1",
+      "official_download_url": "https://drive.google.com/uc?id=1o5HNEm_lHXsJy-VXk81mSuB9wptT4Fi1",
+      "relative_archive_path": "challenge_1/Sample10.zip",
+      "archive_name": "Sample10.zip",
+      "archive_bytes": 2423413,
+      "archive_sha256": "bdcd8f9957dd005d894968e85e9878b614ff3839ea5d37c351fddaa69cfe3724",
+      "member_count": 10,
+      "tiff_count": 10,
+      "members": [
+        {
+          "path": "Sample10/aaa_b2_00.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6a34a0ba7c377d20c1294683beab87d2023a7f92351807878aa48f329ef88a59"
+        },
+        {
+          "path": "Sample10/aaa_b2_01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6abfb588a48e0675454fea2cadd2eeaa81509221f24d41a6282413e694d5dc3a"
+        },
+        {
+          "path": "Sample10/aaa_b2_02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "89157917d9318f76e635d5b5ac3717fca19edca78420aeb73de0781f3abb4e75"
+        },
+        {
+          "path": "Sample10/aaa_b2_03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "60124b4886279121acc73dbfec48d0799a2c8526b35a79b0aa336d3110481b77"
+        },
+        {
+          "path": "Sample10/aaa_b2_04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a3ab124d197e781bb39b2b1368b218e2eaa31c660e4bcd2ee9b0865a696b5cbc"
+        },
+        {
+          "path": "Sample10/aaa_b2_05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "42cb4ce759f876770b8b145854c421b7b6f2ab770c999c1c6488c72ea83266b7"
+        },
+        {
+          "path": "Sample10/aaa_b2_06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "c490dac0be3abd42c52235746e5e8d3d153e0f3f0296e213ee102e2c6e9d2200"
+        },
+        {
+          "path": "Sample10/aaa_b2_07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cce31d99555e233e074231eea5d16c51cc61d87559dbd37142700bee44d3264a"
+        },
+        {
+          "path": "Sample10/aaa_b2_08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "18ffcde7719b938560ac3cd0357b0c463a2381c79e129ddf2b3d8c52456021cc"
+        },
+        {
+          "path": "Sample10/aaa_b2_09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "29f5a4076da124abe8d92c99b0e473cf35392f0145bf56e94c4cb24258bd1a9e"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample11",
+      "challenge": "1.0",
+      "official_drive_file_id": "1SsPUj04DCG0OsLPyFc0H-ba7OzBk_26G",
+      "official_download_url": "https://drive.google.com/uc?id=1SsPUj04DCG0OsLPyFc0H-ba7OzBk_26G",
+      "relative_archive_path": "challenge_1/Sample11.zip",
+      "archive_name": "Sample11.zip",
+      "archive_bytes": 1904513,
+      "archive_sha256": "80497b3be42b05b5c5a841edb5dc61287d01d3e877f0c41513a54eef4a319189",
+      "member_count": 10,
+      "tiff_count": 10,
+      "members": [
+        {
+          "path": "Sample11/aab_b2_00.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "7fb946ab1fecc861836fee3b2f357284a4b70dc049d58a00fb62db6abd2111dc"
+        },
+        {
+          "path": "Sample11/aab_b2_01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ab7a80eb6f7fb7be88895d6c3f3c4c1839700233e150aef9851b484db1ccdbbb"
+        },
+        {
+          "path": "Sample11/aab_b2_02.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6e97bc88aab92eaf651a07641bd7b39f7be150feeba5d070cfcbd9ff307d53e5"
+        },
+        {
+          "path": "Sample11/aab_b2_03.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "db69ba4f65c4be87e61aac8e70d2505d4b5b9ec21e50c48c25dcc2e7f87889af"
+        },
+        {
+          "path": "Sample11/aab_b2_04.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cdff34b620dd986c9263672f3c7dae1a22f8e7c9afeac6e0c6d8a5848e186606"
+        },
+        {
+          "path": "Sample11/aab_b2_05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1ae2bcaecee3f2758576be8024a2eac3232afcaedeaa2ebef391615bc8bf2293"
+        },
+        {
+          "path": "Sample11/aab_b2_06.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f784d506a21bda1c6819052acc63fe80576a6c58c6bc6366975c4064a060f196"
+        },
+        {
+          "path": "Sample11/aab_b2_07.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4552a35b0e8e8540698bb3faa0a27ad8b1dd7690bbc0af318d71395256a5cfbe"
+        },
+        {
+          "path": "Sample11/aab_b2_08.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2f8030035990df2c16cfd2a4c5d047803539e7031817361178966094438d9bd6"
+        },
+        {
+          "path": "Sample11/aab_b2_09.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1117caacd13916da1a525d242149b29e4ee4afbe421dae331413c0ba7706af17"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample11b",
+      "challenge": "1.0",
+      "official_drive_file_id": "16Sc4UEKXXF8qfoZh7fab6K2br2SJuqHZ",
+      "official_download_url": "https://drive.google.com/uc?id=16Sc4UEKXXF8qfoZh7fab6K2br2SJuqHZ",
+      "relative_archive_path": "challenge_1/Sample11b.zip",
+      "archive_name": "Sample11b.zip",
+      "archive_bytes": 1374722,
+      "archive_sha256": "76991c179a9155e81af4700439477095a6e64558020fb5fbbdfd60e96df69f52",
+      "member_count": 6,
+      "tiff_count": 6,
+      "members": [
+        {
+          "path": "Sample11b/Sample 11b Tri-0.01.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b3314b8e65ace2c066bbd5e181dba44fd500884d867392b4a15fe8b177499b06"
+        },
+        {
+          "path": "Sample11b/Sample 11b Tri-0.05.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f4f2378107ac3b2c0fd45764242867b9f5a73987ae5c03775bb9498d661a4937"
+        },
+        {
+          "path": "Sample11b/Sample 11b Tri-0.1.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "bc43f39cee653217300e4e435695d74cfce6cc4203b075c5298aa858a6eff312"
+        },
+        {
+          "path": "Sample11b/Sample 11b Tri-0.5.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3fa7d3f8f634c7e713bf59037f49db1f6cfc2888611880d7fbe493fda29410da"
+        },
+        {
+          "path": "Sample11b/Sample 11b Tri-1.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "170e823c39113f14c720cdd5c8f250dd431b52bc25e9a7ef9055300fe55c2a5d"
+        },
+        {
+          "path": "Sample11b/Sample11b Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            512,
+            512
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "471759bf9ca508deb1f19a25d84f4f553b1db4cf6aa02bc216904d887a8c465d"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample12",
+      "challenge": "1.0",
+      "official_drive_file_id": "1pPXZusCx-1tyrv0Lrb0j3nc5KhbxKdvX",
+      "official_download_url": "https://drive.google.com/uc?id=1pPXZusCx-1tyrv0Lrb0j3nc5KhbxKdvX",
+      "relative_archive_path": "challenge_1/Sample12.zip",
+      "archive_name": "Sample12.zip",
+      "archive_bytes": 4121687,
+      "archive_sha256": "83de820b4bd203089e39f6f0d9efb2dcdef8d611badc7353fe08a999f9332744",
+      "member_count": 12,
+      "tiff_count": 12,
+      "members": [
+        {
+          "path": "oht_cfrp_00.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ed24e6c7a7fdcc2399f9fc21c5ff492879b03237237b321e7eeff9db446b13f5"
+        },
+        {
+          "path": "oht_cfrp_01.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "73d0fe1e0f189fcb18d59e5709996cf0fa662deea644e114caa97053d6266916"
+        },
+        {
+          "path": "oht_cfrp_02.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "98e838894651c15b49ea65a4479689e307f9d71faa550abe685df49992f432d4"
+        },
+        {
+          "path": "oht_cfrp_03.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5c7b2a5b3c915709b8362e34a66609bd80167b114559cba1e596498697fcf741"
+        },
+        {
+          "path": "oht_cfrp_04.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "344ffcd3a1f2104a4c056e625f81f42befa0aa2d3553caa697ceaf8632ea4f60"
+        },
+        {
+          "path": "oht_cfrp_05.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8f82f93b974172d61093276556ebf0d6c2fde56d5fd8fa892f08a29fac849715"
+        },
+        {
+          "path": "oht_cfrp_06.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5d42d6cd484d6c8a09a13332d41aab17eb956c8011ac53c8f7a7be2d93f32192"
+        },
+        {
+          "path": "oht_cfrp_07.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0345af1334c2e88e7afe31e96957ce0c93d97f3bfddf79b244865267fa699b74"
+        },
+        {
+          "path": "oht_cfrp_08.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ab36b66ca8760987a6569b9fad4305e408a4faca21acb69682f7dec34fbd87c9"
+        },
+        {
+          "path": "oht_cfrp_09.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6db1bf33ac987190a18b91dba6af46fa9b68dd86b9a1ef72f677e714a2d02ffa"
+        },
+        {
+          "path": "oht_cfrp_10.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6756b18e003db61c1d90e87bf5ed758eb6c60ade313045b20bdc80b601d8716b"
+        },
+        {
+          "path": "oht_cfrp_11.tiff",
+          "kind": "tiff",
+          "shape": [
+            1040,
+            400
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b5cb2232ccd84d002bbcf00890a96fb101a092b5e35edb345b8530ee77b64059"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample13",
+      "challenge": "1.0",
+      "official_drive_file_id": "12p17AghFTckRKatgqUg-4kRKftT6MAJ2",
+      "official_download_url": "https://drive.google.com/uc?id=12p17AghFTckRKatgqUg-4kRKftT6MAJ2",
+      "relative_archive_path": "challenge_1/Sample13.zip",
+      "archive_name": "Sample13.zip",
+      "archive_bytes": 44971847,
+      "archive_sha256": "952c5c97ecbcaf7d9ad83a2f420bf1c795b8f42a0231a989d163a5efb179876e",
+      "member_count": 52,
+      "tiff_count": 52,
+      "members": [
+        {
+          "path": "pw-0mil-p2-n14-880_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5152f07b80f16699ecdab16d7c78b74ce45254abd49be5131b8b5f7731d220dd"
+        },
+        {
+          "path": "pw-0mil-p2-n14-885_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1a6cb5df3b91b021a1de2438ccd16916e5a173fb910a3f9c371a901a26b0cc27"
+        },
+        {
+          "path": "pw-0mil-p2-n14-890_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b1fa8b1c8d9258bc3814c0fb22b62716f9b38954d2340f3d247c1e2fa7e11741"
+        },
+        {
+          "path": "pw-0mil-p2-n14-895_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "80fcae61b3541b0737523c0432b49a4bb7a11a7cf1cf1bea6f37e19b4ed46580"
+        },
+        {
+          "path": "pw-0mil-p2-n14-900_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "db1e258d348993e848fadfb3651763b57503f0b665c6163f40aeb166855d2421"
+        },
+        {
+          "path": "pw-0mil-p2-n14-905_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d2436d283ab77f0202ee728078a3d898949982d2f4614e0ef3325ea6eb85e524"
+        },
+        {
+          "path": "pw-0mil-p2-n14-910_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2d42565ded784d6a1808715694dc2d2fcf053e07378b4cbf48d77dd882e575d5"
+        },
+        {
+          "path": "pw-0mil-p2-n14-915_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8666ccc6fa2e06d52049bc5550f770d20306af6072ef2d7da8aa9fdd94ffa05a"
+        },
+        {
+          "path": "pw-0mil-p2-n14-000_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b0a9208a8aa929666b920f29b7c836081f57a0cbacc54c6ce0d139bee910e95f"
+        },
+        {
+          "path": "pw-0mil-p2-n14-020_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "24907870376aeb73b7eec14a6c408a440bc9277b8f4478021aec6e6f8624ae3d"
+        },
+        {
+          "path": "pw-0mil-p2-n14-040_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6e5af9d5582b67b0b22cce05a68c7d6634f8eaf63cae9eefa7176e5abee40238"
+        },
+        {
+          "path": "pw-0mil-p2-n14-060_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1ccf5cb2b40654ea919a91f50f801170c8528a928e51c788e65a78c13b26c998"
+        },
+        {
+          "path": "pw-0mil-p2-n14-080_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "362ed8f9b070dc0185a4f8048bdf5de6aba81e313b8c0f204220dfece99cb8ca"
+        },
+        {
+          "path": "pw-0mil-p2-n14-100_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "61a9c439d5e0cff4ef2b3a6450fddd450dc6e2dee5705e3007256b98488efa7d"
+        },
+        {
+          "path": "pw-0mil-p2-n14-120_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1f5bd39b27f955a911e571188b317925e8f522d4f1c80712ff2c57195872df26"
+        },
+        {
+          "path": "pw-0mil-p2-n14-140_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3bc1827e9d8b59ffdcb273b98a6a9e20ee4e1b4d8b123c384a4d40174fbd4ebf"
+        },
+        {
+          "path": "pw-0mil-p2-n14-160_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "bfc137302c5dcb531abf60834d8d1d595cc760b89561c2599c06aa8de1f2f279"
+        },
+        {
+          "path": "pw-0mil-p2-n14-180_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0da92a36bccc6d33b3a754356214d33e924c05fa52e9352c90cdac60f9a58462"
+        },
+        {
+          "path": "pw-0mil-p2-n14-200_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3bcdb79bbd02ca933ab9220a3393e9769c4abdaae0cb0fae7c5cff33f73941b4"
+        },
+        {
+          "path": "pw-0mil-p2-n14-220_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "124ff6f6ec803ff23978a1099e4cc59e2a991b41689c312ff44249c10c6a94b7"
+        },
+        {
+          "path": "pw-0mil-p2-n14-240_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "280086a325bd076f2322447a70c8064a0298df9b4aaf7af70010fc9bfe4d4af9"
+        },
+        {
+          "path": "pw-0mil-p2-n14-260_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "128b9d066ec1de7215360b96fff3c02d99dbf89569fb96340f2fe5a041cfdac3"
+        },
+        {
+          "path": "pw-0mil-p2-n14-280_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "316fe8d844dc25c3c4b7e3a4c5c65d83d06b8689e5637146eb936b064414050b"
+        },
+        {
+          "path": "pw-0mil-p2-n14-300_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "55893923e3ce80c3db3cbcfa91c957cf83d0919ba21ede300e77d760e2c7b912"
+        },
+        {
+          "path": "pw-0mil-p2-n14-320_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "22aea8f61587348b7328595adb94494ab2e17e2ad6fe6c77b9996f50297d576d"
+        },
+        {
+          "path": "pw-0mil-p2-n14-340_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "61603da4405e78fc4584bbab033b14ccbe6829ab6656e2d0ef3ab61c525dd1be"
+        },
+        {
+          "path": "pw-0mil-p2-n14-360_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b417016dd3ab898dd816f8abc54351793568f55d084f5693df6bcc3d1b35de15"
+        },
+        {
+          "path": "pw-0mil-p2-n14-380_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "86e0a9ca5216b0ab17836e7e5d196d90b8e0f1f6b9c316610dd4e69b7cd01df1"
+        },
+        {
+          "path": "pw-0mil-p2-n14-400_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3d15eadc6e3ef0fb9d4a3c3830914baaec876bdca0aad3d2a1189f33c51c750d"
+        },
+        {
+          "path": "pw-0mil-p2-n14-420_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ec2c30932f1f5575b1c72e55c12a374c18cbe88037aee671ae7d89b8bcfa5edb"
+        },
+        {
+          "path": "pw-0mil-p2-n14-440_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "62e053a98b9f7d50361f372b796619eee3e0d83ba5d7102a8cab9b44ad63bbd6"
+        },
+        {
+          "path": "pw-0mil-p2-n14-460_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4a2b1fd595d1abfc303782f1792626e6bd62179bcd40077a355ac88552503fd1"
+        },
+        {
+          "path": "pw-0mil-p2-n14-480_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "84bae47c4a6f1187316fda83d966a5824d4e1981d41d92ac2234ea17a545b77e"
+        },
+        {
+          "path": "pw-0mil-p2-n14-500_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "eedb4adfb13295b64d9003764401227826eb1dc1f68b2af85d2734f0ae650064"
+        },
+        {
+          "path": "pw-0mil-p2-n14-520_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "15339b667b0a28f217f844befe09e7c55b0bb135684393bcc2f0d01ec5e45cf9"
+        },
+        {
+          "path": "pw-0mil-p2-n14-540_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a1069ea0e992f6ecaeda86071987f2a466f6b7589d17bbc20922c39dceedfb3b"
+        },
+        {
+          "path": "pw-0mil-p2-n14-560_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1a127811ba39a4bb94d59f520c0e4393eca6fdb2e41d1f37889ed8483e4fded3"
+        },
+        {
+          "path": "pw-0mil-p2-n14-580_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e344251af9e3a3cae6e4fa2d8607b3e0d6583797e90008a5b25ceeb3b85cc4c2"
+        },
+        {
+          "path": "pw-0mil-p2-n14-600_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8ea7abddbc6fdf6245432f82e45b8abae7e3d8d7786b99d709bf7f632f74f560"
+        },
+        {
+          "path": "pw-0mil-p2-n14-620_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "df591f7633b59f2d92f3ac9e1d3b60c761a3f5ad9052e58b74f6f0e736acf151"
+        },
+        {
+          "path": "pw-0mil-p2-n14-640_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e1d3445a1c0a5fb9ce91f6f912abbb8ceb4acf1c27710177790a807f05f1e672"
+        },
+        {
+          "path": "pw-0mil-p2-n14-660_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e8785fc61f6c08d333cc71d6a752a8c94b4829c6b1eeec199f7358d0a0a94d09"
+        },
+        {
+          "path": "pw-0mil-p2-n14-680_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2dc3f59a413ab63ed9e1ae6f789a229b641b7d397632d2622fb107b4fe8fb698"
+        },
+        {
+          "path": "pw-0mil-p2-n14-700_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1c2db529cb318fe1abda1b7022f83f01522e28b1c89bbbd9a5dc6be8585f1c35"
+        },
+        {
+          "path": "pw-0mil-p2-n14-720_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "42177e4ab8a6f3e03c6d8b6a4575d999dd3501ea3672b1799b0bcb90e69575b2"
+        },
+        {
+          "path": "pw-0mil-p2-n14-740_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4b2f4005ff68f93cb8961c8b87de3d6757d3a8fb509eccda0097a9d7ab0e7d69"
+        },
+        {
+          "path": "pw-0mil-p2-n14-760_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b571991287672c3c9fb36353ccf23eec7f7fac5cf659af28c84b0eea2ad51417"
+        },
+        {
+          "path": "pw-0mil-p2-n14-780_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "40a79fb3632cb6d6d4bc4ad024e1925125ce84a1986a64cc4c050a76bf0d0ef9"
+        },
+        {
+          "path": "pw-0mil-p2-n14-800_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b783211d7ad7a30eeeb329826fba33eaf4519236ba0e6824c0b6b7d6a57c08cc"
+        },
+        {
+          "path": "pw-0mil-p2-n14-820_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ee09d324a9185d15d548b7376300a7b6f63bac53ba0e3a3ea592abffdd201b6c"
+        },
+        {
+          "path": "pw-0mil-p2-n14-840_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0410993fdd3eba32881a7a15b85be8f86be34486306c5f9191e8091cd3a1227b"
+        },
+        {
+          "path": "pw-0mil-p2-n14-860_0.tif",
+          "kind": "tiff",
+          "shape": [
+            1392,
+            1040
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8eebc4b226ed8c6d81ec094495520976a20682eaa828524400ea4761dab17edb"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample14",
+      "challenge": "1.0",
+      "official_drive_file_id": "13lG8piOhYXqMdvIFmmmRq9wzodoCAXhX",
+      "official_download_url": "https://drive.google.com/uc?id=13lG8piOhYXqMdvIFmmmRq9wzodoCAXhX",
+      "relative_archive_path": "challenge_1/Sample14.zip",
+      "archive_name": "Sample14.zip",
+      "archive_bytes": 4468576,
+      "archive_sha256": "7d1928053a5f3061c3988253fa1338403d9614761be9401eeaf80a75d6ef8ce7",
+      "member_count": 4,
+      "tiff_count": 4,
+      "members": [
+        {
+          "path": "Sample14 L1 Amp0.1.tif",
+          "kind": "tiff",
+          "shape": [
+            589,
+            2049
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ffba06b11b3aa391713b6ddc887003bdc9d420e47cd94e883f7ebae7cd76fa1f"
+        },
+        {
+          "path": "Sample14 L3 Amp0.1.tif",
+          "kind": "tiff",
+          "shape": [
+            589,
+            2049
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2210dc659513d3e472b4e2609f9f3b159309b8b1312bfcbfc673b35e922e5d80"
+        },
+        {
+          "path": "Sample14 L5 Amp0.1.tif",
+          "kind": "tiff",
+          "shape": [
+            589,
+            2049
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "e517604790674acd59b0492afb0a11e4f7c3c45c512925ab0cf0699a639b27b1"
+        },
+        {
+          "path": "Sample14 Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            589,
+            2048
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8e93c371d1b0d44a83ac5f186704b3e0cb3fd8721982129b70bb5612cf1e4264"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample15",
+      "challenge": "1.0",
+      "official_drive_file_id": "1atXVEI7cx6MlwXexrZn7MohbY_RP0mHF",
+      "official_download_url": "https://drive.google.com/uc?id=1atXVEI7cx6MlwXexrZn7MohbY_RP0mHF",
+      "relative_archive_path": "challenge_1/Sample15.zip",
+      "archive_name": "Sample15.zip",
+      "archive_bytes": 14808750,
+      "archive_sha256": "e4722963075c90fbf69df7658fc80760f34482f1c5ea223bfa571d21198eb1ff",
+      "member_count": 10,
+      "tiff_count": 9,
+      "members": [
+        {
+          "path": "P200_K50_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b5463b3dfe0fe1a4b81f828fe03cf1eca4f42edd396b43672b869bb6be494146"
+        },
+        {
+          "path": "P200_K100_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "c46d05b03f473785d61000a03ee6412949b503d96f6b00688d0d42e2229a0cf8"
+        },
+        {
+          "path": "P200_K150_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "dd40a38078f135b3f2effb7f0d390b6aa3be3baa70f77144565cc126a208744a"
+        },
+        {
+          "path": "P200_K200_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6f820a19a1a3a46883281c4e4d4937ae40377ddd7a3de85edc1228fca64c6362"
+        },
+        {
+          "path": "P200_K250_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "dc087fd668fdaad46fd1e18052b95cf3bb2a999257a80ed731152417ae11ad17"
+        },
+        {
+          "path": "P200_K300_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "68f261d8073d24cb752ebaf8a50dd44bc68c0eaffd9bfe11561131601099eb0b"
+        },
+        {
+          "path": "P200_K350_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "13b4545b7036eae381df68b0558faa5efef03a1e78ae19b0c541921aacbc5f53"
+        },
+        {
+          "path": "P200_K400_N2.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ecbf96315f3ea659a006429a16c432dfb0e34aea16801bc879fba21a67512658"
+        },
+        {
+          "path": "Reference.tif",
+          "kind": "tiff",
+          "shape": [
+            1000,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "579afc0d8d934a9741676de5d89ebc34fd9356829ff2648fc9432ce919957a39"
+        },
+        {
+          "path": "CommandedDisplacementLineCut.xlsx",
+          "kind": "other"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample16",
+      "challenge": "1.0",
+      "official_drive_file_id": "1Sc0pPlU24UUBnOXx2esNp5U0gN2QPRP1",
+      "official_download_url": "https://drive.google.com/uc?id=1Sc0pPlU24UUBnOXx2esNp5U0gN2QPRP1",
+      "relative_archive_path": "challenge_1/Sample16.zip",
+      "archive_name": "Sample16.zip",
+      "archive_bytes": 1404635,
+      "archive_sha256": "55b1c75d254367054fdbb3c5159886688358ddf7593416dc7dcc0642b9fe3a54",
+      "member_count": 12,
+      "tiff_count": 11,
+      "members": [
+        {
+          "path": "Sample16/50pix-test1-0000_0-Dec-Avg 00000.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d21d89a931f5921c397069cc4ca8d3a44dcddc080b7b09cff4e0bff54531060f"
+        },
+        {
+          "path": "Sample16/50pix-test1-0005_0-Dec-Avg 00005.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "cc3f0620ae3537c4a572a9cc9e7ee312ad23c12cf7f91ec4a519cbfbc769213d"
+        },
+        {
+          "path": "Sample16/50pix-test1-0010_0-Dec-Avg 00010.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d0ea1cf486d1a811ed00aad2110521e3a3c812dea131c28a400dc58a6bb796d1"
+        },
+        {
+          "path": "Sample16/50pix-test1-0015_0-Dec-Avg 00015.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "381d7e10fedf07569fd5478f09301e2482b615c1e22b7fdb1df72e414b45fb8d"
+        },
+        {
+          "path": "Sample16/50pix-test1-0020_0-Dec-Avg 00020.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "1f7f4a629d2813aefedb288918185dd529984891b1f193046eeaa63ffd34d4e4"
+        },
+        {
+          "path": "Sample16/50pix-test1-0025_0-Dec-Avg 00025.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "df10a2b1e88deb69521c4af83dc33e8cd224baf5389101bebb6ef3dcbd704eaa"
+        },
+        {
+          "path": "Sample16/50pix-test1-0030_0-Dec-Avg 00030.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3339547b20fd66c31c1121e3730d19ec10ba78b31bdcacc43ae7ec198cebbba6"
+        },
+        {
+          "path": "Sample16/50pix-test1-0035_0-Dec-Avg 00035.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "d6cb8a0a789a887d18fd93644d5c6f34a5db59bad7e5eca4ea153e04be12d511"
+        },
+        {
+          "path": "Sample16/50pix-test1-0040_0-Dec-Avg 00040.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "504bcb320ecc9b3402cf4bf7f16e3fdadc5f740b90f0a1d8be6eb6b36861c037"
+        },
+        {
+          "path": "Sample16/50pix-test1-0045_0-Dec-Avg 00045.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "15f47bdefb5e79d4d60723f2ebe239d5d647ccd4a5ae5ec596a6fddda51319e5"
+        },
+        {
+          "path": "Sample16/50pix-test1-0050_0-Dec-Avg 00050.tif",
+          "kind": "tiff",
+          "shape": [
+            325,
+            487
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6c70b5485c3f856890bfc50ddea15439dd271a40b8badb2ce2e2213c4b58efa6"
+        },
+        {
+          "path": "Sample16/Stage position information.xlsx",
+          "kind": "other"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_1_0_sample17",
+      "challenge": "1.0",
+      "official_drive_file_id": "1LxtaISzNs7kKm-BpFu6kEmCm8es9Hyb-",
+      "official_download_url": "https://drive.google.com/uc?id=1LxtaISzNs7kKm-BpFu6kEmCm8es9Hyb-",
+      "relative_archive_path": "challenge_1/Sample17.zip",
+      "archive_name": "Sample17.zip",
+      "archive_bytes": 28051723,
+      "archive_sha256": "a558ddda982a2b33e65d9bdd9c9cec973f949b991c7b0b116be508b6d7a48d2e",
+      "member_count": 7,
+      "tiff_count": 6,
+      "members": [
+        {
+          "path": "Sample17/GRAS-test1-0000_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "5bc39889e6cc7e53eb18d9eda65439272e09b6b7f32064f6cf6034d58bc5e988"
+        },
+        {
+          "path": "Sample17/GRAS-test1-0005_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "92dc3bd713210f7a4428ccd80abda3ec6721dd27db3cd97616fda78ef26b66af"
+        },
+        {
+          "path": "Sample17/GRAS-test1-0010_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "8806b25d97e615af2af8725c79450fed3baf89b52b455004bec716987350f8ad"
+        },
+        {
+          "path": "Sample17/GRAS-test1-0020_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "6af770a4409a1fcaffb9bb169541816ad9c70d98e5f7a0e184f20240cb0f7d96"
+        },
+        {
+          "path": "Sample17/GRAS-test1-0040_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "3ec595e0dc30c9d615b464c54e50438c570aaadb3491b06329e88433ea769694"
+        },
+        {
+          "path": "Sample17/GRAS-test1-0050_0.tif",
+          "kind": "tiff",
+          "shape": [
+            2048,
+            2448
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "488336d9195a9aca910704535c2551e4c6f7bf09d42a92204b54d573bc61c3b4"
+        },
+        {
+          "path": "Sample17/Thumbs.db",
+          "kind": "other"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star1nonoise",
+      "challenge": "2.0",
+      "official_drive_file_id": "1j3ayDycVl9KqPC5NYORiZNjaDBHgi9Ku",
+      "official_download_url": "https://drive.google.com/uc?id=1j3ayDycVl9KqPC5NYORiZNjaDBHgi9Ku",
+      "relative_archive_path": "challenge_2/Star1NoNoise.zip",
+      "archive_name": "Star1NoNoise.zip",
+      "archive_bytes": 1796775,
+      "archive_sha256": "324469d4bb39c005e56f54603acceadeb65162ee6f57c8bf32fbff6a796ba804",
+      "member_count": 2,
+      "tiff_count": 2,
+      "members": [
+        {
+          "path": "Star1NoNoise/DIC_Challenge_Wave_Deformed_NoiseFree.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "c2ef362ebfae956594eef4ec14cac6c83e1869a4b511849a82278e9c7ae7e45c"
+        },
+        {
+          "path": "Star1NoNoise/DIC_Challenge_Wave_Reference_NoiseFree.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ebebebdb062b7ec896c31ded623f683249b14acaead479e5e277f1344b631f63"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star2noise",
+      "challenge": "2.0",
+      "official_drive_file_id": "1hVY_Ix7gwjiBqoM_LYvzRzteEx0l7Diq",
+      "official_download_url": "https://drive.google.com/uc?id=1hVY_Ix7gwjiBqoM_LYvzRzteEx0l7Diq",
+      "relative_archive_path": "challenge_2/Star2Noise.zip",
+      "archive_name": "Star2Noise.zip",
+      "archive_bytes": 2715457,
+      "archive_sha256": "e3d9e184292eb9dfb59f6688d4718fc2bbc25bb0e9dd824239a2a0234fcb74fd",
+      "member_count": 3,
+      "tiff_count": 3,
+      "members": [
+        {
+          "path": "Star2Noise/DIC_Challenge_Wave_Deformed_Noisy.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "4967b9b0345a55f1d84f41e4fbf4fbd8fcea291120fcef75152216945bb5fd33"
+        },
+        {
+          "path": "Star2Noise/DIC_Challenge_Wave_Noisy2.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "a9476184d46054e4f0ae4ac7c3ec25d5331cfcce56ac03841639aa6a0972cef9"
+        },
+        {
+          "path": "Star2Noise/DIC_Challenge_Wave_Reference_Noisy.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "b2683ad7aec998f946fb10d15c5589cd097e16b90902c4601e120309a248ac98"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star3nonoisestrain",
+      "challenge": "2.0",
+      "official_drive_file_id": "1EMYLMM--sWZtfO0_eSsak3eGGsU_NDze",
+      "official_download_url": "https://drive.google.com/uc?id=1EMYLMM--sWZtfO0_eSsak3eGGsU_NDze",
+      "relative_archive_path": "challenge_2/Star3NoNoiseStrain.zip",
+      "archive_name": "Star3NoNoiseStrain.zip",
+      "archive_bytes": 1796432,
+      "archive_sha256": "bd8b71ce4953f612bfb1512394337b5d215d51b5a934545dce803fb2475cee09",
+      "member_count": 2,
+      "tiff_count": 2,
+      "members": [
+        {
+          "path": "Star3NoNoiseStrain/DIC_Challenge_Wave_Deformed_Strain.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0ba6e806007b2f2dfdf6d83398bebc7d077b61e61ec012ac574b0d15021b57cc"
+        },
+        {
+          "path": "Star3NoNoiseStrain/DIC_Challenge_Wave_Reference_Strain.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "101c18d97abd4590500d2946d00ad509ef7a3a772326c568ad9c07e8ce5d223e"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star4noisestrain",
+      "challenge": "2.0",
+      "official_drive_file_id": "1TCQuvD2D6yc9F6fSNE6852ykpNis48UU",
+      "official_download_url": "https://drive.google.com/uc?id=1TCQuvD2D6yc9F6fSNE6852ykpNis48UU",
+      "relative_archive_path": "challenge_2/Star4NoiseStrain.zip",
+      "archive_name": "Star4NoiseStrain.zip",
+      "archive_bytes": 2715413,
+      "archive_sha256": "154a7a6a99fcf18015f41c91aa0d64fb5bb90cd24b479b82c9a257ea474cd8cf",
+      "member_count": 3,
+      "tiff_count": 3,
+      "members": [
+        {
+          "path": "Star4NoiseStrain/DIC_Challenge_Wave_Deformed_Strain_Noise.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "0870e880eaab2c429b130f2c69812a6e47c428cec0952651e1e788745aca7e7d"
+        },
+        {
+          "path": "Star4NoiseStrain/DIC_Challenge_Wave_Reference_Strain_Noise.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "04b193371997f490b174a378b35988b5d9669cba156067deec5ab573f8bbe60c"
+        },
+        {
+          "path": "Star4NoiseStrain/DIC_Challenge_Wave_Strain_Noise2.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            2000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "436ca23d50e85d9087af83663d6210e73e34fa7dd0cc650eb8941c7486b2c162"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star5largenoisy",
+      "challenge": "2.0",
+      "official_drive_file_id": "1VzVywn8c24OCdjoVFrpYiswXbq6h32-l",
+      "official_download_url": "https://drive.google.com/uc?id=1VzVywn8c24OCdjoVFrpYiswXbq6h32-l",
+      "relative_archive_path": "challenge_2/Star5LargeNoisy.zip",
+      "archive_name": "Star5LargeNoisy.zip",
+      "archive_bytes": 5426773,
+      "archive_sha256": "1d0793cbf1847d6cd0c743fae147b9f66a9d620b7041559262531b834dbd46b9",
+      "member_count": 3,
+      "tiff_count": 3,
+      "members": [
+        {
+          "path": "Star5LargeNoisy/DIC_Challenge_Star_Noise.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "f2c7bc62d514770c4af5306a8c999dba12c53461fd00ef48a15893397d0acd0e"
+        },
+        {
+          "path": "Star5LargeNoisy/DIC_Challenge_Star_Noise_Def.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "2a1496d1f7493938edf1313d8c7feadb5c019ce083f0633017062420d39cb8d3"
+        },
+        {
+          "path": "Star5LargeNoisy/DIC_Challenge_Star_Noise_Ref.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "ea8cb1ce41e244376f7c6b1007f642a6465b8d48c62859eb0e31485abd99ec28"
+        }
+      ]
+    },
+    {
+      "set_id": "challenge_2_0_star6strainnoisy",
+      "challenge": "2.0",
+      "official_drive_file_id": "13LsUQpQ35yiamECvWCPBV4ItM-mM1P8u",
+      "official_download_url": "https://drive.google.com/uc?id=13LsUQpQ35yiamECvWCPBV4ItM-mM1P8u",
+      "relative_archive_path": "challenge_2/Star6StrainNoisy.zip",
+      "archive_name": "Star6StrainNoisy.zip",
+      "archive_bytes": 5427501,
+      "archive_sha256": "bc3e33adf77ef8b9d67e7fd6c5f08c8827165dbde9dffe84531249eca80891b6",
+      "member_count": 3,
+      "tiff_count": 3,
+      "members": [
+        {
+          "path": "Star6StrainNoisy/DIC_Challenge_Star_Strain_Noise.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "852ad46747f78c84f8b754578fd8782824d4eb1159c682c3c8f31e29cfe927b8"
+        },
+        {
+          "path": "Star6StrainNoisy/DIC_Challenge_Star_Strain_Noise_Def.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "617683386c4cf9e7dbfc5c696820bcae6a9d6e4ddc0e936f73aa08211cbed747"
+        },
+        {
+          "path": "Star6StrainNoisy/DIC_Challenge_Star_Strain_Noise_Ref.tif",
+          "kind": "tiff",
+          "shape": [
+            501,
+            4000
+          ],
+          "dtype": "uint8",
+          "pixel_sha256": "17d0555f3c09de36a7ace3dc02f90c732265c99c5fbd482d11c1378ffe748298"
+        }
+      ]
+    }
+  ]
+}

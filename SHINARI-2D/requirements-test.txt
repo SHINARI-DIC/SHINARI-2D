@@ -1,0 +1,2 @@
+# SHINARI-2D test dependency (Windows / CPython 3.14).
+pytest==9.1.1

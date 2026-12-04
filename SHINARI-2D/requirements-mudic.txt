@@ -1,0 +1,11 @@
+# Optional global DIC backend for Lab Mode (research features).
+# Not evaluated in SHINARI-2D's published iDICs benchmark:
+# Validation_Test_Dataset/idics_official_validation_v1/public_results/README.md
+# Check convergence and accuracy with known displacements or deformations
+# representative of your experiment before using it for measurements.
+# Install from the application folder in PowerShell:
+# & "$env:LOCALAPPDATA\SHINARI-2D\venv\Scripts\python.exe" -m pip install -r requirements-mudic.txt
+#
+# Pinned to the API used here: Mesher type="spline", DICInput
+# maxit/noconvergence, and Fields output layout.
+muDIC==0.2.1

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SHINARI-2D: Software Harnessing Images for Numerical Analysis and Result Interpretation"
+type: software
+authors:
+  - family-names: "Ito"
+    given-names: "Shin"
+    email: "shin.ito.r4@dc.tohoku.ac.jp"
+    orcid: "https://orcid.org/0009-0007-2542-5880"
+    affiliation: "Graduate School of Engineering, Tohoku University, Sendai, Miyagi, Japan"
+  - family-names: "Nishi"
+    given-names: "Toshiaki"
+    affiliation: "Graduate School of Engineering, Tohoku University, Sendai, Miyagi, Japan"
+  - family-names: "Yamaguchi"
+    given-names: "Takeshi"
+    affiliation: "Graduate School of Engineering, Tohoku University, Sendai, Miyagi, Japan"
+version: "1.28.6"
+date-released: "2026-12-05"
+license: MIT
+repository-code: "https://github.com/SHINARI-DIC/SHINARI-2D"
+keywords:
+  - digital image correlation
+  - DIC
+  - full-field measurement
+  - strain measurement
+  - experimental mechanics
+  - X-ray imaging
+abstract: >-
+  SHINARI-2D is open-source, GUI-based software for two-dimensional digital image
+  correlation (DIC). In one workflow, it combines image preprocessing, subset-based
+  correlation with subpixel registration, strain calculation, optional correction
+  and time-series filtering of displacement and strain fields, time-history review,
+  figure and data export, project save and resume, and batch processing of multiple
+  image sequences. It supports long experimental image sequences, including
+  X-ray transmission imaging. Saved projects retain the raw results and analysis
+  settings. The subset-size comparison in Standard Mode is a diagnostic aid
+  rather than an automatic accuracy optimizer. Lab Mode, a separate analysis mode,
+  adds experimental features such as progressive analysis (progressive subset
+  reduction), correlation-weighted time-series estimation, and comparison of
+  analysis settings on generated images with known ground truth.
+  Reported accuracy applies only to the benchmark configurations described in the
+  repository, which also documents known failure conditions and limitations.

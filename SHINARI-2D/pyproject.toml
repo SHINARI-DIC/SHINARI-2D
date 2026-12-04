@@ -1,0 +1,51 @@
+# Machine-readable version, license, and direct CPU dependency metadata.
+# Install the complete source or Portable folder with setup.bat/setup.ps1.
+# Python package builds omit launchers, sample data, and application image assets;
+# pip installation and setuptools-built wheels/sdists are unsupported.
+[build-system]
+requires = ["setuptools==84.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shinari-2d"
+version = "1.28.6"
+description = "Windows application for 2D digital image correlation, image preprocessing, and displacement and strain analysis"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.14,<3.15"
+authors = [
+  { name = "Shin Ito", email = "shin.ito.r4@dc.tohoku.ac.jp" },
+  { name = "Toshiaki Nishi" },
+  { name = "Takeshi Yamaguchi" },
+]
+keywords = ["DIC", "digital image correlation", "strain measurement", "experimental mechanics", "X-ray imaging"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.14",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Image Processing",
+  "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+  # Direct runtime dependencies for Windows and CPython 3.14.
+  "numpy==2.4.1",
+  "scipy==1.17.0",
+  "opencv-python==4.13.0.92",
+  "PySide6==6.11.0",
+  "matplotlib==3.10.8",
+  "tifffile==2026.3.3",
+  "imagecodecs==2026.5.10",
+  "psutil==7.2.1",
+  "threadpoolctl==3.6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/SHINARI-DIC/SHINARI-2D"
+Repository = "https://github.com/SHINARI-DIC/SHINARI-2D"
+Issues = "https://github.com/SHINARI-DIC/SHINARI-2D/issues"
+
+[tool.setuptools]
+# "src" is the application package itself, not a container for other packages.
+# Restrict discovery to that package and its descendants.
+packages = { find = { include = ["src", "src.*"] } }

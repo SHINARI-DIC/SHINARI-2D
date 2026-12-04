@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs / temp
+*.log
+*.part
+
+# Local settings, analysis projects and generated results
+config/
+project/
+output/
+presets/plot_styles/
+presets/preprocess/
+work/gpu_qualification/
+test_output/
+test_output_user_rois/
+dic_results*.csv
+dic_results*.npz
+*.dicproj
+*.tif
+*.tiff
+*.avi
+*.mp4
+
+# Bundled sample projects and image
+!samples/SHINARI-Logo-2D.dicproj
+!samples/SHINARI-Logo-2D.tif
+!Validation_Test_Dataset/idics_official_validation_v1/public_results/sample1.dicproj
+
+# Downloaded validation inputs, local runs and participant comparisons
+Validation_Test_Dataset/idics_official_validation_v1/work/
+Validation_Test_Dataset/idics_official_validation_v1/participant_mei_summary.json

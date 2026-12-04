@@ -1,0 +1,351 @@
+name: full software test run (maintainers)
+
+on:
+  workflow_dispatch:
+    inputs:
+      reason:
+        description: Why is a full software test run needed?
+        required: true
+        type: choice
+        options:
+          - first release check
+          - test runner or shared fixture changed
+          - Python or shared dependency changed
+          - multiple product areas changed
+          - focused test found a wider problem
+          - earlier test evidence cannot be reused
+          - complete rerun requested
+
+env:
+  QT_QPA_PLATFORM: offscreen
+  PIP_NO_CACHE_DIR: "1"
+  PYTHONUTF8: "1"
+  FULL_TEST_RUN_REASON: ${{ inputs.reason }}
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-validation-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows-release-validation:
+    name: Windows 2025 / CPython 3.14.7 / Critical, Full, Smoke, and Codec
+    runs-on: windows-2025
+    timeout-minutes: 360
+    defaults:
+      run:
+        # The product files are in the SHINARI-2D folder of this repository.
+        working-directory: SHINARI-2D
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        id: setup-python
+        with:
+          python-version: "3.14.7"
+          architecture: "x64"
+
+      - name: Initialize release evidence
+        shell: powershell
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'release-evidence'
+          New-Item -ItemType Directory -Path $evidence -Force | Out-Null
+          $checkedOutCommit = (& git rev-parse HEAD).Trim()
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          if ($checkedOutCommit -ne $env:GITHUB_SHA) {
+            throw "Checked-out commit $checkedOutCommit does not match GITHUB_SHA $env:GITHUB_SHA"
+          }
+          @(
+            "repository=$env:GITHUB_REPOSITORY"
+            "workflow=$env:GITHUB_WORKFLOW"
+            "ref=$env:GITHUB_REF"
+            "sha=$checkedOutCommit"
+            "run_id=$env:GITHUB_RUN_ID"
+            "run_attempt=$env:GITHUB_RUN_ATTEMPT"
+            "full_test_run_reason=$env:FULL_TEST_RUN_REASON"
+            "runner_os=$env:RUNNER_OS"
+            "runner_arch=$env:RUNNER_ARCH"
+            "image_os=$env:ImageOS"
+            "image_version=$env:ImageVersion"
+            "started_utc=$([DateTime]::UtcNow.ToString('o'))"
+          ) | Set-Content -LiteralPath (Join-Path $evidence 'workflow-metadata.txt') -Encoding UTF8
+          'not-run' | Set-Content -LiteralPath (Join-Path $evidence 'critical-status.txt') -Encoding UTF8
+          'not-run' | Set-Content -LiteralPath (Join-Path $evidence 'full-status.txt') -Encoding UTF8
+          'not-run' | Set-Content -LiteralPath (Join-Path $evidence 'smoke-status.txt') -Encoding UTF8
+          'not-run' | Set-Content -LiteralPath (Join-Path $evidence 'codec-status.txt') -Encoding UTF8
+          'not-run' | Set-Content -LiteralPath (Join-Path $evidence 'idics-unit-status.txt') -Encoding UTF8
+          Copy-Item -LiteralPath @(
+            '.\SOURCE_COMMIT',
+            '.\PUBLIC_EXPORT_MANIFEST.json',
+            '.\requirements-release.txt',
+            '.\requirements-audit.txt'
+          ) -Destination $evidence
+
+      - name: Install the public runtime
+        shell: powershell
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'release-evidence\setup.log'
+          $basePython = '${{ steps.setup-python.outputs.python-path }}'
+          & $basePython -c "import sys; assert sys.version_info[:3] == (3, 14, 7) and sys.maxsize > 2**32"
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $venv = Join-Path $env:LOCALAPPDATA 'SHINARI-2D\venv'
+          # Windows PowerShell 5.1 can mistake redirected native stderr for a
+          # terminating error. Use the native exit code, not the log text, to detect failure.
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $basePython -m venv $venv 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $venvExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($venvExit -ne 0) { exit $venvExit }
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            $env:PIP_CONSTRAINT = (Resolve-Path -LiteralPath '.\requirements-release.txt').Path
+            & powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -NoLaunch -NoPause -NoShortcut -SkipGpuSetup 2>&1 | Tee-Object -FilePath $log -Append -ErrorAction Stop
+            $setupExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($setupExit -ne 0) { exit $setupExit }
+
+      - name: Apply the complete public release lock
+        shell: powershell
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'release-evidence'
+          $log = Join-Path $evidence 'release-lock-install.log'
+          $python = Join-Path $env:LOCALAPPDATA 'SHINARI-2D\venv\Scripts\python.exe'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $python -m pip install --requirement .\requirements-release.txt 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $installExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($installExit -ne 0) { exit $installExit }
+          $checkLog = Join-Path $evidence 'release-lock-check.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $python -m pip check 2>&1 | Tee-Object -FilePath $checkLog -ErrorAction Stop
+            $checkExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($checkExit -ne 0) { exit $checkExit }
+          $versionLog = Join-Path $evidence 'release-python-version.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            $releaseVersion = @(& $python -c "import sys; assert sys.version_info[:3] == (3, 14, 7) and sys.maxsize > 2**32; print(sys.version)" 2>&1)
+            $versionExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          $releaseVersion | Tee-Object -FilePath $versionLog
+          if ($versionExit -ne 0) { exit $versionExit }
+          "release_python=$($releaseVersion -join ' ')" | Add-Content -LiteralPath (Join-Path $evidence 'workflow-metadata.txt') -Encoding UTF8
+
+      - name: Create the separate audit environment
+        shell: powershell
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'release-evidence'
+          $log = Join-Path $evidence 'audit-environment-install.log'
+          $releasePython = Join-Path $env:LOCALAPPDATA 'SHINARI-2D\venv\Scripts\python.exe'
+          $auditRoot = Join-Path $env:RUNNER_TEMP 'release-audit-venv'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $releasePython -m venv $auditRoot 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $venvExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($venvExit -ne 0) { exit $venvExit }
+          $auditPython = Join-Path $auditRoot 'Scripts\python.exe'
+          $installLog = Join-Path $evidence 'audit-lock-install.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $auditPython -m pip install --requirement .\requirements-audit.txt 2>&1 | Tee-Object -FilePath $installLog -ErrorAction Stop
+            $installExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($installExit -ne 0) { exit $installExit }
+          $checkLog = Join-Path $evidence 'audit-lock-check.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $auditPython -m pip check 2>&1 | Tee-Object -FilePath $checkLog -ErrorAction Stop
+            $checkExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($checkExit -ne 0) { exit $checkExit }
+
+      - name: Capture the release environment and dependency audit
+        shell: powershell
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'release-evidence'
+          $log = Join-Path $evidence 'capture-release-environment.log'
+          $releasePython = Join-Path $env:LOCALAPPDATA 'SHINARI-2D\venv\Scripts\python.exe'
+          $auditPython = Join-Path $env:RUNNER_TEMP 'release-audit-venv\Scripts\python.exe'
+          $output = Join-Path $evidence 'RELEASE_ENVIRONMENT.json'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & $releasePython -B .\scripts\capture_release_environment.py `
+              --release-lock .\requirements-release.txt `
+              --audit-lock .\requirements-audit.txt `
+              --audit-python $auditPython `
+              --source-commit-file .\SOURCE_COMMIT `
+              --public-manifest .\PUBLIC_EXPORT_MANIFEST.json `
+              --output $output 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $captureExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          if ($captureExit -ne 0) { exit $captureExit }
+
+      - name: Verify the public iDICs reproducer without downloaded inputs
+        timeout-minutes: 30
+        shell: powershell
+        run: |
+          $evidence = Join-Path $env:RUNNER_TEMP 'release-evidence'
+          $python = Join-Path $env:LOCALAPPDATA 'SHINARI-2D\venv\Scripts\python.exe'
+          $suite = '.\Validation_Test_Dataset\idics_official_validation_v1\tests'
+          $files = @(
+            'test_asset_contract.py',
+            'test_challenge1_core.py',
+            'test_challenge2_runner.py',
+            'test_official_orchestrator.py',
+            'test_performance_strain.py',
+            'test_public_results.py'
+          )
+          'running' | Set-Content -LiteralPath (Join-Path $evidence 'idics-unit-status.txt') -Encoding UTF8
+          $aggregateExit = 1
+          try {
+            foreach ($file in $files) {
+              $path = Join-Path $suite $file
+              if (-not (Test-Path -LiteralPath $path -PathType Leaf)) {
+                throw "Missing public reproducer test: $file"
+              }
+              $name = [IO.Path]::GetFileNameWithoutExtension($file)
+              $log = Join-Path $evidence "idics-$name.log"
+              $xml = Join-Path $evidence "idics-$name.xml"
+              $temp = Join-Path $env:RUNNER_TEMP "idics-unit-$name"
+              $selection = @()
+              if ($file -eq 'test_challenge1_core.py') {
+                # This one test reads an official archive that is not redistributed.
+                $selection = @('-k', 'not test_actual_official_plan_member_loads_directly_from_zip_without_extracted_path')
+              }
+              $savedErrorActionPreference = $ErrorActionPreference
+              try {
+                $ErrorActionPreference = 'Continue'
+                & $python -B -m pytest -p no:cacheprovider -q $path @selection --basetemp $temp --junitxml $xml 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+                $testExit = $LASTEXITCODE
+              } finally {
+                $ErrorActionPreference = $savedErrorActionPreference
+              }
+              "exit_code=$testExit" | Set-Content -LiteralPath (Join-Path $evidence "idics-$name-status.txt") -Encoding UTF8
+              if ($testExit -ne 0) { $aggregateExit = $testExit; exit $testExit }
+              if (-not (Test-Path -LiteralPath $xml -PathType Leaf)) { throw "Missing test report: $file" }
+              [xml]$report = Get-Content -LiteralPath $xml -Raw
+              $executed = 0
+              foreach ($result in @($report.testsuites.testsuite)) {
+                $executed += [int]$result.tests - [int]$result.skipped
+                if ([int]$result.failures -ne 0 -or [int]$result.errors -ne 0) {
+                  throw "The reproducer report contains failures: $file"
+                }
+              }
+              if ($executed -le 0) { throw "No reproducer tests executed: $file" }
+            }
+            $aggregateExit = 0
+          } finally {
+            "exit_code=$aggregateExit" | Set-Content -LiteralPath (Join-Path $evidence 'idics-unit-status.txt') -Encoding UTF8
+          }
+
+      - name: Run the Critical release gate
+        shell: powershell
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'release-evidence\critical.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_tests.ps1 -Critical -TimeoutSec 2400 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $criticalExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          "exit_code=$criticalExit" | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'release-evidence\critical-status.txt') -Encoding UTF8
+          if ($criticalExit -ne 0) { exit $criticalExit }
+
+      - name: Run the Full release gate
+        shell: powershell
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'release-evidence\full.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_tests.ps1 -Full 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $fullExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          "exit_code=$fullExit" | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'release-evidence\full-status.txt') -Encoding UTF8
+          if ($fullExit -ne 0) { exit $fullExit }
+
+      - name: Run the preprocessing Smoke release gate
+        shell: powershell
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'release-evidence\smoke.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_tests.ps1 -Smoke 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $smokeExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          "exit_code=$smokeExit" | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'release-evidence\smoke-status.txt') -Encoding UTF8
+          if ($smokeExit -ne 0) { exit $smokeExit }
+
+      - name: Run the video Codec release gate
+        shell: powershell
+        run: |
+          $log = Join-Path $env:RUNNER_TEMP 'release-evidence\codec.log'
+          $savedErrorActionPreference = $ErrorActionPreference
+          try {
+            $ErrorActionPreference = 'Continue'
+            & powershell -NoProfile -ExecutionPolicy Bypass -File .\scripts\run_tests.ps1 -Codec 2>&1 | Tee-Object -FilePath $log -ErrorAction Stop
+            $codecExit = $LASTEXITCODE
+          } finally {
+            $ErrorActionPreference = $savedErrorActionPreference
+          }
+          "exit_code=$codecExit" | Set-Content -LiteralPath (Join-Path $env:RUNNER_TEMP 'release-evidence\codec-status.txt') -Encoding UTF8
+          if ($codecExit -ne 0) { exit $codecExit }
+
+      - name: Upload release evidence and test results
+        id: release-evidence
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: shinari-2d-release-validation-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release-evidence
+          if-no-files-found: error
+          retention-days: 90
+          include-hidden-files: false
+
+      - name: Add the artifact URL and SHA-256 to the run summary
+        if: always()
+        shell: powershell
+        run: |
+          "Artifact URL: ${{ steps.release-evidence.outputs.artifact-url }}" | Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY
+          "Artifact SHA-256: ${{ steps.release-evidence.outputs.artifact-digest }}" | Add-Content -LiteralPath $env:GITHUB_STEP_SUMMARY

@@ -1,0 +1,19 @@
+# SHINARI-2D direct CPU dependencies (Windows / standard x64 CPython 3.14).
+#
+# Setup installs these exact direct versions; pip resolves indirect dependencies.
+numpy==2.4.1
+scipy==1.17.0
+opencv-python==4.13.0.92
+PySide6==6.11.0
+matplotlib==3.10.8
+# Read multi-page TIFFs one page at a time and write TIFF output.
+tifffile==2026.3.3
+# Decode packed 12-bit TIFF images.
+imagecodecs==2026.5.10
+# Detect physical CPU cores and memory capacity for parallel processing.
+# If detection fails, core counts are estimated and memory capacity is unknown.
+psutil==7.2.1
+# Bound already-loaded NumPy/SciPy BLAS threads inside frame processes.
+threadpoolctl==3.6.0
+# Optional NVIDIA GPU packages are installed in a separate environment.
+# setup.bat prepares that environment only on a PC where it detects an NVIDIA GPU.

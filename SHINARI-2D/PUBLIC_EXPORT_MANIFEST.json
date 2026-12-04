@@ -1,0 +1,3368 @@
+{
+  "source_commit": "71604cdde6f082b90baa87bc41c61c3a05fdc954",
+  "exporter_sha256": "ac90807d7538683c3fc5781c7d1b3a61ea4a1a99a8677db37dc54e36b4545140",
+  "generated_at_utc": "2026-12-04T04:33:41.269215+00:00",
+  "file_count": 672,
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "49c47a7a86d8d070d2baa8d233423effd7e574a7365c6a965cf218b326fb9c3c",
+      "bytes": 330
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "eff52fdd397f524cfd777d7401a7b80c4cc1d662d5ab1a4ea9277f4a16a24e55",
+      "bytes": 777
+    },
+    {
+      "path": "assets/logo/SHINARI-2D-loading.gif",
+      "sha256": "46aaea6109732c1468fbc35a1f6946205d05b5dffd39258abb38b5e8bb21afe2",
+      "bytes": 2417767
+    },
+    {
+      "path": "assets/logo/SHINARI-2D-logo-official.png",
+      "sha256": "4387dfeaad6a9ab3d68ed9888d3711b441c4493280d465e36240f2709020e205",
+      "bytes": 818541
+    },
+    {
+      "path": "assets/manual/en/qs_1_input.png",
+      "sha256": "b3b0a1660ea459b81e324f0a3a00257379c836685f4dff1a6787c70fe930199b",
+      "bytes": 15666
+    },
+    {
+      "path": "assets/manual/en/qs_2_region.png",
+      "sha256": "0538f7082b38e1b2044cf25b7e78cbb032096f01f6fe17ea85faef85707a23f6",
+      "bytes": 158880
+    },
+    {
+      "path": "assets/manual/en/qs_3_settings.png",
+      "sha256": "6a171a0aa8efeb62b03d8f783256ec239cc36d1b0d02ca5f9be2fdc248fbd117",
+      "bytes": 23482
+    },
+    {
+      "path": "assets/manual/en/qs_4_run.png",
+      "sha256": "6a20aa2f8ef9ccf5f9a93958b35dddfbf224c98f9e5e0d25a6b3759739a96fdc",
+      "bytes": 36545
+    },
+    {
+      "path": "assets/manual/en/qs_5_results.png",
+      "sha256": "4f88e612b5c0f299f1a82753d3d2e4d698018f971ef794fd5cd4f89b7479d32a",
+      "bytes": 332031
+    },
+    {
+      "path": "assets/manual/fr/qs_1_input.png",
+      "sha256": "785edc56047fa161bcbbd9b003cfc28f36ce4876612575ac430d59fee3d2b788",
+      "bytes": 16239
+    },
+    {
+      "path": "assets/manual/fr/qs_2_region.png",
+      "sha256": "234b4f96a1c40a780bce0bee2f6bb41126f1f0ef4962b296b3d8dcffa4d4eedd",
+      "bytes": 161124
+    },
+    {
+      "path": "assets/manual/fr/qs_3_settings.png",
+      "sha256": "d63d271b25a09e6bd20af1a78d5e9dfbf7bfeb8984c5ac0d850be5cdb8417098",
+      "bytes": 22927
+    },
+    {
+      "path": "assets/manual/fr/qs_4_run.png",
+      "sha256": "2ecc8561ed0a7819b306b6a13cacc5f9102d5b33c037a3eebce042a92ae592ea",
+      "bytes": 39499
+    },
+    {
+      "path": "assets/manual/fr/qs_5_results.png",
+      "sha256": "b35e6193686897abd8e5c763a4298323638bd30229dce13c1fc13cb144242360",
+      "bytes": 330353
+    },
+    {
+      "path": "assets/manual/ja/qs_1_input.png",
+      "sha256": "fc2584e9c3da7ac9291e09a2116f118cf1d3c0875ad55c4eddfe98d4ec330ea3",
+      "bytes": 18624
+    },
+    {
+      "path": "assets/manual/ja/qs_2_region.png",
+      "sha256": "612705e8ac8ee64fd51e61bde92f3ea9fe2796b603ad7fbe3b2f448fa7d0cede",
+      "bytes": 162688
+    },
+    {
+      "path": "assets/manual/ja/qs_3_settings.png",
+      "sha256": "35a00b400fca541f6f4e25f0a6d25215561842b8ee942071afdbba76a6ab82d3",
+      "bytes": 28063
+    },
+    {
+      "path": "assets/manual/ja/qs_4_run.png",
+      "sha256": "11fa315e09129ecb35ad89e621375fe8660c7f8e16b528bb73669cc67063b94f",
+      "bytes": 43372
+    },
+    {
+      "path": "assets/manual/ja/qs_5_results.png",
+      "sha256": "41a376dedc997ba94bb94fc64891c24753ba15a65e6f697ab478a5106579fcf5",
+      "bytes": 322993
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "2cfb761f4321ad86517a4a6bda39995f657e56d3358b16f8ffbecaf45cadf82f",
+      "bytes": 2116
+    },
+    {
+      "path": "GETTING_STARTED_JA.md",
+      "sha256": "360c28c0dbc356736ef996cc459000e1c63529ba980e7a6f5aa32ee2af40a17f",
+      "bytes": 25101
+    },
+    {
+      "path": "icon.ico",
+      "sha256": "62c1c5087a4d1303e7bd0ca97cd0b8044fec90fc974673bb967a7f34e0bab279",
+      "bytes": 136644
+    },
+    {
+      "path": "icon.png",
+      "sha256": "cb6a09898cc7c201137e9c68f407a5ad3ff134f0a34b133708d683d2d9c5f8f7",
+      "bytes": 692816
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "7240df31ee9f1efdf7aa2a7a9847e0bd148f7887c104006316504c8a3d9312e1",
+      "bytes": 1104
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "5c93364190cc5bb6451b904efbda0a6c39cf415f188819575b265dd3aec767ec",
+      "bytes": 1859
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "04d9a7052012c6c7d18a7088b962a78bdc74d9feddb079e527f9fa3f5d71d022",
+      "bytes": 130
+    },
+    {
+      "path": "README.md",
+      "sha256": "e91f092a164f88d6cf41216e002f7c4ebaef8ebc7034764baa6b431ec060add5",
+      "bytes": 21625
+    },
+    {
+      "path": "REFERENCES.md",
+      "sha256": "fde47513043c084f6c5f0c71f5872f96204faef2c12bb126cb0eee96a1e63ff5",
+      "bytes": 16450
+    },
+    {
+      "path": "requirements-audit.txt",
+      "sha256": "de722a7a9413ae1d929280d91103647d492256346c90eaa05b6d895a40f1fcaa",
+      "bytes": 874
+    },
+    {
+      "path": "requirements-mudic.txt",
+      "sha256": "3834a39c515b6e5c6ec3c70d9d775578200a30b628fc43ca955e62164c77a33e",
+      "bytes": 626
+    },
+    {
+      "path": "requirements-release.txt",
+      "sha256": "c383fb6a8eee6f4cbe1528a1c084983a5c8ec1e0d1e7f268cad74e153f92f9a0",
+      "bytes": 829
+    },
+    {
+      "path": "requirements-test.txt",
+      "sha256": "e4543f1509a729b5f3706e571c58e086f3cb38940bcf6b51aa45cab763e79cec",
+      "bytes": 69
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "7d300537a7d0005256ddae0654971ba5906e687a388b22047306743f7656a8a2",
+      "bytes": 806
+    },
+    {
+      "path": "samples/README.md",
+      "sha256": "6bc95064b6120a48ebb6283bf3aba1ff7725ec1df8bdecb41620e237b879dcbe",
+      "bytes": 6543
+    },
+    {
+      "path": "samples/SHINARI-Logo-2D.dicproj",
+      "sha256": "550753109965e355c3f9e9022f5fa3a4e1f65df9b33316a0c2953402807459b2",
+      "bytes": 5512211
+    },
+    {
+      "path": "samples/SHINARI-Logo-2D.tif",
+      "sha256": "892fd3c7153fab3fba8b8eefe1dccb0c14454c2cfcbf62d0d84495a0f939d4fa",
+      "bytes": 2885980
+    },
+    {
+      "path": "scripts/capture_release_environment.py",
+      "sha256": "7fffebcd886b34bfe5fd271d5f71160b8c859c84c207aed8e7cc936c8b845843",
+      "bytes": 49438
+    },
+    {
+      "path": "scripts/check_startup.py",
+      "sha256": "20a86da7a7a216a8b7157e031dcd8cb6397436f422e606e3d667e4cc7203857f",
+      "bytes": 3432
+    },
+    {
+      "path": "scripts/gpu_qualification/audit_wide_fast_math.py",
+      "sha256": "7463c76831bbf638c66d358d860c74a09b659a78e77003ec7afe1a7276285537",
+      "bytes": 13616
+    },
+    {
+      "path": "scripts/gpu_qualification/benchmark_shinari_2d_product.py",
+      "sha256": "cea40a672e4037c9dd334913e955755302d8466c5441b0699f58d5310fcfd4be",
+      "bytes": 38697
+    },
+    {
+      "path": "scripts/gpu_qualification/check_current.py",
+      "sha256": "44658bd9a92f6f3efb02515fdf522be97abab0c833b0cec82e71437cd61bae96",
+      "bytes": 1881
+    },
+    {
+      "path": "scripts/gpu_qualification/check_installation.py",
+      "sha256": "de706f1782ea7ef4e3ee3022a9bbe9bed8259be658a6ccdb4bd7f9056e7ea338",
+      "bytes": 7765
+    },
+    {
+      "path": "scripts/gpu_qualification/detect_nvidia_gpu.py",
+      "sha256": "520acf48c29af3a550aa1c518fafe547347c9e00b1311165e14a317c8d13e130",
+      "bytes": 5805
+    },
+    {
+      "path": "scripts/gpu_qualification/extension_contract.py",
+      "sha256": "dd2bd9d356bdd9990a18e37998b7d3183d96353b907c91a549c79633be3b72fc",
+      "bytes": 5896
+    },
+    {
+      "path": "scripts/gpu_qualification/keys_template_warp.py",
+      "sha256": "18c5c8970a9b499f7cf05ec8066c392d02d1c1dd7321a12580fee1c07bfc19b6",
+      "bytes": 10090
+    },
+    {
+      "path": "scripts/gpu_qualification/qualification_stateful_contract.py",
+      "sha256": "8d8950942fa06c93b1017c1c01bbd8e40b8af7cb3b7fac6d5aa76ba750ec4e90",
+      "bytes": 17969
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_product.ps1",
+      "sha256": "01a7fe7a7c71adcd7ca6833aa352c0ddfff583f8b90f2d53433bd5577277da6e",
+      "bytes": 24883
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_progressive_carryover.py",
+      "sha256": "16ec47e853336e3d4bac1623b9d511bc5ea785dcfeaeba83438d3c5e9d34d66a",
+      "bytes": 37011
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_reference_modes.py",
+      "sha256": "9864d5cd80cc27b1f8c931e78f3762f6d4e7429a255d35dce12986192f94e604",
+      "bytes": 16676
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_shinari_2d.py",
+      "sha256": "5188d8cf7d8210d7b5d98c7211937e21e055746981b396d22f2fe0b52fc24cee",
+      "bytes": 42096
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_stateful_long.py",
+      "sha256": "4f7dc9fe8e587d2efd64bab6db01552a118758425a7562cfc972551c06232094",
+      "bytes": 20516
+    },
+    {
+      "path": "scripts/gpu_qualification/qualify_stateful_transitions.py",
+      "sha256": "e54e18205d80b0bab08cfafad7a2e6d0bdfc96061befa90d3ff69114c731ea1b",
+      "bytes": 14944
+    },
+    {
+      "path": "scripts/gpu_qualification/record_product_qualification.py",
+      "sha256": "8309215408f0703f3139e55101d1b15fe12b09654ff735b1acd5049ae71bda33",
+      "bytes": 41338
+    },
+    {
+      "path": "scripts/gpu_qualification/setup_runtime.ps1",
+      "sha256": "302359caf1598a6bab33d772be5acffb3696fc93b9ecbac9d1583ab4e00d0e68",
+      "bytes": 15026
+    },
+    {
+      "path": "scripts/gpu_qualification/soak_cuda.py",
+      "sha256": "57c64b049947d8f4be8a6f9936819d3b85209fbcb161161837d4f350d4847645",
+      "bytes": 20407
+    },
+    {
+      "path": "scripts/gpu_selfcheck.py",
+      "sha256": "84df15b10905978a37a87f6b2cc2e0048c7f2162237b33de46cc50b764230546",
+      "bytes": 80727
+    },
+    {
+      "path": "scripts/launch_app.ps1",
+      "sha256": "07b1ab3a2253c960dcf25ab56858752649aa98edea74116259e110cafadb85d9",
+      "bytes": 21636
+    },
+    {
+      "path": "scripts/preprocess_app.py",
+      "sha256": "de999b8186b6f3079cd7b8d57be7ac286422c5c56813dac29c54e0efec8b633c",
+      "bytes": 2369
+    },
+    {
+      "path": "scripts/preprocess_batch.py",
+      "sha256": "48f37d9f69562df78ab5b44c13967b82347adaa78bb354f591cde30a358b8725",
+      "bytes": 37429
+    },
+    {
+      "path": "scripts/run_tests.ps1",
+      "sha256": "597b7dd61093960ebc913be5f933521aec06c7090b1c4b9b0e399fe48cb16bf8",
+      "bytes": 33469
+    },
+    {
+      "path": "scripts/verify_runtime.py",
+      "sha256": "d4dd1664da96db931979f0a25c2c45c1fb6cf1ddbd6e1640ba9a6c00958f293b",
+      "bytes": 9608
+    },
+    {
+      "path": "setup.bat",
+      "sha256": "61d316213886eb336c4f9607ef45c31551749d5a573f22e0c20cd159e6f16999",
+      "bytes": 1825
+    },
+    {
+      "path": "setup.ps1",
+      "sha256": "a204daba619e0a217a08429a8704839a21014bab80168316d33e88cadeea109a",
+      "bytes": 69887
+    },
+    {
+      "path": "SOURCE_COMMIT",
+      "sha256": "fb77e39efd337206ca9d63576d5478aa74afcc4734936acef23ef5fd61ed52fe",
+      "bytes": 41
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "5893a8fef41fbeffca099df140a667d45b8b93c3f88821db9bc7c882f5118484",
+      "bytes": 38
+    },
+    {
+      "path": "src/core/__init__.py",
+      "sha256": "264aaa50e3ba7b1577b64e1792bfa1e2ffc8671d563047358f0ffb5fb122c3d3",
+      "bytes": 588
+    },
+    {
+      "path": "src/core/analysis_input.py",
+      "sha256": "21a273306352bf9727f8b88a0b1490bd32c025a8dbb5096dcd24e5ab533ae6cc",
+      "bytes": 10272
+    },
+    {
+      "path": "src/core/carryover_review.py",
+      "sha256": "3320ef57fec0542b92851b81d75d34627f6d775f62f54bf51d1830d36ae569a7",
+      "bytes": 19332
+    },
+    {
+      "path": "src/core/correction.py",
+      "sha256": "1dbe2c75762c3105b3fceedfe73d4393a8826ab68660538966ef938ddfe09e47",
+      "bytes": 51890
+    },
+    {
+      "path": "src/core/correlation_rematch.py",
+      "sha256": "c22e9aaf8d94c1b4e9738051ee372630c35ad2734f959047bc4db0f463960e31",
+      "bytes": 31114
+    },
+    {
+      "path": "src/core/cpu_point_execution.py",
+      "sha256": "0d179a2ecfb055c2cd2dbc88475ac6a4014d511721cf3320561ec3ecc5d8d8a9",
+      "bytes": 15622
+    },
+    {
+      "path": "src/core/cpu_point_policy.py",
+      "sha256": "0ba5b44bd99a50894f14b6ee241d6741be2cc21480a9807c653f13cf7f095070",
+      "bytes": 6217
+    },
+    {
+      "path": "src/core/dic_engine.py",
+      "sha256": "c6e2312aa60cebcd67d2494faced4d4bfa3c120f77aa0eb2beab55201eb3e93c",
+      "bytes": 423319
+    },
+    {
+      "path": "src/core/global_motion.py",
+      "sha256": "39375f1c55b32f4faa8778a6d609a245a3249acdaa9a16fd88f46a7c031f782c",
+      "bytes": 13983
+    },
+    {
+      "path": "src/core/global_motion_sequence.py",
+      "sha256": "ea5a8ee0756a733a8b76d9ac64d552e5de8653e64c45186e9e4ef9bae4e76878",
+      "bytes": 5990
+    },
+    {
+      "path": "src/core/gpu_execution.py",
+      "sha256": "69763f49130538158c0dab8090a99af46b8173354b5e950a5051545614360340",
+      "bytes": 107166
+    },
+    {
+      "path": "src/core/hardware.py",
+      "sha256": "792792942834cec57f47e613a5b701ba45ec03f0047aee54e90e1b62d122aecc",
+      "bytes": 12498
+    },
+    {
+      "path": "src/core/imaging.py",
+      "sha256": "f5294c94819578be3ac5f9e70514e801ffc44c3c7f78689899b5e9482fc04251",
+      "bytes": 76155
+    },
+    {
+      "path": "src/core/input_errors.py",
+      "sha256": "015256a7143f01c65ae7c0226021264df4a21c82abb281331d7ae72a07e88a55",
+      "bytes": 1188
+    },
+    {
+      "path": "src/core/io_handler.py",
+      "sha256": "37b6af6ee15493da8434e2ec9ed9a1ff80d3aa6aa8c105e0f8030bbad5b0d0ab",
+      "bytes": 237625
+    },
+    {
+      "path": "src/core/mudic_advisor.py",
+      "sha256": "25496d1153bfd5bf52ce9f00974c990371998b7447dedc22fcd91ca9b0643d73",
+      "bytes": 7719
+    },
+    {
+      "path": "src/core/mudic_reference.py",
+      "sha256": "bccce0bb7c590611eea80caf21855ff37d22d746c001a62e29ead0bfd8c0bd90",
+      "bytes": 13856
+    },
+    {
+      "path": "src/core/optimizer_event_sampler.py",
+      "sha256": "5e6a7d70db33dd820ede97950b29bd227987284220c14feb0e19e5a18eb160ca",
+      "bytes": 33364
+    },
+    {
+      "path": "src/core/optimizer_input.py",
+      "sha256": "92d0c8f60e06912841c56a95791ff174e9f05cded0937206afc09830a8fc08d8",
+      "bytes": 4892
+    },
+    {
+      "path": "src/core/optimizer_motion.py",
+      "sha256": "5cea8d28086d9b51e8109fbf58d887a49b7635891b18eb521679af04ba870a49",
+      "bytes": 19941
+    },
+    {
+      "path": "src/core/optimizer_parallel.py",
+      "sha256": "bc9d0ba7ad1d787e145c3a523999055bb7c4aafb56c676c7aac24a927679abc2",
+      "bytes": 17346
+    },
+    {
+      "path": "src/core/optimizer_postprocess.py",
+      "sha256": "ab4c625957417ee10ffb1e7bc4b804a06d20fd8079e8d518793bac490265a3fe",
+      "bytes": 2639
+    },
+    {
+      "path": "src/core/optimizer_stage12.py",
+      "sha256": "98e81f61437ebbf35330b9834410d5f48b33d8147dfc22151d9edaa2c5cf2f5f",
+      "bytes": 119643
+    },
+    {
+      "path": "src/core/optimizer_stage12_edge_v2.py",
+      "sha256": "e8b168d26c7d884ecf10a1e7b5876e0788a95a0ca8a610d7f191a9a437df3739",
+      "bytes": 56441
+    },
+    {
+      "path": "src/core/optimizer_stage12_settings.py",
+      "sha256": "bfd134eee1b6b9845b2b07c2936d406cbf07c3dc5d61394690acfee00e508269",
+      "bytes": 674
+    },
+    {
+      "path": "src/core/optimizer_stage2_full_recording.py",
+      "sha256": "38381da0758c322f2d58d95ad02decf6ccbf3299b146da34e8a9321057db0e66",
+      "bytes": 18623
+    },
+    {
+      "path": "src/core/optimizer_stage3_known_truth.py",
+      "sha256": "5f50c397dd2b944b84df86d7a7b9819f8842fd18e9b9df1fdce43eb3e8ec3079",
+      "bytes": 194585
+    },
+    {
+      "path": "src/core/optimizer_survey.py",
+      "sha256": "5b711984ef69319584405d25dd504ece3a7a81710011caff7e05897d0323376b",
+      "bytes": 35743
+    },
+    {
+      "path": "src/core/optimizer_validation.py",
+      "sha256": "29cab639e787dfe3582f00b964e8e6fbe98ff94b85b34ac68e477f60b118eb58",
+      "bytes": 22906
+    },
+    {
+      "path": "src/core/parallel_batch.py",
+      "sha256": "922666046bdd1307cc225a0ad312bba286886664c239b472aff0cc6236b2abb7",
+      "bytes": 20250
+    },
+    {
+      "path": "src/core/path_safety.py",
+      "sha256": "a88b6ea70a8779c5f38c0b9e11498520d80dd4f7976ec665a9e4d8aaa90706a7",
+      "bytes": 2468
+    },
+    {
+      "path": "src/core/progressive_dic.py",
+      "sha256": "ad973b135e5efed46edd78e7e2203633bc18a1d878370a4e954bfed09a47ec46",
+      "bytes": 31175
+    },
+    {
+      "path": "src/core/project_read_storage.py",
+      "sha256": "49441c3a3bc5ea4feec28d6a0a4381cdac6fda317ba78d835cc34cecec9bce95",
+      "bytes": 46501
+    },
+    {
+      "path": "src/core/reference_builder.py",
+      "sha256": "70c8ccd5e93879b1ffa32b72748fc244807421b841613d8b2591f49f3cc804de",
+      "bytes": 13751
+    },
+    {
+      "path": "src/core/regularization_scale.py",
+      "sha256": "5e791bb86397caa6a5537e329c8472c327edd876a212586909edf2cb9fe039ea",
+      "bytes": 871
+    },
+    {
+      "path": "src/core/simple_optimizer_resume.py",
+      "sha256": "f096ec495daee98d754a1a44d15e3d570652a3bc6340c1bf817defce41a2f146",
+      "bytes": 47367
+    },
+    {
+      "path": "src/core/simple_optimizer_stage2.py",
+      "sha256": "6cf6b64338834ff80bc7561e8ddb1a6c15bb11a188008cd43052ca01cecbcae2",
+      "bytes": 83244
+    },
+    {
+      "path": "src/core/source_relink.py",
+      "sha256": "b08fdd08ed80a9d3ce80fdcce7e73d8b9691f91c8bd4908ca37ddd1a38985342",
+      "bytes": 19429
+    },
+    {
+      "path": "src/core/static_layer.py",
+      "sha256": "c72d5a735dddd5642ff2c69e78f947d1d136db0d61305aba1b9b905f012b9ca1",
+      "bytes": 148759
+    },
+    {
+      "path": "src/core/temporal_filter.py",
+      "sha256": "ed78638b8e0e994871d04a30c04ef55c9f1a13d4f84da9e8879fdab94514a04b",
+      "bytes": 26417
+    },
+    {
+      "path": "src/core/temporal_integration.py",
+      "sha256": "085403b508dd0c91536847907990563b6fd7bd5f7b1c5ed6a5cc71e9d4ae5ceb",
+      "bytes": 43077
+    },
+    {
+      "path": "src/core/video_exporter.py",
+      "sha256": "5c756f658974774ff89654ae768ae6f7e19ab995571d917a3a368543ac27c419",
+      "bytes": 10873
+    },
+    {
+      "path": "src/gpu/__init__.py",
+      "sha256": "94332095f6663295f3739f7d107a9435eada7eb6343b053f952a764e6d008850",
+      "bytes": 294
+    },
+    {
+      "path": "src/gpu/device_lock.py",
+      "sha256": "864d92072df1991569c8c55df06a4e94a6eb6a6a509318c9ce44a7a386b833b3",
+      "bytes": 3777
+    },
+    {
+      "path": "src/gpu/provider.py",
+      "sha256": "015a92ba68a83507c24ee9a467cc1445720391c6905347cfcfc693ccfd623ccc",
+      "bytes": 52402
+    },
+    {
+      "path": "src/gpu/sampling_probe.py",
+      "sha256": "fae0cca2b4644378bd76111bc7c03c4f7a43810fdeaa81f827bf261984cd731d",
+      "bytes": 6890
+    },
+    {
+      "path": "src/gpu/worker_client.py",
+      "sha256": "320f33cd20848abfe109030958780709852babfcb6c6425b04871ebeb3e221f1",
+      "bytes": 67224
+    },
+    {
+      "path": "src/gpu_worker/LICENSE",
+      "sha256": "7240df31ee9f1efdf7aa2a7a9847e0bd148f7887c104006316504c8a3d9312e1",
+      "bytes": 1104
+    },
+    {
+      "path": "src/gpu_worker/pyproject.toml",
+      "sha256": "a062a5ab705687cc98b1ba05c66fa2075bf7d5ba99341033065bc5722b702423",
+      "bytes": 916
+    },
+    {
+      "path": "src/gpu_worker/requirements-cpu.lock",
+      "sha256": "e3dca9a78a9533483b291fb0b3098cf7e16a421c2ce1ce9f087d9f0129c492d0",
+      "bytes": 157
+    },
+    {
+      "path": "src/gpu_worker/requirements-gpu.lock",
+      "sha256": "f85a329bac80f7e46643027de85d0b7ca132c545b1271b196e0b89bc3499138a",
+      "bytes": 446
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/__init__.py",
+      "sha256": "50bd4f660a58ec632f1de0e17ceeed07434d6e015a77a4dca5f2883b0f72c41b",
+      "bytes": 1356
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/adapter.py",
+      "sha256": "1dcf4aee32ad5ddf18eba5e65b3d2013e42dfe4dd25ca0358b9b46eabec9d0d7",
+      "bytes": 9221
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/capability.py",
+      "sha256": "7a1bfb2644c47de10f7702c37cfd9fa4da52edd3de621df11144db21fd1864ab",
+      "bytes": 7623
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/contracts.py",
+      "sha256": "af9b31fb53413639f5adc0c3447658728bd89a2e8596d127a80a99a90d11bba2",
+      "bytes": 7666
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/cpu_backend.py",
+      "sha256": "d395d62e26b7c1c58b688781e893656f9c4f7fc506e7d3ca93181cd97fcd2efb",
+      "bytes": 9460
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/errors.py",
+      "sha256": "74b5e32da68534fc855448e74ff577cc5eb3b9f9c201548d7339d53bc090d068",
+      "bytes": 1438
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/execution.py",
+      "sha256": "0809eec809e567137e03869a9754bf0620a34f9cee6662379de52c433678f98c",
+      "bytes": 34735
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/fused_backend.py",
+      "sha256": "838e79f590ca370d41171df018e8cee86241bf2e602443d36a92583daa3f5230",
+      "bytes": 69816
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/icgn_backend.py",
+      "sha256": "4d2a013593fb085bfb569d9b38aed436a5058d86efe2b307c301a04908533d50",
+      "bytes": 91194
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/icgn_reference.py",
+      "sha256": "e5be577c698ada072d51a9df1e88320645ee257d60aee437dd68adaed20d4053",
+      "bytes": 69013
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/identity.py",
+      "sha256": "4c15dd6dd23746d65a099626c1db058648c58a6da666b1d6de32b7846566110d",
+      "bytes": 2114
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/opencv_policy.py",
+      "sha256": "e0d4ba060743727591828f73406d7af8e9cc17436a0750370d27a10701a958cb",
+      "bytes": 6961
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/patch_correlation.py",
+      "sha256": "a0c6cbe968f6750854f2947e87fdd28b899cb1695941e09647573364b8b3a6dc",
+      "bytes": 5187
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/progressive_backend.py",
+      "sha256": "003f8fb2a38473361cf97afad2baeddfa0ef87129839b79a1631345284f76b44",
+      "bytes": 17736
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/progressive_carryover_backend.py",
+      "sha256": "cec2b84bd250a0264a76b6d9453130f30d9f8a6da1d75b43023bf608c49668f8",
+      "bytes": 55155
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/progressive_warp.py",
+      "sha256": "5d6e5e8e68479f7d39b6ac5477a1c00391b4e7ac7c7574f7ae2d36add1fb1ba9",
+      "bytes": 40102
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/reference.py",
+      "sha256": "b5889237afa0671a6ae385847b7120c95efce385ee6f8b75416d00f3b3c55538",
+      "bytes": 17689
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/remap_emulation.py",
+      "sha256": "85f58d5fe022d95dda5410df24a67e8db9f21550dc2a16c66587c638cf5797fb",
+      "bytes": 17088
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/stateful_backend.py",
+      "sha256": "c77cf9f06ef00784394424b796160b5f9e4da6604b262bc5345c585ba986f1d9",
+      "bytes": 49250
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/stateful_protocol.py",
+      "sha256": "0949050aa424782b7b69bc095e4528d5da52147080008e017b6d189f16ce584b",
+      "bytes": 27051
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/stateful_store.py",
+      "sha256": "26cc089375aeda39e583c6973e364232202a133e431587f42cb4ccd343c59859",
+      "bytes": 11201
+    },
+    {
+      "path": "src/gpu_worker/shinari_gpu_zncc/worker.py",
+      "sha256": "a17b0a4ceefb8d2ab531075620ae064d612efb059869f360b2c008ecbca3aa21",
+      "bytes": 38308
+    },
+    {
+      "path": "src/gui/app_window.py",
+      "sha256": "57765b39b2ae606cadcbc6977d80aaa3f670853e68b9841bb6ef65f279d85f51",
+      "bytes": 1106515
+    },
+    {
+      "path": "src/gui/assets/spin_down.png",
+      "sha256": "c862a11bd91bc260be246cecc21476add7a1082ed09b2fdc6f9d90fff004eb66",
+      "bytes": 339
+    },
+    {
+      "path": "src/gui/assets/spin_down_light.png",
+      "sha256": "2409b616d309436e484e1562a7e72282835f31b9cc54968ab62adf3a305501b4",
+      "bytes": 230
+    },
+    {
+      "path": "src/gui/assets/spin_up.png",
+      "sha256": "a8aa875349fad382b21303c2dd53cd9f020bfb79b9d2a14cf317200b8ce4e531",
+      "bytes": 344
+    },
+    {
+      "path": "src/gui/assets/spin_up_light.png",
+      "sha256": "df4634ddb51572db460d129296322a4b7db268f171dc60b6882917fce6eda688",
+      "bytes": 218
+    },
+    {
+      "path": "src/gui/background_frame_cache.py",
+      "sha256": "3b27e0fca87eec6a95bbfbad5f02e2e6edc09e9d59f3b8c52ea9bbbe89bef55c",
+      "bytes": 21932
+    },
+    {
+      "path": "src/gui/background_frame_store.py",
+      "sha256": "58527c4d620d30aa6d8b8c3721ddfc8a6db2620da395acb43c96280c2ed3651a",
+      "bytes": 5255
+    },
+    {
+      "path": "src/gui/batch_panel.py",
+      "sha256": "3f01069ff989ba40c8a705450a1eb18db8446cdf04b54878f63999c5eac807e7",
+      "bytes": 280945
+    },
+    {
+      "path": "src/gui/color_range.py",
+      "sha256": "5bbc6fadcb3d4300746a1a13a604fb273fdcab8ccfc1ddbe2bffc1251d9f3b6f",
+      "bytes": 6832
+    },
+    {
+      "path": "src/gui/display_cache_policy.py",
+      "sha256": "8720c0f9ce05193ad731792733535652cdb713fcc148d2f612aa2be69a7f4031",
+      "bytes": 33056
+    },
+    {
+      "path": "src/gui/display_cache_store.py",
+      "sha256": "05140738c5b46fd4c01f3927afb9570d9f5286f9975886edcbe26c53fb741cb0",
+      "bytes": 80724
+    },
+    {
+      "path": "src/gui/display_cache_ui.py",
+      "sha256": "1858726baa979a803f4d339382f91741ea745243e958f03e67e57ea45c299688",
+      "bytes": 11242
+    },
+    {
+      "path": "src/gui/display_preparation.py",
+      "sha256": "3b3d9edb0fc89975525a11b73977b5e9b25d7f5ed7b8bc08c76899352c29dab9",
+      "bytes": 61798
+    },
+    {
+      "path": "src/gui/export_reuse.py",
+      "sha256": "85e6b50303b1a1ccc3308a94c1a769c6e3be0beaf0b774afb06018779a7c54f6",
+      "bytes": 15253
+    },
+    {
+      "path": "src/gui/feedback.py",
+      "sha256": "880214e277cd98a1d19f1588f38fd1f394302b5df1c936d9d49e3e179dbf2b90",
+      "bytes": 18561
+    },
+    {
+      "path": "src/gui/feedback_transport.py",
+      "sha256": "27baaff075e4711fe025c5022204026f82a8af5860d6ba61a9bf3de142077024",
+      "bytes": 15271
+    },
+    {
+      "path": "src/gui/gpu_heatmap.py",
+      "sha256": "1198b91146f09599b16243d87bb863cc002b77834eb8ee2228515511a03e1e41",
+      "bytes": 26950
+    },
+    {
+      "path": "src/gui/heatmap_mesh.py",
+      "sha256": "7574ecdb5b5af1a70e9f7d924d018848b94e0136a811f7a3d411080383d721b1",
+      "bytes": 13437
+    },
+    {
+      "path": "src/gui/help_dialog.py",
+      "sha256": "7930942295129ba8cf05cb7719f9db76836cf2c9b280648cf1727c0b37b1728c",
+      "bytes": 3226
+    },
+    {
+      "path": "src/gui/help_text.py",
+      "sha256": "7e79a1ea631b9766eca1cdc9c9cdae7e4d41e90068bf4417d6bed8bcb97636da",
+      "bytes": 242850
+    },
+    {
+      "path": "src/gui/help_text_detailed_en.py",
+      "sha256": "85e39dce1f6dbd1cdfbc30947dbdf7d4a8f7bd0ee381a5a30a657a0d46f1a8d9",
+      "bytes": 198455
+    },
+    {
+      "path": "src/gui/help_text_fr.py",
+      "sha256": "426514156d86a2fdba13c09b8e5769e06476ccc8a4e72705530403987082798e",
+      "bytes": 255222
+    },
+    {
+      "path": "src/gui/imaging_panel.py",
+      "sha256": "e9f9f0e52064faffd0fcb7c1d8c7641053437ee3cc557f73449fe6e120ff2da3",
+      "bytes": 31744
+    },
+    {
+      "path": "src/gui/optimizer_progress.py",
+      "sha256": "5b33c838e73611c48437cccedb7e210d7f6352900112cf93b697e66463e92a22",
+      "bytes": 1475
+    },
+    {
+      "path": "src/gui/optimizer_settings_notice.py",
+      "sha256": "f6890f9a2c060519a4b88ded4991a72f54c1de7fd83e4962a2d480c195ce9b07",
+      "bytes": 1979
+    },
+    {
+      "path": "src/gui/overlay_composite.py",
+      "sha256": "65c0cbb0e5d7c2eaaf7ad9b67f567fe12f5d772ee9d14b83e879692b0e471325",
+      "bytes": 6929
+    },
+    {
+      "path": "src/gui/overlay_render.py",
+      "sha256": "164ecb9995a6a8ba793c7e9023f245eb09e3cbecaa20624b21cf0a1a9bf244cf",
+      "bytes": 9266
+    },
+    {
+      "path": "src/gui/plot_export.py",
+      "sha256": "03feb0cedec37a1f51451a9bc260643df30038a17c5a1659571a88fc0379d4cb",
+      "bytes": 19123
+    },
+    {
+      "path": "src/gui/preprocess/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "src/gui/preprocess/batch_dialog.py",
+      "sha256": "0843db1a3739cd6b1cfb9dfc71090d8b8c0f34148f78648ab1319e240bab309f",
+      "bytes": 64803
+    },
+    {
+      "path": "src/gui/preprocess/histogram_widget.py",
+      "sha256": "8e385ed7a940aa92e392b39f3d9086f2824792c49d3625b6f37749574b2bf692",
+      "bytes": 5581
+    },
+    {
+      "path": "src/gui/preprocess/main_window.py",
+      "sha256": "1bf2850c97fdf1f5afa6298ee2b2763ab8a0af017bb9807450a8293269fbba95",
+      "bytes": 76821
+    },
+    {
+      "path": "src/gui/preprocess/pipeline_panel.py",
+      "sha256": "13319773bd120c0fdd6b0a1d6ba74a1b052d05a48ce5e7335bdb658cf132576a",
+      "bytes": 15076
+    },
+    {
+      "path": "src/gui/preprocess/preview_pane.py",
+      "sha256": "fd794efc983931b7de583072c3957dcfb311084f7606438a89a36ecb7b386f0c",
+      "bytes": 23762
+    },
+    {
+      "path": "src/gui/preprocess/step_panel.py",
+      "sha256": "51e20111198fe896ca40339be2ab7107e5ce21a595c233010922117609ff806a",
+      "bytes": 69689
+    },
+    {
+      "path": "src/gui/progressive_subset_panel.py",
+      "sha256": "aaeaa1b83a1cd80fae7c464bbcf997d42e7ce4f9eccadda009b7b032237529c6",
+      "bytes": 12860
+    },
+    {
+      "path": "src/gui/project_changes.py",
+      "sha256": "5b3fcfbdd159bfbca969982c8e31fbf909f29714ccafbd687471f22d0708181c",
+      "bytes": 2536
+    },
+    {
+      "path": "src/gui/regularization_input.py",
+      "sha256": "ece100a94a9add8862be9721b9ccc8256998ddfe452fbcfaeee25d6ae795465e",
+      "bytes": 3443
+    },
+    {
+      "path": "src/gui/result_cache_queue.py",
+      "sha256": "da8af5d16bae4a38db31898127c8ccdf9b9afcef0208887d34977a56ea3dea68",
+      "bytes": 17841
+    },
+    {
+      "path": "src/gui/save_locations.py",
+      "sha256": "0f7dfd0fc7e3372a526a4e4f9280d14a18dfc9395759c5820fb00685d3b74459",
+      "bytes": 11453
+    },
+    {
+      "path": "src/gui/save_notice.py",
+      "sha256": "8a8bce4d012f76e9cc3f91939fd6a653eef22de0cedb64d3a98a92b57a33a2a8",
+      "bytes": 7689
+    },
+    {
+      "path": "src/gui/saved_settings.py",
+      "sha256": "206bc8d816766aa7b7d2d2d7d1e2397b0b9ca4eac687fc3a08a5a725e6753d06",
+      "bytes": 58515
+    },
+    {
+      "path": "src/gui/shell_window.py",
+      "sha256": "5154530564bf20e25d7ca287e4cf7690fd7450f32f1750bf6ea474678ca4b1dd",
+      "bytes": 17544
+    },
+    {
+      "path": "src/gui/simple_optimizer_report_dialog.py",
+      "sha256": "e34b89014fa3af65ec582d5d8ec8c1a2906378c9c2f5bbfe8dfcaab16520fa53",
+      "bytes": 45520
+    },
+    {
+      "path": "src/gui/stage3_report_dialog.py",
+      "sha256": "ad7d90d28e4d0013ff739214fdd550499a5fd372d925229ae9d5ac9868d1a591",
+      "bytes": 107662
+    },
+    {
+      "path": "src/gui/styles.py",
+      "sha256": "dde1303e4550b34cb51ce0d4bddf99a571e5fba24769b4eed13dbbf875054e98",
+      "bytes": 10139
+    },
+    {
+      "path": "src/gui/subset_timeseries_dialog.py",
+      "sha256": "1c9f49c81560df5351616feaa7e9e57aac3a0b8ed356d13a8e46f40f5a44f96e",
+      "bytes": 106622
+    },
+    {
+      "path": "src/gui/temporal_integration_panel.py",
+      "sha256": "919f94c1fb4ebe1de5a4fd35c18eaf127f2a881e5adaaccf01a74625c547e4be",
+      "bytes": 39854
+    },
+    {
+      "path": "src/gui/theme.py",
+      "sha256": "5304ac5f14b768093fb646959a16a106d54cdf7ade94988c4c1798523739584a",
+      "bytes": 12845
+    },
+    {
+      "path": "src/gui/ui_profile.py",
+      "sha256": "28f98601b1e5441f6a75a4e60da469f68bc7985f63211c0bbef77ea3f4a2a586",
+      "bytes": 6179
+    },
+    {
+      "path": "src/gui/user_errors.py",
+      "sha256": "ec0ef6c6b4a20c0ff673252b239219843df8675654b0d5fa0d16bb6d28d1a509",
+      "bytes": 27629
+    },
+    {
+      "path": "src/gui/video_export_preparation.py",
+      "sha256": "109dbe312491cbbaad2e8242207e715208c1a9d923e3ea4f1f123d961a016a63",
+      "bytes": 13347
+    },
+    {
+      "path": "src/gui/widgets.py",
+      "sha256": "c4a0d08582afa67b707df0a146b4d43238a5aef03a94c3d2d98f0cf3980b818e",
+      "bytes": 44410
+    },
+    {
+      "path": "src/i18n.py",
+      "sha256": "569f3dedbe993ce5085d9469faf547bef9eed9e08e0f884500abe79a374a3318",
+      "bytes": 5378
+    },
+    {
+      "path": "src/i18n_catalog.py",
+      "sha256": "189ca5635f978c3790d74c1f4a11da1d1bf19d5cf14f462cebc7757edecdf96d",
+      "bytes": 318928
+    },
+    {
+      "path": "src/i18n_catalog_fr.py",
+      "sha256": "87828c0c5effabb2482f72ca053d5fa9e1a20d0644f22d3240715743dd687bd3",
+      "bytes": 363850
+    },
+    {
+      "path": "src/i18n_temporal_research.py",
+      "sha256": "f56d69c1b9b29a0b726ca7a646780e7a86d78852181baa9592b3525b05546c1b",
+      "bytes": 9951
+    },
+    {
+      "path": "src/main.py",
+      "sha256": "7d5a1d2b6847160ff29bc287eaa79f329c56e7001bda50f094b8da40d3b8bb1a",
+      "bytes": 31048
+    },
+    {
+      "path": "src/preprocess/__init__.py",
+      "sha256": "ffb9e70187ddc5dc0aa048cc6d39cd8b0da4ca2da1a7c04ffacc4f72ede43e7c",
+      "bytes": 1380
+    },
+    {
+      "path": "src/preprocess/background_loader.py",
+      "sha256": "101549d12c4343b2b221f7da8fd08ed006702de24c6f5239aac3f33505587e12",
+      "bytes": 6367
+    },
+    {
+      "path": "src/preprocess/batch.py",
+      "sha256": "c3ee752efcbe1a3e8d4714206ec159056291807d92d8ea894c3428484ace4950",
+      "bytes": 59147
+    },
+    {
+      "path": "src/preprocess/composed.py",
+      "sha256": "e4d2a9a4a37da347543a501c2308ec50c0d13d8b2974e84378912cfdd6328b11",
+      "bytes": 8993
+    },
+    {
+      "path": "src/preprocess/exporters.py",
+      "sha256": "f8289f73eda7671dbb6ed59b84e2e567f53387531c2d2b858296419892a07ec7",
+      "bytes": 28071
+    },
+    {
+      "path": "src/preprocess/hardware.py",
+      "sha256": "62407b43980a28f66169ec8c24510dc79a3850678188ee66b51b88848b0febfe",
+      "bytes": 8700
+    },
+    {
+      "path": "src/preprocess/integer_output.py",
+      "sha256": "937b33e19f282bfb5f529f42cc7d6530ef0123bb63616745579c03dcaa492532",
+      "bytes": 15942
+    },
+    {
+      "path": "src/preprocess/output_transaction.py",
+      "sha256": "b4eca76e212f2dadf30101883a3e13fb5f8293585e09e81091fb596253a96aa5",
+      "bytes": 49191
+    },
+    {
+      "path": "src/preprocess/pipeline.py",
+      "sha256": "69d45892b824b97256c454d07eae99d682737bad1e83374fa6d76ba029bd63fe",
+      "bytes": 33043
+    },
+    {
+      "path": "src/preprocess/stack_io.py",
+      "sha256": "e6e962a841545fc958ada0ec2ea8cd94a0bed84975595fc4f0110f7e0da2038f",
+      "bytes": 24150
+    },
+    {
+      "path": "src/preprocess/steps/__init__.py",
+      "sha256": "6f5922b1fb4280811acffd35a7ea706d1bccc546e2e79f9ceabc3329d9250987",
+      "bytes": 2655
+    },
+    {
+      "path": "src/preprocess/steps/base.py",
+      "sha256": "812f4d6b4713e99f8ef6046a4851f112c3ceb2839f84c31e54f72911ca707007",
+      "bytes": 7536
+    },
+    {
+      "path": "src/preprocess/steps/bc_adjust.py",
+      "sha256": "6f4b575d309388f332f223aa1595076a07e284b9e4a2acf26fcdf1c33c21a402",
+      "bytes": 5792
+    },
+    {
+      "path": "src/preprocess/steps/clahe.py",
+      "sha256": "edbda693727065e522ee656880418ac33c76d71a84ccbf2a014642da4b65ed51",
+      "bytes": 6328
+    },
+    {
+      "path": "src/preprocess/steps/fixed_pattern.py",
+      "sha256": "3bc1658c4f40828a92edceb020ed74706a422649e92981ecc51f0754dcd763dd",
+      "bytes": 19360
+    },
+    {
+      "path": "src/preprocess/steps/fixed_uint16_encoding.py",
+      "sha256": "d4f16e21a89a067e8ebd86a51bb7a934b2d651cd3904e9a8a6c60ac10036d742",
+      "bytes": 9193
+    },
+    {
+      "path": "src/preprocess/steps/gaussian_blur.py",
+      "sha256": "a0211ed9651d1ecd5664891f40bf92c4963963c1f8bf1ca54eceb4e38a5c635c",
+      "bytes": 2211
+    },
+    {
+      "path": "src/preprocess/steps/i0_correction.py",
+      "sha256": "33e211229c83fe8e8473608ff60bc71f28256e82ac224f5cb280a28f7e144216",
+      "bytes": 7168
+    },
+    {
+      "path": "src/preprocess/steps/log_transform.py",
+      "sha256": "8dc39399a1202e7c79ae9ee7b878e8df5f7fb53c30b483d32bd635d2503527af",
+      "bytes": 3193
+    },
+    {
+      "path": "src/preprocess/steps/optical_density.py",
+      "sha256": "a2e556a6a6fcc2cb7302d8d0efa2a2946d82cdf7bb95c034e3707d82e7cae16a",
+      "bytes": 4920
+    },
+    {
+      "path": "src/preprocess/steps/outlier_removal.py",
+      "sha256": "f0e5f92b2d38410de7820d8e309cb1ffb86bd0da0311357d2d3cf2a14b245c0d",
+      "bytes": 3272
+    },
+    {
+      "path": "src/preprocess/steps/spatial_self_background.py",
+      "sha256": "17808d5a18c3a6a878100e8d28ab07b62f51c816a64c0656b1dec6318b850f02",
+      "bytes": 6099
+    },
+    {
+      "path": "src/preprocess/steps/temporal_average.py",
+      "sha256": "688f9220b0008cae50ace67ef60d038c6c47765ca3bffb194f0c67499bedc262",
+      "bytes": 7169
+    },
+    {
+      "path": "src/preprocess/steps/temporal_spike.py",
+      "sha256": "88a5859ed197504d6475a300c7325b7b6dacc5195601c43575bb8ffd8b99b2b9",
+      "bytes": 6362
+    },
+    {
+      "path": "src/version.py",
+      "sha256": "2fc8bf9088a2986913a57ce369f776bd1119e5270f330fdda05109013c54a421",
+      "bytes": 157
+    },
+    {
+      "path": "Start_Preprocess.bat",
+      "sha256": "c79606a773b0f8e9b65fda1681b5f1e7e3904b46868c61c79bd56cc8417fa706",
+      "bytes": 722
+    },
+    {
+      "path": "Start_SHINARI-2D.bat",
+      "sha256": "e4eb40d5113e63724b6e6df2de82ad38279b136dec5fe34c65aa7176fa132d7e",
+      "bytes": 716
+    },
+    {
+      "path": "tests/__init__.py",
+      "sha256": "30c7596cf2f709b62a381dd32b21d18bedf185fb310b3941eab38cf4c5953888",
+      "bytes": 47
+    },
+    {
+      "path": "tests/carryover_progressive_1183_baseline.json",
+      "sha256": "8b13f54fb41e48bd9eb31513a6e473bb78879b3fc3b4ede35fb6d5202fc63d84",
+      "bytes": 187796
+    },
+    {
+      "path": "tests/carryover_progressive_peak_1221_baseline.json",
+      "sha256": "82b01efe32e690f473318280ca150c787c7d1eee8a4c786f340416be803632ee",
+      "bytes": 116030
+    },
+    {
+      "path": "tests/carryover_progressive_support.py",
+      "sha256": "e6be222e9a824738cd6c24255eaa31a985b5ba12619fe48c1757b11526adfc39",
+      "bytes": 15814
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "3803ccbd0a8f5421f1dabcb04e2b9d0e7f30082a177ee311fe29ff3a254c82e3",
+      "bytes": 5764
+    },
+    {
+      "path": "tests/fixed_icgn_history_support.py",
+      "sha256": "67a37b5e8e6c60d968ac0e3d906ee97acad02ad258a50777a9c4a458d4e35b6a",
+      "bytes": 3982
+    },
+    {
+      "path": "tests/fixed_reference_icgn_1181_baseline.json",
+      "sha256": "4d593dd031e2f729f3654d5d020ef1b0dde711f3ef07c409f5e6e3c7f2346b8a",
+      "bytes": 12905
+    },
+    {
+      "path": "tests/fixed_reference_icgn_1626_baseline.json",
+      "sha256": "211f50955cf9ad6b36e2c606772783689b130589e07eae28369cee950df6ed50",
+      "bytes": 15257
+    },
+    {
+      "path": "tests/fixed_reference_t1_baseline.json",
+      "sha256": "69e2c38132147a4d6ba02dc7f73e61bd06adffa249cb06169cc187a04c2e0383",
+      "bytes": 86090
+    },
+    {
+      "path": "tests/fixed_reference_t1_icgn_1181_baseline.json",
+      "sha256": "745d903ce9615ce19b62296019bf1374b02d336e158010e11f9c10721529739a",
+      "bytes": 29162
+    },
+    {
+      "path": "tests/gpu_stateful_contract_support.py",
+      "sha256": "a5e4542f23055a08465a163b8cfbc7ef2967ebc47430b2a2b331c1297a74efbb",
+      "bytes": 7882
+    },
+    {
+      "path": "tests/icgn_candidate_support.py",
+      "sha256": "a5700d3a3b8f4703ab74544ebbb307e2f5049434c1bddcc291ef49c493437f98",
+      "bytes": 4400
+    },
+    {
+      "path": "tests/icgn_truth_support.py",
+      "sha256": "d84c51fed5ff6d211a865257f35fea6bf07a388a3aee300083c62538272abfb3",
+      "bytes": 20016
+    },
+    {
+      "path": "tests/native_input_support.py",
+      "sha256": "0fb73248a8c64a5c9fe249046cb18ba19eced94fa99d610666e6b5a57ba5ee26",
+      "bytes": 6935
+    },
+    {
+      "path": "tests/smoke_preprocess_batch_dialog.py",
+      "sha256": "b4873f5c921deef754b4e1c87cc8447e5940d99d18006d5e758a9d851101c874",
+      "bytes": 6088
+    },
+    {
+      "path": "tests/smoke_preprocess_cli.py",
+      "sha256": "f960257a6dddbcd7987bc3f63b02306f53c3d6ec3c80103455901bcfdcf754b1",
+      "bytes": 3291
+    },
+    {
+      "path": "tests/smoke_preprocess_gui.py",
+      "sha256": "63101fb187bc2f8d0d4109e10db78e80d75efae6789618c45bd2a35dc0f77770",
+      "bytes": 3589
+    },
+    {
+      "path": "tests/test_adaptive_icgn_tracking.py",
+      "sha256": "7813604ed4e09e49e22e47b4823687d65df2082b128df6b3fd65cfc322c21eef",
+      "bytes": 8290
+    },
+    {
+      "path": "tests/test_adaptive_parallel_state.py",
+      "sha256": "878ae2aec7f501eb48424bada99077803e85dfb6dff68c4c9af5a0cefab11ae9",
+      "bytes": 4326
+    },
+    {
+      "path": "tests/test_analysis_end_frame.py",
+      "sha256": "e28273fc227618bd2c5b6e774d5dd03620fab56b1ed5328219effdec11e31f13",
+      "bytes": 4819
+    },
+    {
+      "path": "tests/test_analysis_input_plan.py",
+      "sha256": "deb66277929b79495a80013b074d9c0314da92403af3b911694d2f9f00126736",
+      "bytes": 7116
+    },
+    {
+      "path": "tests/test_analysis_start_recovery.py",
+      "sha256": "ea39d854a8063ee7e290a0311ebba5c731db4929c82c2ebaa8463a61aa62d15c",
+      "bytes": 5427
+    },
+    {
+      "path": "tests/test_analysis_thread_input_mode.py",
+      "sha256": "de80695bc11e132b1d493f4c11068c685bf416a0906929f964ba9bf8e0386bdb",
+      "bytes": 45191
+    },
+    {
+      "path": "tests/test_app_window_state_regressions.py",
+      "sha256": "3a9da62ccc8e571cab389b4a3fcd03b02c7d2b3b13a1401c7318cb962ada232d",
+      "bytes": 51067
+    },
+    {
+      "path": "tests/test_atomic_file_exports.py",
+      "sha256": "38001d9caa196b7cfbe72fb6c3a98adbd97d5d1314b57ad6be0f43b194d1dcec",
+      "bytes": 9141
+    },
+    {
+      "path": "tests/test_audit_reference_wording.py",
+      "sha256": "e705777b646c0e7eb613b9e0d8300259d49a033b38df2f11d8aa847fb3d8632e",
+      "bytes": 5631
+    },
+    {
+      "path": "tests/test_background_focus_neighbourhood.py",
+      "sha256": "9cfd13e8461dfddfd50aa3363f5f59286648ee87da7347511d460ff7e24e2924",
+      "bytes": 5370
+    },
+    {
+      "path": "tests/test_background_frame_cache.py",
+      "sha256": "88b78776ee1725a2452ccf6d0cfd0662d8772ebafd289fecfc8fd0bdb29cb784",
+      "bytes": 25714
+    },
+    {
+      "path": "tests/test_background_frame_store.py",
+      "sha256": "1f320539dc0a6fa3a2f0711cdb76fb5777b06f3eca63fdd2e9cbbfc463853072",
+      "bytes": 7717
+    },
+    {
+      "path": "tests/test_background_preparation_ui.py",
+      "sha256": "8c5f898002171884cd1231d7faf499db812c3d25a7c3ff51ec5a83e80439b358",
+      "bytes": 5094
+    },
+    {
+      "path": "tests/test_basic.py",
+      "sha256": "8564ff14639833d286476498aeb13503b1a690ae13991c8ea6d953479e48ece4",
+      "bytes": 12879
+    },
+    {
+      "path": "tests/test_batch_analysis_enhancements.py",
+      "sha256": "dbe1658520ad2f65bb63dfbf2b37a1fcd58f7684aa024dcb4595e3fa74736391",
+      "bytes": 17059
+    },
+    {
+      "path": "tests/test_batch_combination_safety.py",
+      "sha256": "9a220314a2bd7c7a340122c248f75389ec4097f83c1ec73aee2c033b3951f89b",
+      "bytes": 50013
+    },
+    {
+      "path": "tests/test_batch_correction_priority.py",
+      "sha256": "380d737ab3773cf2b33f70e67dd177fde721dbf44cac858d2588be6157aa0055",
+      "bytes": 4601
+    },
+    {
+      "path": "tests/test_batch_cpu_gpu_retry.py",
+      "sha256": "f5458e7ed4a1b2cd7ee9ac27cdf17c29d2a0c0450a515f52e72dc298d66c503c",
+      "bytes": 5983
+    },
+    {
+      "path": "tests/test_batch_fps_cell.py",
+      "sha256": "1971ea5b7dee586e7ad693b0f5e436f0f1713d2f698cdb78408bac4d32fa2a11",
+      "bytes": 2431
+    },
+    {
+      "path": "tests/test_batch_frame_dimensions.py",
+      "sha256": "3b1e73d5013ee345e21866253e7590d7d5548b0adbec65deb6747a029643ae31",
+      "bytes": 6293
+    },
+    {
+      "path": "tests/test_batch_frame_processes.py",
+      "sha256": "687d6359f540761314a939c14066e0ac5f9899fa41614ea18294cc040086c02b",
+      "bytes": 14069
+    },
+    {
+      "path": "tests/test_batch_gpu_device_status.py",
+      "sha256": "d60c8f7f7d199437dea9eb58f2bc237a2f2a161d6896b656b13a04fc48289ecc",
+      "bytes": 19133
+    },
+    {
+      "path": "tests/test_batch_input_mode.py",
+      "sha256": "87dbf6b2ced0fcbf59120841cba24c427f745d76298d8ff0f4e4c188bac862aa",
+      "bytes": 21536
+    },
+    {
+      "path": "tests/test_batch_job_reduction_status.py",
+      "sha256": "354b8bfa50339fcbbe778eae185b780544bad69bb3c5959da10a68409967bdf6",
+      "bytes": 9979
+    },
+    {
+      "path": "tests/test_batch_native_thread_budget.py",
+      "sha256": "51a20ed47ea55752f025ea39df7ee6b38a08fcf1afa583fdf02048c1fea9e9ad",
+      "bytes": 6327
+    },
+    {
+      "path": "tests/test_batch_output_naming.py",
+      "sha256": "79f5ca2961c4e84960f98ad3d47a2bc3bfe5229bb3cfa8bd1ee922538d7024d0",
+      "bytes": 7729
+    },
+    {
+      "path": "tests/test_batch_parallel_language.py",
+      "sha256": "5293e1f30ca87c978d625e2cb44ad3053fec0ffa845a749f8d409319244f8c97",
+      "bytes": 6830
+    },
+    {
+      "path": "tests/test_batch_parameter_transport.py",
+      "sha256": "2b6e9f315a5b3d539e83c81d075a61501c8bfcdc987a95d0ea048aac1d69e269",
+      "bytes": 14399
+    },
+    {
+      "path": "tests/test_batch_pool_retry.py",
+      "sha256": "f561b27d56ff4d241938835f285671d60f965dde2d7ec5e37a721f28e5291f88",
+      "bytes": 21835
+    },
+    {
+      "path": "tests/test_batch_reference_config.py",
+      "sha256": "88065c38f153ca1ec6facb7c1bd694742cc21d6ec3404456b6d5de733472ed8b",
+      "bytes": 6256
+    },
+    {
+      "path": "tests/test_batch_run_layout.py",
+      "sha256": "5f7b55f24fb587c2cedc79bedac97268511e1c7852c9e24516f058a8735542e8",
+      "bytes": 6435
+    },
+    {
+      "path": "tests/test_batch_save_format.py",
+      "sha256": "f3d22f37ac5e42c01f3c3c2cecfc9ee36bf4616a338a24c0222319e15cdaba76",
+      "bytes": 34570
+    },
+    {
+      "path": "tests/test_batch_submission_and_manual_references.py",
+      "sha256": "7aeb0d3b23de0aa87bdbe1b1d66685478e7110c52a90dcc439e1a9256caec9b9",
+      "bytes": 2842
+    },
+    {
+      "path": "tests/test_batch_subset_csv_components.py",
+      "sha256": "401084f9bb023ec3a0dbc1c5ab2be266a280249727b34ba38b7759b96e53bf01",
+      "bytes": 10519
+    },
+    {
+      "path": "tests/test_batch_temporal_preflight.py",
+      "sha256": "bdd7a00457dc76d9078bfc6d5b3380a8a34f18ead10ff66bdadc3619c7135b74",
+      "bytes": 6578
+    },
+    {
+      "path": "tests/test_batch_unstarted_frame_parallel.py",
+      "sha256": "f75e12c0d6cafacc19403fef2c8eef9c129fc6e1446a735cd7294a3d98196be5",
+      "bytes": 13261
+    },
+    {
+      "path": "tests/test_bright_outliers.py",
+      "sha256": "f31adb7b35a9699034a50c04b47db0cc2699b768701242018f193cda733f63ee",
+      "bytes": 4045
+    },
+    {
+      "path": "tests/test_carryover_progressive_baseline.py",
+      "sha256": "d8c232c776d7bdb37ed4581079e3b27fa5c8435ea88e40158a09717cd1d54ddd",
+      "bytes": 2305
+    },
+    {
+      "path": "tests/test_carryover_trust_review.py",
+      "sha256": "bb7c267ab58d8c43fcc9803195416f7a5d2cdcaca68387f74274335be8d6e3b2",
+      "bytes": 10978
+    },
+    {
+      "path": "tests/test_checkbox_style.py",
+      "sha256": "2a6bf2c885ed40acb75039bd5318f77058cdb10229436f9d6b3fb0a71d55ae9e",
+      "bytes": 3032
+    },
+    {
+      "path": "tests/test_color_range.py",
+      "sha256": "eee0ee40f151c80548502bf19fb8fb210554bfcfea7bd3569d5c57f6bbbcc2fd",
+      "bytes": 20386
+    },
+    {
+      "path": "tests/test_controls_after_analysis.py",
+      "sha256": "11fb73c4976ac52c2155ba793a0d7f03b77b8458a6ff498464829f49c12f6664",
+      "bytes": 11432
+    },
+    {
+      "path": "tests/test_corrected_persistence.py",
+      "sha256": "60556a098fa6fbcd237165aade895e24a56bc6ee3cedf8942a136019801a66b3",
+      "bytes": 10014
+    },
+    {
+      "path": "tests/test_corrected_prewarm.py",
+      "sha256": "1174e0fe91d0e89b34875ce170a22a0d5a5a4e561b1bc4b4201429b1833701a0",
+      "bytes": 21455
+    },
+    {
+      "path": "tests/test_correction.py",
+      "sha256": "40ede88c5d6fd4ab553a94307627340df7071cc4fd9b653ea9723c864d746585",
+      "bytes": 35725
+    },
+    {
+      "path": "tests/test_correction_cache_notice.py",
+      "sha256": "3e346dd1b24f0c6fdf6af5c499ec835ed2e1e1ebf7413b3abb5a2d9c53b731c3",
+      "bytes": 6503
+    },
+    {
+      "path": "tests/test_correction_cache_policy.py",
+      "sha256": "e59ac2ab45274be9ae2d21ca93e785bbf83b9b13e87699d6be32605a61ce83cc",
+      "bytes": 13542
+    },
+    {
+      "path": "tests/test_correction_geometry_cache.py",
+      "sha256": "fd23af99bd3665bd4d2613a2fffd96fd042b80f30b17b0323a46945a0f4b47b0",
+      "bytes": 9482
+    },
+    {
+      "path": "tests/test_correction_rematch.py",
+      "sha256": "759d2eb1283b8e35be9a567e9e6235e38281f3d25e86918836fac98803c3e811",
+      "bytes": 24835
+    },
+    {
+      "path": "tests/test_correction_unresolved.py",
+      "sha256": "73def63f22095bd9a395978d97455e1b7f5bbc6798dde7b3db9791cb40117cfe",
+      "bytes": 10245
+    },
+    {
+      "path": "tests/test_correlation_rematch.py",
+      "sha256": "7235c750fb248cd003621e86504c68ccba733a9c25ca9816a798ac007daaa2d2",
+      "bytes": 18131
+    },
+    {
+      "path": "tests/test_cpu_point_execution.py",
+      "sha256": "ceebadc84be57a3ef99a702b628b30c711a121ce818317eb0cecd584cf58444e",
+      "bytes": 17320
+    },
+    {
+      "path": "tests/test_cpu_point_gui_contract.py",
+      "sha256": "4af3099394da07d5af669475cece682d37ca03b00aebd1a15bd22a89048ed2b0",
+      "bytes": 13823
+    },
+    {
+      "path": "tests/test_cpu_point_policy.py",
+      "sha256": "d0b08a027650c788af930a24659ec9e1c0144ad915e546e061a2bdeb7b5e1ab7",
+      "bytes": 3955
+    },
+    {
+      "path": "tests/test_deep_combo_regressions.py",
+      "sha256": "73bc360937b1cdc9c420cce4b8f8d86fd00cfa7a45d4a1ca3a5cfd2c568bb0f4",
+      "bytes": 25884
+    },
+    {
+      "path": "tests/test_dialog_enter_key.py",
+      "sha256": "c9f87d2e595f227f5f89ff5bca08d9a211303eaaae7a746b39c36b57e58ac7cd",
+      "bytes": 2578
+    },
+    {
+      "path": "tests/test_dic_calibration.py",
+      "sha256": "6d5f309fca195729760068711acdc7f265e38c89fac82832d6bc62b26b8707e3",
+      "bytes": 26800
+    },
+    {
+      "path": "tests/test_dic_tracking_safety.py",
+      "sha256": "7999ddb7e0092d9bb657f5f2f5f42d428d4ded03beb76ec406f166f62a9c49f9",
+      "bytes": 13188
+    },
+    {
+      "path": "tests/test_displacement_reg.py",
+      "sha256": "adc060b6cd6ebc9b6f5405ff2d6d7970dbe1792d9c5b37146e5e0609162c5821",
+      "bytes": 4609
+    },
+    {
+      "path": "tests/test_display_cache_disk_settings.py",
+      "sha256": "3f7fde954ec1d5b3192339794a02b91d56b91b3e3e2681484b20df22d19af45b",
+      "bytes": 8755
+    },
+    {
+      "path": "tests/test_display_cache_gui.py",
+      "sha256": "b44b17df51f038ecb6a6e057075894b4503a9da7f88924faa4ecd2c41bff63a9",
+      "bytes": 22579
+    },
+    {
+      "path": "tests/test_display_cache_open_trim.py",
+      "sha256": "6ff1da9993c6659758d99d8300c4f7c714ce87ee2713e890e1996fa63dfa2981",
+      "bytes": 10006
+    },
+    {
+      "path": "tests/test_display_cache_persistence_limit.py",
+      "sha256": "a5d812090221f40ccbe2a265862d3e038c944bec7cf4513fe63c6e5623e8d7af",
+      "bytes": 21942
+    },
+    {
+      "path": "tests/test_display_cache_policy.py",
+      "sha256": "49cb3597368133f9cb037357ceb514cd7b64211151ef5772df8116ba48efdb6a",
+      "bytes": 27343
+    },
+    {
+      "path": "tests/test_display_cache_store.py",
+      "sha256": "d3e28e10b8d5704d8aa678693204a1886bcb3abd4a1f179c027bb6823be621a5",
+      "bytes": 36598
+    },
+    {
+      "path": "tests/test_display_correction_cache.py",
+      "sha256": "37166578f2d004445aeb7d2116d9899c19ee1776ceae550e556a1ccdccf88b85",
+      "bytes": 6481
+    },
+    {
+      "path": "tests/test_display_correction_independence.py",
+      "sha256": "8ce67abf08b128f6d9e04c7d44fde10274dc054272e5c3684560e095138af859",
+      "bytes": 19140
+    },
+    {
+      "path": "tests/test_display_identity_alias.py",
+      "sha256": "117b7f5d27cea0d7889260d7e7ed84e0f5c50d078425dec0e38ecc7d767f328e",
+      "bytes": 14859
+    },
+    {
+      "path": "tests/test_display_input_digest.py",
+      "sha256": "91ac51da20768140c941b587394ac0c194a196fb4e6d5e20e9ac0c89edbc6330",
+      "bytes": 6699
+    },
+    {
+      "path": "tests/test_display_kernel_identity.py",
+      "sha256": "88dea9780734448e7540e9fa476fbcd627baa2064a9089106f14b8b6815a3ac3",
+      "bytes": 10745
+    },
+    {
+      "path": "tests/test_display_mapping_precision.py",
+      "sha256": "03047918b072b343ca93bdeed95d68c11f294df8c33c130778572b2d15a73d53",
+      "bytes": 3166
+    },
+    {
+      "path": "tests/test_display_preparation_lanes.py",
+      "sha256": "1b20216300ae5ec9a9c1227246dc561060b10b78b49702a58dbf12c0aecf2905",
+      "bytes": 40945
+    },
+    {
+      "path": "tests/test_display_preparation_process.py",
+      "sha256": "524c569037f23b55cb92e29df10a4f97e80b4daf1b3c13c590683a1a7a9f7f11",
+      "bytes": 25538
+    },
+    {
+      "path": "tests/test_display_prewarm_order.py",
+      "sha256": "36f562597a5e25fd9bcf058da12a4d7a522c69717cb685ed023dda7d0a3f698c",
+      "bytes": 8394
+    },
+    {
+      "path": "tests/test_display_redraw_reuse.py",
+      "sha256": "072ac81da3dcee1fb6de35c03c51338bc569cf1046c319e74d507f7b6347d8c4",
+      "bytes": 10103
+    },
+    {
+      "path": "tests/test_dormant_sequential_reference.py",
+      "sha256": "d06696c6c52a44c1340caa19f68ef0524eb5dbae68eac9ecb9a19be2149f4459",
+      "bytes": 16267
+    },
+    {
+      "path": "tests/test_english_list_join.py",
+      "sha256": "39288bace8f156b174b02a730e41bfeaf31c485f29de3a917a14c6503e208f9d",
+      "bytes": 2097
+    },
+    {
+      "path": "tests/test_export_destination_safety.py",
+      "sha256": "70213f8444f3f90bf0ac0f634e0a078f25b5becdb060b5feb1f100604ba56a04",
+      "bytes": 6705
+    },
+    {
+      "path": "tests/test_export_journal_retry.py",
+      "sha256": "71f2797ae060169598076dd4b5b8d759f048adc143497ff073fd52b525fb7436",
+      "bytes": 6924
+    },
+    {
+      "path": "tests/test_export_reuse_identity.py",
+      "sha256": "9cfb01e30e942f3814e5e6c10d0158c8aaef2ff2723a20899b4120399ade0111",
+      "bytes": 29830
+    },
+    {
+      "path": "tests/test_feature_combination_regressions.py",
+      "sha256": "8edb5c4fb95d9238abba01465fe95632a4e730ef7efe4fe9b2aff4fad94ecc7a",
+      "bytes": 16878
+    },
+    {
+      "path": "tests/test_feedback.py",
+      "sha256": "5f82b8d1872960e313265e0f4f15b6c23bf6621cc684197a8ba6c91a045858e8",
+      "bytes": 15219
+    },
+    {
+      "path": "tests/test_feedback_transport.py",
+      "sha256": "c5c085ef6d0771de213b2a22547d8b1c0ceedf62bedcdee217cb2b0d30780173",
+      "bytes": 12862
+    },
+    {
+      "path": "tests/test_filtered_display_availability.py",
+      "sha256": "632033f675e0fe0e8ecf572c4aa4be89dbb6df3c3fd736f51b7317e143a474a1",
+      "bytes": 20610
+    },
+    {
+      "path": "tests/test_filtered_view_background.py",
+      "sha256": "0e4507e5bef74471c568efd8e34455068361f609b1312f57b38589bbdc4756ae",
+      "bytes": 17193
+    },
+    {
+      "path": "tests/test_finite_strain.py",
+      "sha256": "097c7180aa06259387427db4e1b341e97246f3a5328009814006bd3fae48e21e",
+      "bytes": 18430
+    },
+    {
+      "path": "tests/test_first_run_sample.py",
+      "sha256": "b8e80a506634c9fc2f7f5ade296f01b48870e7a99a6c70522009abfe6db42a27",
+      "bytes": 29145
+    },
+    {
+      "path": "tests/test_fixed_reference_baseline.py",
+      "sha256": "8b46e530b327327e59e84d9abba2fa90d9cf1bdb8f42387f9bc2eb4592301666",
+      "bytes": 5448
+    },
+    {
+      "path": "tests/test_fixed_reference_carryover.py",
+      "sha256": "db81ed2e3fc962dfec476815bde92d7bb8bf539636508220cf0271e9cef35f1d",
+      "bytes": 21666
+    },
+    {
+      "path": "tests/test_frame_seek_coalescing.py",
+      "sha256": "2e24490d37bf925cfb13ab0b1beb3f1b69b6c90697adfeee817a4f3b76812003",
+      "bytes": 3870
+    },
+    {
+      "path": "tests/test_ghost_cell_repair.py",
+      "sha256": "a99fec591982f33ac4448e0c3b1df30d9e71a9fec6d3fc5a43817e777671eb29",
+      "bytes": 31262
+    },
+    {
+      "path": "tests/test_ghost_sample_count.py",
+      "sha256": "12cbf8a383563836ee4226fd434468e8ab34984150033f9663ce18eafc731fdd",
+      "bytes": 6898
+    },
+    {
+      "path": "tests/test_global_motion.py",
+      "sha256": "3329906f500fabe4292bf93bbbc898e27f0fda8dad23c676a0b4db17e09f28b3",
+      "bytes": 5383
+    },
+    {
+      "path": "tests/test_global_motion_batch_progress.py",
+      "sha256": "da4ac5416c2551304f06a62b58ac73fe4bde0758a50de584bc3d5cc5d57c182d",
+      "bytes": 31793
+    },
+    {
+      "path": "tests/test_global_motion_sequence.py",
+      "sha256": "54a6d225d779ed7a6f82e8837dd3d9356e3dc26103b0e0546cd88422686cba24",
+      "bytes": 9820
+    },
+    {
+      "path": "tests/test_global_motion_trajectory.py",
+      "sha256": "9ba88d2ea6b961e01710483790233d5462c3cd3a5666cf9239184273c9b3a8ad",
+      "bytes": 11672
+    },
+    {
+      "path": "tests/test_gmc_acceleration_route.py",
+      "sha256": "b225aea4e698c4a4c01d6a653b6cca5ee5748dead43ebcfd50b08933af646e87",
+      "bytes": 2260
+    },
+    {
+      "path": "tests/test_gmc_execution_routes.py",
+      "sha256": "c40e2e8418b1692f8f73ca03b88f34c4b8cbce2f4487b0764acb697a5dbd8ca6",
+      "bytes": 5475
+    },
+    {
+      "path": "tests/test_gmc_reference_gui.py",
+      "sha256": "2f3318218ec4b239fb2233698cc4cb223e21a3bbe2914b04f5b5fc5f83adc3a4",
+      "bytes": 10674
+    },
+    {
+      "path": "tests/test_gmc_thinned_gpu_sequence.py",
+      "sha256": "72d9b421aca0550960db132e1ebb4221721c6ad2ac8354eb38435a02c40ec3d2",
+      "bytes": 10268
+    },
+    {
+      "path": "tests/test_gpu_auto_setup.py",
+      "sha256": "09d08666d85c19939eacf985045234779b3b3c1a91391c042c1e6b8e50179fac",
+      "bytes": 35536
+    },
+    {
+      "path": "tests/test_gpu_binding_files.py",
+      "sha256": "7d0935cb4dc38bc861839b0731c1ffa3a93e8aaae209d80aaa9fe15b2c8ca9f5",
+      "bytes": 3808
+    },
+    {
+      "path": "tests/test_gpu_capabilities.py",
+      "sha256": "da2c4bf33a5f07be8186b8638aedb6cde8b2c2273f983661c9de024317324bc9",
+      "bytes": 23498
+    },
+    {
+      "path": "tests/test_gpu_carryover.py",
+      "sha256": "94771e17b5a86138189f6c94c6019fd8476300902d49563064f5738ecc0a7509",
+      "bytes": 29354
+    },
+    {
+      "path": "tests/test_gpu_carryover_speed.py",
+      "sha256": "78890ff59b51c9aefc2a0e4507f27ca3d762cc3033143290281327178071d6d5",
+      "bytes": 37010
+    },
+    {
+      "path": "tests/test_gpu_check_matrix.py",
+      "sha256": "f8154a7f3f9fab612db4761329639e07e2f4e1a7be71d7f40d23dae126b835a6",
+      "bytes": 22965
+    },
+    {
+      "path": "tests/test_gpu_conditions.py",
+      "sha256": "18fca39c7725c195bd32e44df3c50cc14a22ad7f2c383a16b649ab12a83b90cb",
+      "bytes": 6153
+    },
+    {
+      "path": "tests/test_gpu_current_contracts.py",
+      "sha256": "2df922e9b495ae46f6136eadd5a98b4dba659706cb0abb070c1b13a61781f60c",
+      "bytes": 5478
+    },
+    {
+      "path": "tests/test_gpu_device_status.py",
+      "sha256": "9ba21f6af2563572cba1c8c42bd3e2fca53dbecc4e9ce5c521f31b7d70b20424",
+      "bytes": 9026
+    },
+    {
+      "path": "tests/test_gpu_device_uuid.py",
+      "sha256": "bcc16648440613be2785a45a713d3497ff56eeff972603a30167c1cc14719d28",
+      "bytes": 10246
+    },
+    {
+      "path": "tests/test_gpu_execution.py",
+      "sha256": "e2e51b4922c27a5e5da08f92b0c8bac726203d5463848be20ba85bedf2bc72a8",
+      "bytes": 71128
+    },
+    {
+      "path": "tests/test_gpu_failure_codes.py",
+      "sha256": "8a6768dd12036cd4d0819b50d277a88fec6330f85dfcd402f2d50c43b5f91fdf",
+      "bytes": 3001
+    },
+    {
+      "path": "tests/test_gpu_fused_cuda.py",
+      "sha256": "1a1cea1e2c186fd4d4870805d50bcfabdd70d57ea64ea525e21b5b3cea8b1dd0",
+      "bytes": 9474
+    },
+    {
+      "path": "tests/test_gpu_fused_extended.py",
+      "sha256": "0fb4441d3a856f22686bde13f4a2bb651b56239790ba7c5996c8929b7bb4aa24",
+      "bytes": 6558
+    },
+    {
+      "path": "tests/test_gpu_fused_source.py",
+      "sha256": "a9aa3efeafa5550108eaf9f3d0f6382dc89503753482636767862962264fecd8",
+      "bytes": 3277
+    },
+    {
+      "path": "tests/test_gpu_heatmap.py",
+      "sha256": "4b5284cfe74a7d1ab706d1189e0eb09a587849b3ceb42d7529b48d6baa7fd458",
+      "bytes": 15569
+    },
+    {
+      "path": "tests/test_gpu_heatmap_integration.py",
+      "sha256": "e60be55bbb62ed7c059f88a515cb8605a94920899ab3feb3c9648248b9114169",
+      "bytes": 10991
+    },
+    {
+      "path": "tests/test_gpu_icgn_backend_source.py",
+      "sha256": "c3401a2a1a4b91f39f7117e4ce58319818ed240924c112c4b5bf24ae33b91ff6",
+      "bytes": 14072
+    },
+    {
+      "path": "tests/test_gpu_icgn_candidate_switch.py",
+      "sha256": "59794b3c9acfa267fc913326cd287500a500ab1db303f0b0cb4597753d4b8b8d",
+      "bytes": 33387
+    },
+    {
+      "path": "tests/test_gpu_icgn_capacity.py",
+      "sha256": "e62d65edf874395bd29ed4b9be768b939a6c4ced68959bfa0bea7c81b6b8cfad",
+      "bytes": 18307
+    },
+    {
+      "path": "tests/test_gpu_icgn_cuda.py",
+      "sha256": "555a935a27e7e2e8eb0106855b9ddbd9f2ce794ac0ea01751930f9930d403937",
+      "bytes": 31430
+    },
+    {
+      "path": "tests/test_gpu_icgn_engine.py",
+      "sha256": "42e035e240c819c3ec974cb416a93603b6311383cc36f3006c52b42b67716197",
+      "bytes": 15053
+    },
+    {
+      "path": "tests/test_gpu_icgn_protocol.py",
+      "sha256": "167c4cd34b1bf234372699867fac78cd9c31530f657f8a42a87a87c99504a3e8",
+      "bytes": 26921
+    },
+    {
+      "path": "tests/test_gpu_icgn_quadratic.py",
+      "sha256": "b8a36cf4ab7355dcf9fb9087419a5b80feb0277cbec87fb8d4101e594777c01a",
+      "bytes": 46403
+    },
+    {
+      "path": "tests/test_gpu_icgn_quadratic_kernel_text.py",
+      "sha256": "c612ec40914a4d1649ae4034bf9df7348ba5a2dd6b4ec7b6cd36bf9b9ebd9447",
+      "bytes": 17494
+    },
+    {
+      "path": "tests/test_gpu_icgn_qualification.py",
+      "sha256": "0e7e31cce321b38eec2f70879cb255542ecf33c4dea9cbad8a6be13394c36563",
+      "bytes": 58127
+    },
+    {
+      "path": "tests/test_gpu_icgn_reference.py",
+      "sha256": "037c9b7ccf24dead8a552d3ef635d0775b162ddae5f57369ecdbf20ccacf41f0",
+      "bytes": 11969
+    },
+    {
+      "path": "tests/test_gpu_icgn_remap_emulation.py",
+      "sha256": "845e6d8f2da57427cb5c947ab954416d25c9892c9f251f5c22d9179a50d5cec4",
+      "bytes": 8502
+    },
+    {
+      "path": "tests/test_gpu_image_edge_policy.py",
+      "sha256": "d17167ce76832ead46541b4cde74dbf69445f3ce4cea451220f38c0ccb99bf69",
+      "bytes": 6258
+    },
+    {
+      "path": "tests/test_gpu_installation_check.py",
+      "sha256": "c1bdb36f456634aa1c1a0fb040066c0305b2c2eeb4fef99e9a11da619c25c10a",
+      "bytes": 9647
+    },
+    {
+      "path": "tests/test_gpu_installation_record.py",
+      "sha256": "6575d21175e123acdf28364c431ed954f590c8c5e8883d773f21025fbd6a63af",
+      "bytes": 5974
+    },
+    {
+      "path": "tests/test_gpu_low_texture.py",
+      "sha256": "e7d1005e76d66c50ab4d0ff206d1536acbf8e7b6786d7b69dddaa1ac8e406a50",
+      "bytes": 5676
+    },
+    {
+      "path": "tests/test_gpu_memory_planning.py",
+      "sha256": "7d62719fe78b162b121dc8aeba5d5da3aae779f55fb8aa9c811d9b6e7c461f63",
+      "bytes": 1305
+    },
+    {
+      "path": "tests/test_gpu_nonfinite.py",
+      "sha256": "8087c64b997b2c953f0c06a1d70e8070ca387ce5337970bc3852b728a8de2e72",
+      "bytes": 10876
+    },
+    {
+      "path": "tests/test_gpu_progressive.py",
+      "sha256": "2318589fc3e52b2362661d3c7247b8a1becc113e1afcf1fac63f7c9f86e29582",
+      "bytes": 25309
+    },
+    {
+      "path": "tests/test_gpu_progressive_carryover.py",
+      "sha256": "625103ddb9714cb1d4261bec9247d7f889e1401c5fad0d2826af823249c3bbe4",
+      "bytes": 120762
+    },
+    {
+      "path": "tests/test_gpu_progressive_carryover_qualification.py",
+      "sha256": "9565732d8cbb88ba4f0c6d071ee9bf00e3686f91205b2b5d5373a070ea99eb8d",
+      "bytes": 23430
+    },
+    {
+      "path": "tests/test_gpu_progressive_qualification.py",
+      "sha256": "b590ab0673888c94cf5c0acd633f5f137bf071794aff79f24ebf2281715ca767",
+      "bytes": 9561
+    },
+    {
+      "path": "tests/test_gpu_progressive_warp.py",
+      "sha256": "a250b0d6c92ef9f5d582f5b01688f0dd18911f820724d28424693932e4efb4a9",
+      "bytes": 21183
+    },
+    {
+      "path": "tests/test_gpu_progressive_warp_cuda.py",
+      "sha256": "351325518560537a0363748f7114466f563949b5d4f37f652f40302779e28247",
+      "bytes": 19844
+    },
+    {
+      "path": "tests/test_gpu_progressive_warp_keys.py",
+      "sha256": "a31ebf7eec1ae6f920bebbbda4d8a28c982cdd299288b51df8fed6ff5b34e0f3",
+      "bytes": 70820
+    },
+    {
+      "path": "tests/test_gpu_qualification_fixtures.py",
+      "sha256": "65c67dc6afc2059d50e2b5f9d4ec8e61b9609392dbacef14aad362af4cef1688",
+      "bytes": 2738
+    },
+    {
+      "path": "tests/test_gpu_qualification_launcher.py",
+      "sha256": "a1d56ac5441d0c56e6e1858882e18d032bf90ba1f27d8f5f1ccc58224d29b000",
+      "bytes": 17181
+    },
+    {
+      "path": "tests/test_gpu_qualification_record.py",
+      "sha256": "dd964167a4bd655b0326351a0d540b50fd3988a51ca26433e5de7f840bd99f66",
+      "bytes": 57196
+    },
+    {
+      "path": "tests/test_gpu_qualification_recorder_validation.py",
+      "sha256": "dcf3e5f622e6eae373544214c89e3cf2b0ee09f444a427a96a0c894593b4e4ab",
+      "bytes": 16322
+    },
+    {
+      "path": "tests/test_gpu_reason_keys.py",
+      "sha256": "f4471b445fbe73203099eea5201bd0baa31751c36a139fc48a5e2269f62b30fd",
+      "bytes": 25669
+    },
+    {
+      "path": "tests/test_gpu_reference_qualification.py",
+      "sha256": "1778456223e174f519875492e5298aa352a677ade586b433b286bc26bbe9e19e",
+      "bytes": 5321
+    },
+    {
+      "path": "tests/test_gpu_sampling_probe.py",
+      "sha256": "0fa80755d094a5546540ceb7e0b4145ea1d4945fa0e0a600ef72e8f5682ed7a0",
+      "bytes": 10090
+    },
+    {
+      "path": "tests/test_gpu_setup_validation.py",
+      "sha256": "8a56a7e851d237145f19817dc432d4e28ca75dd22582abcc6a2ae9a65fe5dbac",
+      "bytes": 1452
+    },
+    {
+      "path": "tests/test_gpu_soak_report.py",
+      "sha256": "53d24709e038db8314e3f8b55f1696c05c2432ada03fb0a61c17f934aad983b7",
+      "bytes": 7238
+    },
+    {
+      "path": "tests/test_gpu_stateful_backend.py",
+      "sha256": "227c83f0bb657b6aad696291ac9685b82537fa2f7d47c8db9ef9e4bbffe6cb24",
+      "bytes": 22496
+    },
+    {
+      "path": "tests/test_gpu_stateful_contract.py",
+      "sha256": "3e674972819ffc0d8ba93a8a6e3e9227a1e5a25d6e07d7ab21baeae8ba28058c",
+      "bytes": 3980
+    },
+    {
+      "path": "tests/test_gpu_stateful_host.py",
+      "sha256": "3428264a34a974e491bae74aef85366b2130f509c742646e073701153bec2e83",
+      "bytes": 22350
+    },
+    {
+      "path": "tests/test_gpu_stateful_long.py",
+      "sha256": "16a3ce59a24f5a514dbff625b4abfd7c74ca45ee6475df3bf203f9821f60e354",
+      "bytes": 3867
+    },
+    {
+      "path": "tests/test_gpu_stateful_qualification.py",
+      "sha256": "739df099b9919b2e62f712b0ebebcfff7891bfe2a027286a060c4ebba5fbd3df",
+      "bytes": 3692
+    },
+    {
+      "path": "tests/test_gpu_unsupported_reasons.py",
+      "sha256": "7cb58f4b19fc328b71e23e7466aa256c94f6cb4810522894ab99c0d6bd726fe7",
+      "bytes": 24725
+    },
+    {
+      "path": "tests/test_gpu_worker_client.py",
+      "sha256": "ac94584828af7130a4dbe182f45609e64799324f14ff14e832d24f9d1bf2733d",
+      "bytes": 10128
+    },
+    {
+      "path": "tests/test_gpu_worker_parity.py",
+      "sha256": "ff5ee85b21812c56b7e35b4dfeeff0120477ca66839f459af9b04ad9f73f000f",
+      "bytes": 16667
+    },
+    {
+      "path": "tests/test_gpu_worker_startup.py",
+      "sha256": "7149e99e5a7d39270b82dfaed31411d0f3a564dd7f6c64196fda2cc2311aac7c",
+      "bytes": 15814
+    },
+    {
+      "path": "tests/test_gui_conversion_provenance.py",
+      "sha256": "3c6c683eb64ce688b38365e7f6cab226280b503f46dbdd59d9509eec69a9d8d7",
+      "bytes": 11938
+    },
+    {
+      "path": "tests/test_gui_focus_and_processing_restore.py",
+      "sha256": "fd90a712d0847aae159a9686e4ac897588389ee037b97e14abc7871485bbd8e2",
+      "bytes": 1961
+    },
+    {
+      "path": "tests/test_gui_smoke_analysis_controls.py",
+      "sha256": "6ba93e596b5f88971ec1834d9f82a47c52803ee880468b80b8d8305b0a2b69ba",
+      "bytes": 15801
+    },
+    {
+      "path": "tests/test_gui_smoke_batch_parity.py",
+      "sha256": "ee8beff57a83392cde16b49676f794ca25e8cc5f589c7d1de9336e910850890b",
+      "bytes": 10538
+    },
+    {
+      "path": "tests/test_gui_smoke_batch_tif_preset.py",
+      "sha256": "49786e2bfdd2f7556df09d7b3ef26da0ffacc0194a7cdd7c02bf1ce6d11a5b2a",
+      "bytes": 29875
+    },
+    {
+      "path": "tests/test_gui_smoke_display_offset.py",
+      "sha256": "6000b581c78a7ca692ae3d90c8fc7f15882ca371daf3f8ed71abeb57de9979a5",
+      "bytes": 27082
+    },
+    {
+      "path": "tests/test_gui_smoke_mid_sequence.py",
+      "sha256": "6abb8b8a0cf96a8d631a35aeb557d7ee013d748433b5f729925f4210143134ef",
+      "bytes": 64066
+    },
+    {
+      "path": "tests/test_gui_smoke_overlay_motion.py",
+      "sha256": "cb9a43d93bb9c3bb4ee7e5e3c27b9f7711c88454d07f207a8cc8b1a54b785d52",
+      "bytes": 10204
+    },
+    {
+      "path": "tests/test_gui_smoke_persistence.py",
+      "sha256": "0929781f6ae951736b0714edd552b60a681083a9b554b49908f9aaa38873f75c",
+      "bytes": 51379
+    },
+    {
+      "path": "tests/test_gui_smoke_reference_ui.py",
+      "sha256": "852920237b69a10b6a6db080672930357c0477b34b949b977c2e78fc774fab59",
+      "bytes": 31714
+    },
+    {
+      "path": "tests/test_gui_smoke_warning_failure.py",
+      "sha256": "692f0618cd538a060e651500346e4be69b47e773f21bbce7cfae6d8fe47e50f4",
+      "bytes": 55555
+    },
+    {
+      "path": "tests/test_gui_staged_optimizer.py",
+      "sha256": "5901896fb92de16edf285e6b9b984a79cb9c0b92d299bd0fa992a1e04f04800e",
+      "bytes": 16575
+    },
+    {
+      "path": "tests/test_gui_visibility_layout.py",
+      "sha256": "c54024bff3d330ee18d83f2bf716ccc115ef39d822d86cf26f3a93819f824966",
+      "bytes": 24250
+    },
+    {
+      "path": "tests/test_hardware_profile.py",
+      "sha256": "d192031f9cc137f171425578745c7919dbf2ab7c23c240b0ecdd3197f3359529",
+      "bytes": 5792
+    },
+    {
+      "path": "tests/test_heatmap_filtered_followdef.py",
+      "sha256": "f28322200d1e6b5421fd1c6de326855a0067c511733e287217404335805edc0e",
+      "bytes": 4038
+    },
+    {
+      "path": "tests/test_heatmap_geometry_contract.py",
+      "sha256": "4844d3b29505885c2d310e88979e4de3583abf09ba169afab75caa96b262f146",
+      "bytes": 9246
+    },
+    {
+      "path": "tests/test_heatmap_mesh_equivalence.py",
+      "sha256": "37478149640af3c2b920e60f11034e80e25cb408eadb4972bb4be39e1fc81a17",
+      "bytes": 4967
+    },
+    {
+      "path": "tests/test_heatmap_preparation_notice.py",
+      "sha256": "978286ea4b9e4ed4469a1bba560e5d3c61ee708fb296cbfd7cade91451e0c38e",
+      "bytes": 13309
+    },
+    {
+      "path": "tests/test_heatmap_principal_angle_periodic.py",
+      "sha256": "c2a40bda334fccb809e795090b9d288710cd5c4bafc00b2aef71ba468dd6d2b3",
+      "bytes": 23295
+    },
+    {
+      "path": "tests/test_i18n.py",
+      "sha256": "8117eef95cc3d7baaadf90616bf434800ecc8e4654f38f17611fd694137bfaa6",
+      "bytes": 57198
+    },
+    {
+      "path": "tests/test_icgn.py",
+      "sha256": "2972e7318175eed7ea99bdf66757418ff39fa436e6fca08230bf9e87a392e90f",
+      "bytes": 32793
+    },
+    {
+      "path": "tests/test_icgn_candidate_switch.py",
+      "sha256": "b0c6d8d1db082ee48ed9e8b399d43f589999d97c577c84e9de7c96e8992730af",
+      "bytes": 13669
+    },
+    {
+      "path": "tests/test_icgn_final_state.py",
+      "sha256": "8aebfb4008a3e493b581b9513e97cb1c5b20c31375cdc8a347f42b78cc4da85a",
+      "bytes": 8960
+    },
+    {
+      "path": "tests/test_icgn_fold_and_departure.py",
+      "sha256": "3af7828e4293d56d6035fddca810c2b7a6e851af1a56ee8362c9f0707dcd4572",
+      "bytes": 22098
+    },
+    {
+      "path": "tests/test_icgn_interp_legacy.py",
+      "sha256": "cbd5f0776f33ac17ae0a7f6c75e27c25939293a70881805c21e6d4781cf91d5f",
+      "bytes": 10230
+    },
+    {
+      "path": "tests/test_icgn_quadratic.py",
+      "sha256": "cecb13e68976bc47b65a7043d0eb5a452bb37b1c441d3d89d05c647520bd6b15",
+      "bytes": 31861
+    },
+    {
+      "path": "tests/test_icgn_sample_buffers.py",
+      "sha256": "4410ecd255ccd8b58b75268beb53dabefc972e91552ba1b3b847b26cd8004377",
+      "bytes": 7451
+    },
+    {
+      "path": "tests/test_icgn_truth_support.py",
+      "sha256": "2b02b7c013a81c5be4bcf3fc16f6d44be47516765b710218c1b9fb7be591d507",
+      "bytes": 7828
+    },
+    {
+      "path": "tests/test_image_edge_subpixel.py",
+      "sha256": "2df8ee39af3c540c1dd0350b6e8dbeb84c0968e3539bcb78741c607f214bfe9e",
+      "bytes": 8700
+    },
+    {
+      "path": "tests/test_image_intensity_provenance.py",
+      "sha256": "056eff888e7aab19267e8a5aae37c8f4ad86ab444930ac581d8b0bf1ad8abf97",
+      "bytes": 7189
+    },
+    {
+      "path": "tests/test_image_loader_analysis_input.py",
+      "sha256": "3d62524184f9f9d9258007187c03af6e4e5650838c5accd74cf9146bd11f6f52",
+      "bytes": 15371
+    },
+    {
+      "path": "tests/test_imaging_hash_cancellation.py",
+      "sha256": "aea48f9649e22b43b6b5c93dc04ddcb0c9ae5cccb9873069c82d8dd40239ae57",
+      "bytes": 6408
+    },
+    {
+      "path": "tests/test_imaging_i0_dependency_cache.py",
+      "sha256": "83d9f1e0ad6d9317236fdb47d03ae2fb8e8400fa2997bd7cb94ca650ed625490",
+      "bytes": 11901
+    },
+    {
+      "path": "tests/test_imaging_integration.py",
+      "sha256": "d09f88323504de7b4d13259f64f62caf1c7545cb68cf4d37dca37d523672d065",
+      "bytes": 53576
+    },
+    {
+      "path": "tests/test_imaging_orphaned_output.py",
+      "sha256": "76e80adaf1bbdab9f19839de4f7944ba9b299be48f57cd76012da0a3a70782b1",
+      "bytes": 22444
+    },
+    {
+      "path": "tests/test_imaging_preset_kind.py",
+      "sha256": "f1fa5a0cf72dcc2e2fbc9860c1431a3de02650676a3c66a34a4491362cccc47f",
+      "bytes": 4616
+    },
+    {
+      "path": "tests/test_imaging_roi_outside_message.py",
+      "sha256": "476ee6d123ea152df8404d190e21ec46a204d9e10292a40e8bd465535df7a8a3",
+      "bytes": 17502
+    },
+    {
+      "path": "tests/test_incompressibility.py",
+      "sha256": "b8854772444aa05252c8c10e0026001b29778f57cc3453bde32c311b46222c64",
+      "bytes": 8548
+    },
+    {
+      "path": "tests/test_initial_mode_choice.py",
+      "sha256": "c2fa5c041791326c61964f6e2dac0b5210aff312654dc8c8de0f6bc8ef93bffa",
+      "bytes": 14389
+    },
+    {
+      "path": "tests/test_input_media_ui.py",
+      "sha256": "3db1d618d5936cd1262fef7bf11ffa5fbbddddef8d1392eddc4b2945a7fd1038",
+      "bytes": 4156
+    },
+    {
+      "path": "tests/test_input_snap_fields.py",
+      "sha256": "a4f08a25656a6bf18d4bf7ab728efd141375e3e5b417fea8f3e3ea703311785d",
+      "bytes": 14153
+    },
+    {
+      "path": "tests/test_interactive_display_loading.py",
+      "sha256": "d69428469d88ddf2946d10200901090d84b2484cfa9ec59a65f79738a3878ae2",
+      "bytes": 4374
+    },
+    {
+      "path": "tests/test_interactive_result_preparation.py",
+      "sha256": "56f7aee217f621014818b570d0a9295ccc154d7c1087b37c472195d043eac154",
+      "bytes": 26125
+    },
+    {
+      "path": "tests/test_lazy_corrected_derived.py",
+      "sha256": "10b94b61a2700b55c1f9fa50671e6d51cd7cea9c7012bab58132a7a0901155dd",
+      "bytes": 27955
+    },
+    {
+      "path": "tests/test_lazy_derived_components.py",
+      "sha256": "b3e23e515fa50e4824885c938898125994bab3fb2ef88d64cb0ee624a568a51e",
+      "bytes": 29612
+    },
+    {
+      "path": "tests/test_legacy_interpolation_removed.py",
+      "sha256": "0f5ac82f4ac87ca980415183e934933d2764ca8b48497df24c541c67e762c2bc",
+      "bytes": 17166
+    },
+    {
+      "path": "tests/test_legacy_settings_notice.py",
+      "sha256": "127ace2e7e64648abbd15fd54d20056e191bda19080a9c8a20a5eaf0c10173d3",
+      "bytes": 14915
+    },
+    {
+      "path": "tests/test_load_notices.py",
+      "sha256": "e7745b6843e118c25b87e91d09faaa8c63828c20450d3f2eca59e72e5d7b74cc",
+      "bytes": 2498
+    },
+    {
+      "path": "tests/test_manual_failure_guidance.py",
+      "sha256": "e2ec6cdbb0d8d7d70ae8dec35da012704b3e849e436daff5f73719f67bca362c",
+      "bytes": 11381
+    },
+    {
+      "path": "tests/test_manual_semantics.py",
+      "sha256": "b53a44a2df74a5bde6699f152cc58986e097bec806470fe5cf663a56a8160e20",
+      "bytes": 16376
+    },
+    {
+      "path": "tests/test_manual_style.py",
+      "sha256": "711dd5babb71672582605585cd6a04d539f3ff4cd31b5cbb3e8a815ec6356595",
+      "bytes": 16398
+    },
+    {
+      "path": "tests/test_memory_boundaries.py",
+      "sha256": "cb2fa86403ac378e8346f699b69f9564d40bebb86db79e27b1e4e22f8a5d3590",
+      "bytes": 11186
+    },
+    {
+      "path": "tests/test_mudic_moving_mesh.py",
+      "sha256": "da4a159477415312e4c834f0aede0067058fd4acc9a0a30debaaf6fc028a262a",
+      "bytes": 7265
+    },
+    {
+      "path": "tests/test_mudic_physical_strain.py",
+      "sha256": "8330514a64285eb95781cd8e17c6df869691fd6cb1191576b9834368d5f86bd3",
+      "bytes": 8688
+    },
+    {
+      "path": "tests/test_mudic_reference_inverse.py",
+      "sha256": "b661cbcdfc7f838ad4f93cdc6a55021af9853901f7b6501a89bd38bedb3bee3f",
+      "bytes": 5754
+    },
+    {
+      "path": "tests/test_nan_smoothing.py",
+      "sha256": "125d99a163e3205bfb0774f33abca89b90c5392b084e2237548f89805cb69edf",
+      "bytes": 4150
+    },
+    {
+      "path": "tests/test_native_intensity.py",
+      "sha256": "fae26a21829e30ee2ab978ee37b6c2d665527eb57be89ac49eebd079b78aede6",
+      "bytes": 16550
+    },
+    {
+      "path": "tests/test_native_intensity_range_errors.py",
+      "sha256": "c93ceb911dedf230c7c767ce94f4d8ae83ebc5e8dac6955e0ba129c43446db31",
+      "bytes": 5890
+    },
+    {
+      "path": "tests/test_non_ascii_input_paths.py",
+      "sha256": "0eaa9163224c830b95a7d4f941566e59cd2a43592ba437ecba94ba0a2323b2c8",
+      "bytes": 20756
+    },
+    {
+      "path": "tests/test_optimizer_event_sampler.py",
+      "sha256": "2a27c28169a0c918aa5bc0dbd0d165d583df6b0306f9325aef6c3d3f6d93d3c9",
+      "bytes": 14683
+    },
+    {
+      "path": "tests/test_optimizer_input_retention.py",
+      "sha256": "7450c1f351601898f71db9da676a1a82e436ac6bd3932deefbc286f029683e67",
+      "bytes": 6355
+    },
+    {
+      "path": "tests/test_optimizer_legacy_removed.py",
+      "sha256": "ed72bb3778aa7a5bc2a4023ea65674f377762783983a3e153946b808dba1ce9a",
+      "bytes": 1978
+    },
+    {
+      "path": "tests/test_optimizer_motion.py",
+      "sha256": "3ce5f4cd24457fdf443ec398ffd815d8a5538d162e46b442cb612bc33a7cfc41",
+      "bytes": 9726
+    },
+    {
+      "path": "tests/test_optimizer_native_input.py",
+      "sha256": "1fc15d5021456f6ca1e933455b383012f0aa433b7ccfc0d924e52a3c19dfbaa5",
+      "bytes": 20800
+    },
+    {
+      "path": "tests/test_optimizer_notice_contracts.py",
+      "sha256": "ea27bd4afc153a4b3ecf45781cfb07a8ac35d64ea8982d331f357a8032da6ffa",
+      "bytes": 9063
+    },
+    {
+      "path": "tests/test_optimizer_parallel.py",
+      "sha256": "fac45a4ed2d2c64ae845ed7cc5df14efc4bd2141593b7b05d97a40aa78cac7ea",
+      "bytes": 40046
+    },
+    {
+      "path": "tests/test_optimizer_progress.py",
+      "sha256": "09e403e66b7c40098bc3d7b22e178fd6ef9f89d6557150b3f24dada4d12c2bf7",
+      "bytes": 1582
+    },
+    {
+      "path": "tests/test_optimizer_report_retention.py",
+      "sha256": "e71521a31a3c2ed104e60045ab30a6542a182eafbb151e9a210fb856037eed53",
+      "bytes": 5438
+    },
+    {
+      "path": "tests/test_optimizer_resume_path_length.py",
+      "sha256": "d8466a7811c95571629568ad7355c29e09c32cfe73d1659a6c191b5f7dd208d5",
+      "bytes": 8310
+    },
+    {
+      "path": "tests/test_optimizer_stage12.py",
+      "sha256": "9f28dbcdfc258d0b75a257ad053a35a882bd8c78a2f60c4b8719a4c65a34e28e",
+      "bytes": 75301
+    },
+    {
+      "path": "tests/test_optimizer_stage12_edge_v2.py",
+      "sha256": "310ec0b7eabc7f12895317173c10bcd622ca144da91fcb447d7e3a9b26164983",
+      "bytes": 37758
+    },
+    {
+      "path": "tests/test_optimizer_stage2_full_recording.py",
+      "sha256": "e48b79c94f76cdf9b71e5957887a694b0810bffde28be89cf7be5d111b991230",
+      "bytes": 7278
+    },
+    {
+      "path": "tests/test_optimizer_subset_range_odd.py",
+      "sha256": "132c0a0e8f066dd879df78f5ff3fe3ec926d50538acecd6ab381a4e5b9bdee3e",
+      "bytes": 1613
+    },
+    {
+      "path": "tests/test_optimizer_survey.py",
+      "sha256": "ffbec42b758f575cc2fc07838d14d70a4286f3515a3dedb6a8c8a93618a4ec1a",
+      "bytes": 14551
+    },
+    {
+      "path": "tests/test_optimizer_validation.py",
+      "sha256": "1061d12ff1b2266ba126a3cc8e70e6779b3564c58bf5d8ec1d92cb08fb670128",
+      "bytes": 19127
+    },
+    {
+      "path": "tests/test_overlay_composite.py",
+      "sha256": "9b96e54367dfc4076f582b0f7fb4fc7976e53a7abe778da5144df23006b00e75",
+      "bytes": 5931
+    },
+    {
+      "path": "tests/test_overlay_render_culling.py",
+      "sha256": "9836cca5fd14f6d6d547d89c052832f27338ed6f3243fa31eb7e4f769f077a51",
+      "bytes": 9742
+    },
+    {
+      "path": "tests/test_overlay_render_geometry.py",
+      "sha256": "37654278afb427091f153ef120dd40e1416fdd0724628ea0a543801898b39fc4",
+      "bytes": 9396
+    },
+    {
+      "path": "tests/test_p_strain.py",
+      "sha256": "39e315296ad29ec2cea798552fb7f1cc01eb46cefd159deeb475dcff9ad03cca",
+      "bytes": 9214
+    },
+    {
+      "path": "tests/test_packed_tiff_folder_read.py",
+      "sha256": "b7fe16fdaa2fe7d3d12c45df121c7ddc591075a937d399c1bddb72d4219201e0",
+      "bytes": 35902
+    },
+    {
+      "path": "tests/test_parallel_batch.py",
+      "sha256": "4da07105592f5b3f72bfdaa6f5c4972da6fccbfe5685f1ea43e0b0017e8cf398",
+      "bytes": 51761
+    },
+    {
+      "path": "tests/test_parallel_speedup.py",
+      "sha256": "b969a7aff8cb89f344bbebbbca8d0077734706fb2836399141c05f15ab403805",
+      "bytes": 3817
+    },
+    {
+      "path": "tests/test_path_safety.py",
+      "sha256": "e4131a679124f91e1c83c2c412184438d23a533b186e3e317a8f0ff36275a0a0",
+      "bytes": 1500
+    },
+    {
+      "path": "tests/test_pending_input_commit.py",
+      "sha256": "a5a3ccba8cbac6c4e9ca7d139e60ee36e7fb3b2b1728d4360ac337cdc8cd2b69",
+      "bytes": 6256
+    },
+    {
+      "path": "tests/test_playback_lookahead.py",
+      "sha256": "f99b362907b41ebb79d2077cc40c53f2ffd47be6e72a067b0379dd2e428938ea",
+      "bytes": 9876
+    },
+    {
+      "path": "tests/test_playback_pacing.py",
+      "sha256": "4e7382c73645310b3fd572df68b706416a4236bc58957cf0d91e4bec126c0059",
+      "bytes": 13010
+    },
+    {
+      "path": "tests/test_plot_export.py",
+      "sha256": "32ee5e9b967a05212762c5a5d977b59eafa1c5e1dd57b81d2419372a8a40710c",
+      "bytes": 12170
+    },
+    {
+      "path": "tests/test_plot_presets.py",
+      "sha256": "aa65c9418603ce754a62725cacac80eaa6ed6686692589a5ac5e22d21affae46",
+      "bytes": 13018
+    },
+    {
+      "path": "tests/test_preparation_notice_stability.py",
+      "sha256": "c4009768f75cccf31d3895779cc9c364cd20f7843e8f3b157c488451cf73293a",
+      "bytes": 29303
+    },
+    {
+      "path": "tests/test_preprocess.py",
+      "sha256": "b1fbc939a1df0842021c13bf2c3f487b4f72b46f72b689d771443f82a8bc7059",
+      "bytes": 5707
+    },
+    {
+      "path": "tests/test_preprocess_app_preferences.py",
+      "sha256": "41e636676d8ae9755dc3ac7b9b623f25eeec2e3c422f048ff121fa8a0521c00d",
+      "bytes": 3810
+    },
+    {
+      "path": "tests/test_preprocess_batch.py",
+      "sha256": "3408bbc70fa5565363fe5b3668b6d2eb252d39f571bc8fe11301ff52a1fb98c6",
+      "bytes": 32760
+    },
+    {
+      "path": "tests/test_preprocess_batch_cli.py",
+      "sha256": "1d107f081132054d0ecfaa34a8ef64a9085df013fd6741bbcd9fb308f361ba40",
+      "bytes": 29387
+    },
+    {
+      "path": "tests/test_preprocess_batch_dialog_lifecycle.py",
+      "sha256": "8882acbe649d3a549e7c7f6a0aae90a63320d243c444a9c6c8e2b70c655d3e36",
+      "bytes": 14640
+    },
+    {
+      "path": "tests/test_preprocess_batch_dialog_log.py",
+      "sha256": "c39edfc2f1d3f8dd360576c94f9d2c237b70782641897bd3b08939c6d59edb40",
+      "bytes": 4322
+    },
+    {
+      "path": "tests/test_preprocess_batch_dialog_preflight.py",
+      "sha256": "c0112f1ae9f2fd54d2a38d429968ef032d6795a6ebf53fcfa7838433c7a4e38d",
+      "bytes": 13423
+    },
+    {
+      "path": "tests/test_preprocess_batch_dialog_progress.py",
+      "sha256": "50d832c0de9721c490caf7c8b932762bae4eb09f83cf1dc22dd0414e24670600",
+      "bytes": 6605
+    },
+    {
+      "path": "tests/test_preprocess_batch_path_safety.py",
+      "sha256": "44ff09c20179bace6055c26b1e3c46d77275941a9c99ba9c4e20104460bf09a1",
+      "bytes": 8942
+    },
+    {
+      "path": "tests/test_preprocess_batch_roi_mismatch.py",
+      "sha256": "c12877e6a8af7c0fc01e5e6b66a80d260e1d4375e1b4e889a0b133710e441ac8",
+      "bytes": 8914
+    },
+    {
+      "path": "tests/test_preprocess_batch_setting_mismatch.py",
+      "sha256": "a8c19a306190f4e9531b49722a3a91ddfc7ad8777ca2e9bce0a990212b545ba2",
+      "bytes": 14509
+    },
+    {
+      "path": "tests/test_preprocess_export.py",
+      "sha256": "1fbaad079e06ded7ab307073a026a023c2c23fc214ba4b69a6057dbf9a52d78a",
+      "bytes": 7729
+    },
+    {
+      "path": "tests/test_preprocess_export_bc.py",
+      "sha256": "93170cab39d05256ae4cd9f47644e07fce08db3f7dcb311676dba19778f16032",
+      "bytes": 12869
+    },
+    {
+      "path": "tests/test_preprocess_export_fat_ids.py",
+      "sha256": "439de65eaa6fb57f1afd210d9900be53035b2a723f6dd54719aedfdeec453eb1",
+      "bytes": 10572
+    },
+    {
+      "path": "tests/test_preprocess_hardware.py",
+      "sha256": "edd461b56a593bab83094c450e07306a1ceb559cf030e171c6257f09d3702dc4",
+      "bytes": 8005
+    },
+    {
+      "path": "tests/test_preprocess_io_validation.py",
+      "sha256": "323be398acc79da9717f20ab9ac102490aee498a5c144ea55992c11300c572d3",
+      "bytes": 8085
+    },
+    {
+      "path": "tests/test_preprocess_multistage.py",
+      "sha256": "686b0eebec582f482698bc9baaf5fc0c901c2fe817ddb5968402fb14b6f67e27",
+      "bytes": 13151
+    },
+    {
+      "path": "tests/test_preprocess_output_path_length.py",
+      "sha256": "29b4bb9264bd7cc0b501470b7598501e13d8f8eda631af7c58b25984e4559369",
+      "bytes": 16823
+    },
+    {
+      "path": "tests/test_preprocess_output_transaction.py",
+      "sha256": "f7d3c98728c88291470114e7c508a05da56a4567df4c1f9e933460766bbb37ac",
+      "bytes": 29753
+    },
+    {
+      "path": "tests/test_preprocess_output_transaction_fat_ids.py",
+      "sha256": "44b4383d3b059034e41f6bae1c3dd99c5d96ce4eb665544fb0348661038216aa",
+      "bytes": 30396
+    },
+    {
+      "path": "tests/test_preprocess_pipeline.py",
+      "sha256": "e62b85f90d418892e1fd82c81594795e77364070f4ed2c4c6fffb986efaabcf4",
+      "bytes": 11914
+    },
+    {
+      "path": "tests/test_preprocess_preset_folder.py",
+      "sha256": "d62d21a492ffbd9fd9523f167968920ef7d26e25362526d43ed5fe90e00a2e09",
+      "bytes": 11053
+    },
+    {
+      "path": "tests/test_preprocess_preview_worker.py",
+      "sha256": "2752e98a39eb1f9685678e891cffb4e53947675569350e3da1c6b2a59f9906a8",
+      "bytes": 34964
+    },
+    {
+      "path": "tests/test_preprocess_reader_lifecycle.py",
+      "sha256": "55698521a5ae940c7f2a7f211768ef2dacdbc22568ed7dc91824ebabaadf5e96",
+      "bytes": 3134
+    },
+    {
+      "path": "tests/test_preprocess_single_export_safety.py",
+      "sha256": "708a4f280cdd3275e0cc5444d3090982108b8e5f06765e3f2990c6fd9c4a5f9a",
+      "bytes": 7294
+    },
+    {
+      "path": "tests/test_preprocess_step_panel.py",
+      "sha256": "d9333db2f98dbfe763b204f619a53d6d30c1bf8dea8e3cfe0efdc2202cfd849d",
+      "bytes": 10509
+    },
+    {
+      "path": "tests/test_preprocess_steps.py",
+      "sha256": "29af752cf78ef0f0aab1071181f2b84151c14ae981680332ca193385d7af0a2f",
+      "bytes": 38385
+    },
+    {
+      "path": "tests/test_preprocess_streaming.py",
+      "sha256": "3ff7f080869814b13da2d36bbcec678eef689873781dc2392c394f582851982d",
+      "bytes": 33264
+    },
+    {
+      "path": "tests/test_preprocess_toolbar.py",
+      "sha256": "e35c54c40b60dc6b44350f23fed39acae82bd80b2dce3d2cd1460a5330cfa160",
+      "bytes": 2411
+    },
+    {
+      "path": "tests/test_preprocess_truth_displacement.py",
+      "sha256": "5961ba8251a205cfd2e392dd5ca94d9d7e56b79aa38d0da54238c4ae6f89a1d0",
+      "bytes": 14648
+    },
+    {
+      "path": "tests/test_preprocess_uint16_gui.py",
+      "sha256": "87d78bd7893d417f0122888d111591fed772fcbaa0bead47408b3195bd0cd7ac",
+      "bytes": 42994
+    },
+    {
+      "path": "tests/test_preprocess_uint16_output.py",
+      "sha256": "3d740df6bc6e47bc06b143b7763157db45be9e3455d7582947617b79f96f28f8",
+      "bytes": 55000
+    },
+    {
+      "path": "tests/test_preprocess_xray_gui.py",
+      "sha256": "1adb417b1da9a8b309a00aceec65da990c04bc921aec92e6da06fbde66ba434e",
+      "bytes": 45427
+    },
+    {
+      "path": "tests/test_preprocess_xray_recipes.py",
+      "sha256": "13ce78c0b3d0c81742b9d91550dd33ba69fbde0236c9ea39d94da1296a21af45",
+      "bytes": 32876
+    },
+    {
+      "path": "tests/test_preset_load_tolerant.py",
+      "sha256": "e3ebcd23c4f11d8a6ae3e3f23baaa9186239b3865a2926b544e0b3ed60be574a",
+      "bytes": 11937
+    },
+    {
+      "path": "tests/test_preset_save_safety.py",
+      "sha256": "a8f173a44618db3d7252b4c60f2b72ff67ddea2ef95607053eea8ebbc90e71a7",
+      "bytes": 4276
+    },
+    {
+      "path": "tests/test_principal_angle_axial_summary.py",
+      "sha256": "885633b0475785b2200fd105449175685fbb83e2d49db820a960d36d861b0ac5",
+      "bytes": 4389
+    },
+    {
+      "path": "tests/test_principal_strain.py",
+      "sha256": "5cc5eaad0278f90e20c28a300416676f628c798a9319cec0fcb0fc6d26f93124",
+      "bytes": 2960
+    },
+    {
+      "path": "tests/test_progressive_carryover.py",
+      "sha256": "2babdc5e41cb3d1debff939e774e2a487ca4f063122532761dff0a230c618742",
+      "bytes": 43033
+    },
+    {
+      "path": "tests/test_progressive_carryover_peak_baseline.py",
+      "sha256": "51ebea71c13f52d008e5727d8c2d6e85bfc60e08ba01142e1c87a1c8d1f6bff7",
+      "bytes": 3187
+    },
+    {
+      "path": "tests/test_progressive_chain_first.py",
+      "sha256": "ebcd4ba47e0ea8542abcb2a9f08b352a33fa10c611ae2225fb71bc3cc513c1f1",
+      "bytes": 34571
+    },
+    {
+      "path": "tests/test_progressive_conflict_messages.py",
+      "sha256": "3a31a40aad30fb146394fa2ccd52e33fcfb51aaece62690ae483b8e3d4c6bfb1",
+      "bytes": 10560
+    },
+    {
+      "path": "tests/test_progressive_dic.py",
+      "sha256": "aac6a98586856697cf321cb408c4b7097497f3bc95e41f3d415615c82f51059d",
+      "bytes": 26652
+    },
+    {
+      "path": "tests/test_progressive_subset_metadata.py",
+      "sha256": "3daaca723fd964d5b4a0f32f2b3bc58cf5c6d07adf8208237a7b6c22c0cb068f",
+      "bytes": 16715
+    },
+    {
+      "path": "tests/test_progressive_subset_panel.py",
+      "sha256": "116209c82574114a0d570e01d33f3eaf676ed8406ec00b868f9246375f2ea485",
+      "bytes": 10380
+    },
+    {
+      "path": "tests/test_project_changes.py",
+      "sha256": "183900223019cb4ae061f848828326b35a5191870db821058ef0fa66d4836922",
+      "bytes": 2269
+    },
+    {
+      "path": "tests/test_project_display_view.py",
+      "sha256": "9cd2b357683c75e41c0d227109886e037473fe2f81bf2d9c8adadf394e77c923",
+      "bytes": 17029
+    },
+    {
+      "path": "tests/test_project_io.py",
+      "sha256": "4650cc1a3757a7d35c60c0de6b96f7c2cc3349ab423db08016e5563c9ce0d25a",
+      "bytes": 46193
+    },
+    {
+      "path": "tests/test_project_load_progress.py",
+      "sha256": "0d2529d8e02e441d48f1ae8f75cd3f911e7d6b45d62fa8ac0c93d0fc49feabe5",
+      "bytes": 3499
+    },
+    {
+      "path": "tests/test_project_load_tolerant.py",
+      "sha256": "011131b48bbafdd8cccd71af3c5cb4a2defeab9117b03ca5f6b0b17857bebc90",
+      "bytes": 13406
+    },
+    {
+      "path": "tests/test_project_parallel_restore.py",
+      "sha256": "09c5f44902994cb5f2ab6f2a80293356e517241ffb55386f65a0782a22c7bfd6",
+      "bytes": 21628
+    },
+    {
+      "path": "tests/test_project_resave_lineage.py",
+      "sha256": "ad640cc050ccd8863b598c8e296719e0e6f7685bd1356e5984903283719353f8",
+      "bytes": 3179
+    },
+    {
+      "path": "tests/test_project_roi_restore_previous_input.py",
+      "sha256": "688a8f9eeb3d14982962a87d030153fc9403f02f2b223dc64f27918bf526d0c5",
+      "bytes": 10755
+    },
+    {
+      "path": "tests/test_project_save_ui_lock.py",
+      "sha256": "591360e5fea4db50924d2febe0f01062d939754d451d7246cf776832b0e05913",
+      "bytes": 10779
+    },
+    {
+      "path": "tests/test_project_source_relink_gui.py",
+      "sha256": "55dc1abd715d846894c44e85a286386c2e46ba48951e9ed35a2ca0586103882c",
+      "bytes": 23364
+    },
+    {
+      "path": "tests/test_project_stored_arrays.py",
+      "sha256": "24b59c06089f5db18a498442d5bd3604f58e2ae637928e6cb831d515079c63dd",
+      "bytes": 52756
+    },
+    {
+      "path": "tests/test_project_streaming_load.py",
+      "sha256": "0de5735fbc2e4456656a7b79a6fcacefa4979a8c950370a775366ade85785cd0",
+      "bytes": 15017
+    },
+    {
+      "path": "tests/test_project_streaming_save.py",
+      "sha256": "5968c5e49c8944185ecc0851e92ecdd2d08e74137ed00c6a505c37b6c33579a1",
+      "bytes": 9993
+    },
+    {
+      "path": "tests/test_project_view_preparation.py",
+      "sha256": "73de4560b68706d2ac790b9ac654eb694c74375dd9477b322fcdd3e1398a37f1",
+      "bytes": 17838
+    },
+    {
+      "path": "tests/test_reference_batch_performance.py",
+      "sha256": "8bfb3086cdf5a30b0ef0c30edfb09165b2359ed49960452c8081a456bdc82d8b",
+      "bytes": 9816
+    },
+    {
+      "path": "tests/test_reference_bias.py",
+      "sha256": "2bb63e4f9c0254d5bed22804f45dd4319c0743bad36aae7bf54e4cf3b18aa9e6",
+      "bytes": 10099
+    },
+    {
+      "path": "tests/test_reference_builder.py",
+      "sha256": "54feaaf79b60e7a94677ebb9226fdcba48ec0711bc9ca21e69455f8f4a01c404",
+      "bytes": 20352
+    },
+    {
+      "path": "tests/test_reference_fixed_compat.py",
+      "sha256": "f17b6fdf1cb23947a87c10cfa52e3546d0aac02a745e39af3a2664d4aeaeae04",
+      "bytes": 6924
+    },
+    {
+      "path": "tests/test_reference_global_motion_numeric.py",
+      "sha256": "a50eedb39448a02081b88a4b89f459c1b5d384c5a7ee2d5f73458067db82ef5b",
+      "bytes": 7459
+    },
+    {
+      "path": "tests/test_reference_global_motion_parallel.py",
+      "sha256": "371db62c38ac588b0abf5e08b9f8de379a35a287f60e614097c8d2836184b606",
+      "bytes": 10396
+    },
+    {
+      "path": "tests/test_reference_global_motion_routes.py",
+      "sha256": "2dfec948f69b7ce8ec3a6ec37e6137732d8034572ea5967ba81d15086a084aa1",
+      "bytes": 3333
+    },
+    {
+      "path": "tests/test_reference_global_motion_state.py",
+      "sha256": "5b7b654ed6d9466cd58dea681626187dce0c225d391e84e7bd15b0048f55e79c",
+      "bytes": 8857
+    },
+    {
+      "path": "tests/test_reference_nonfinite_provenance.py",
+      "sha256": "a654884957a5396d5315b1e91652f126d14c3ed1801c50b8cdfb35abd509d0e7",
+      "bytes": 14662
+    },
+    {
+      "path": "tests/test_reference_range_defaults.py",
+      "sha256": "bcabbab678e2b5072e179067740a44dd6f57386bb560cc9d2d8ead2280357814",
+      "bytes": 9411
+    },
+    {
+      "path": "tests/test_reference_small_motion.py",
+      "sha256": "23dd2dba31898e47045dbd7e5703a716de99fcaf8f61f93c6d634246cc45ba4b",
+      "bytes": 9190
+    },
+    {
+      "path": "tests/test_reference_worker_policy.py",
+      "sha256": "411e112c9c3fc381d4a3d6f57bb54a6da5a9f3a284c096a5a1d7329da64b6bad",
+      "bytes": 3718
+    },
+    {
+      "path": "tests/test_regularization_wavelength.py",
+      "sha256": "6396a1b32fbfd6af50ad69153f6d5f1d79145ac4b749f6c7d4a32e8f21fbeab4",
+      "bytes": 6140
+    },
+    {
+      "path": "tests/test_release_environment_capture.py",
+      "sha256": "ebb40f6d355cc51c6a24db6b85593916202250764dfc002d574b798263371f08",
+      "bytes": 37853
+    },
+    {
+      "path": "tests/test_release_environment_privacy.py",
+      "sha256": "2b6d56e1d877a7573dc7270347ebf63f36712a261c1ac6cafcef65a20a3752b1",
+      "bytes": 1543
+    },
+    {
+      "path": "tests/test_rematch_cancellation.py",
+      "sha256": "4ed55e60b387158189b752158978590b7b42254773d5880f8271359ba358f615",
+      "bytes": 14105
+    },
+    {
+      "path": "tests/test_rematch_persistence.py",
+      "sha256": "f2f348b97b219e406081ab73c49ef2d85e2b8fd9b243cf2880cca3a892dafa7f",
+      "bytes": 54991
+    },
+    {
+      "path": "tests/test_rematch_settings_routes.py",
+      "sha256": "e087da2be851c4a1601cf9fc68b4d4c239b7deadf63d60e088e28ff337599df9",
+      "bytes": 2834
+    },
+    {
+      "path": "tests/test_result_export_provenance.py",
+      "sha256": "2d37b539218ae7eaa493458e31ee924800cdbbe979f4111eefc7d36051af2f21",
+      "bytes": 18292
+    },
+    {
+      "path": "tests/test_result_session_guard.py",
+      "sha256": "fbec238ad4676691d023ef9cde8fa00d906eac86ca52c6b806b8b3959761d9d3",
+      "bytes": 31406
+    },
+    {
+      "path": "tests/test_result_toolbar_layout.py",
+      "sha256": "a4f7202bd7e9c30c450b8c92e55c1643002d60c31c6cc161c9dbf1274585469f",
+      "bytes": 26620
+    },
+    {
+      "path": "tests/test_retired_dic_method.py",
+      "sha256": "6f4795e42e1cb92431f8971eb2f332bee2aac6615150bd3f728adbd3bae52ce8",
+      "bytes": 3391
+    },
+    {
+      "path": "tests/test_retired_method_gui.py",
+      "sha256": "ba7f227ae80d17ad78287aced0005b15d95a5cd444551005bd9bca30f5c36495",
+      "bytes": 6901
+    },
+    {
+      "path": "tests/test_retired_reference_gui.py",
+      "sha256": "f03a59123b0a72b5efa821858c60f4aebb82376d2978ca244c63f180b588aac3",
+      "bytes": 18681
+    },
+    {
+      "path": "tests/test_retired_reference_method.py",
+      "sha256": "81600639e18935807049c8ae1e7e025663523ef6dc982992e2f8fd3b0cdc8b8c",
+      "bytes": 6240
+    },
+    {
+      "path": "tests/test_run_settings_lock.py",
+      "sha256": "5de444f3751ba95dc10edb0174605631681a40eced9a7e83015616cd5407a36c",
+      "bytes": 31118
+    },
+    {
+      "path": "tests/test_runtime_verifier.py",
+      "sha256": "a12ec26d00983336bcc2dfe6fdeeeb247ac07578e2cbd825c9a4094bc4eb2bb2",
+      "bytes": 3625
+    },
+    {
+      "path": "tests/test_sample_settings_reset.py",
+      "sha256": "6013e850db5842483b65ce7bd85a5f618f5b0282f669bfc1dd126218591f507e",
+      "bytes": 28558
+    },
+    {
+      "path": "tests/test_save_locations.py",
+      "sha256": "f2de70f618558fe44434bb56b618379cdd476090ec3e01c57bf1db473537d234",
+      "bytes": 44604
+    },
+    {
+      "path": "tests/test_saved_settings_normalization.py",
+      "sha256": "652dac18c2d11abaf8c3d40a00697a9ad96f6e023080dfd2ce0808f3f1f5deab",
+      "bytes": 15638
+    },
+    {
+      "path": "tests/test_saved_settings_reader.py",
+      "sha256": "9e0d8e73c758c122cbe4c4e0f7eeb7df60216cc9fcb384eeb72f90668ca942fe",
+      "bytes": 36939
+    },
+    {
+      "path": "tests/test_screen_wording.py",
+      "sha256": "555b09adccdca961fc7c62b52c120b4b76635884e03852868454ace5d16faab3",
+      "bytes": 4989
+    },
+    {
+      "path": "tests/test_search_centre_label.py",
+      "sha256": "0cdd06dd972ec4bc2bce17e6d0b017e329cccb873250455443b7ed876d964b1e",
+      "bytes": 5316
+    },
+    {
+      "path": "tests/test_selection_option_visibility.py",
+      "sha256": "fa05dd03577aee2846f7f009a282e13f06bcb80dc62b9374de99675ae7324ee2",
+      "bytes": 23282
+    },
+    {
+      "path": "tests/test_sequential_affine_transport.py",
+      "sha256": "90b6adfb1be04efb43bd65e457d4f9f4059c62bdda77e96b000b56df3d3737bc",
+      "bytes": 4424
+    },
+    {
+      "path": "tests/test_series_preparation_notice.py",
+      "sha256": "d649ee401155315bef4594635297b1c470cf9ca8e5720910d42480db10420ee2",
+      "bytes": 19361
+    },
+    {
+      "path": "tests/test_setup_autolaunch.py",
+      "sha256": "e946ea5ad17a233c05684fbb1b689a4155ba9d6ed6ba08a2aca43c2a0e6e294f",
+      "bytes": 17852
+    },
+    {
+      "path": "tests/test_shell_window.py",
+      "sha256": "32c542138deb065dd2d2997b8c343aa25ab9b849b5afe45c3d77190a70da6d97",
+      "bytes": 34626
+    },
+    {
+      "path": "tests/test_simple_optimizer_gui_integration.py",
+      "sha256": "98a1de6bc437d4b65b64ab3d8ffbdddf48495ec2fdf64889792bd422b0c5c387",
+      "bytes": 45903
+    },
+    {
+      "path": "tests/test_simple_optimizer_report_dialog.py",
+      "sha256": "2d5724460d0805699fe4a740e95cf131c05091c2dee0ebab204e42dfbca155ef",
+      "bytes": 43227
+    },
+    {
+      "path": "tests/test_simple_optimizer_resume.py",
+      "sha256": "f09ba65650be3bd2200ece9eeb2eaf867f29f2dfa1c9305cf3f14707db71caec",
+      "bytes": 41244
+    },
+    {
+      "path": "tests/test_simple_optimizer_stage2.py",
+      "sha256": "e34aa6b7e7030979dd2dbff6e43cfb66d055ad39e9528c5a283ca43317662654",
+      "bytes": 22213
+    },
+    {
+      "path": "tests/test_single_batch_cpu_budget.py",
+      "sha256": "f940f97dddbd0d4efacb5efe2184c03ce9da075b20688b325802c23f52f12329",
+      "bytes": 9825
+    },
+    {
+      "path": "tests/test_single_global_motion_progress.py",
+      "sha256": "6518758dfffdd93c25a2e2c182e9d492ce1d5d8ad20ec64a539243e1ee8ca1ea",
+      "bytes": 17903
+    },
+    {
+      "path": "tests/test_slider_presentation_progress.py",
+      "sha256": "8d450a94c54e942f334443edd0c95a6da6465b1a9836928a4bda4b752d8cb9c6",
+      "bytes": 11370
+    },
+    {
+      "path": "tests/test_smooth_follow_interactive_preview.py",
+      "sha256": "4d20475219bd38a7fe7d17b9752a7f1884c72b6f629612b830c152d190cc782c",
+      "bytes": 7081
+    },
+    {
+      "path": "tests/test_snap_spinbox.py",
+      "sha256": "31ff75a9372883052b694e4e5be79737a5c07ab43c9a0e2cf650cba6df410303",
+      "bytes": 13507
+    },
+    {
+      "path": "tests/test_source_relink.py",
+      "sha256": "30142966ee4d68184e6e9b363e0f7a6d5af04e1eb892ac15565fefcbb2171452",
+      "bytes": 14839
+    },
+    {
+      "path": "tests/test_spinbox_layout.py",
+      "sha256": "ee19dcf559213dd5f513d7f9132c576d669dccb31692b145af419b9884a9af40",
+      "bytes": 1768
+    },
+    {
+      "path": "tests/test_stage3_gui_integration.py",
+      "sha256": "ba7ddeb5df3daed67d9c380e31e9629b28672d0e9f6770980fbc01d73fb2ab87",
+      "bytes": 119911
+    },
+    {
+      "path": "tests/test_standard_carryover_gui.py",
+      "sha256": "c6de4bf5f0d691d51330bf66924e08ec9ac8e5317e47661eaedc332d164975ee",
+      "bytes": 35306
+    },
+    {
+      "path": "tests/test_startup_resilience.py",
+      "sha256": "8932cf672634e08b3fabfe2a057a77423f43ede40cd7b08cb81842be4842066a",
+      "bytes": 5668
+    },
+    {
+      "path": "tests/test_startup_splash.py",
+      "sha256": "cac58a5d2d2fd3418388235da80bc8a7c6251c47f5d3c9c257c6cc4a44db7387",
+      "bytes": 23320
+    },
+    {
+      "path": "tests/test_static_background_support_gate.py",
+      "sha256": "7a2318718f0a24ecd74b0ef31b40508012e555cf5245780e32f8526ea8f4e220",
+      "bytes": 29512
+    },
+    {
+      "path": "tests/test_static_layer.py",
+      "sha256": "302f64bd93cf1d48a3a13c1c0114e5999aa5ddb49b7f18818edb08491fa0f391",
+      "bytes": 23439
+    },
+    {
+      "path": "tests/test_static_layer_batch.py",
+      "sha256": "9d6f256118846536d381fdc62073c64d4af5cfd30e8e1d34a0b65d412e987271",
+      "bytes": 30565
+    },
+    {
+      "path": "tests/test_strain_gauge_footprint.py",
+      "sha256": "115bdd5f7211a60b1b8d078f42cd56f78200b0a69b1be43239c982d0c2e98d9c",
+      "bytes": 1571
+    },
+    {
+      "path": "tests/test_strain_gauge_hint.py",
+      "sha256": "0b43739ba426d9e7331a3a067af6f7a74d472859b4318fc25c24288df015b4e5",
+      "bytes": 5716
+    },
+    {
+      "path": "tests/test_strain_measure_at_analysis.py",
+      "sha256": "ce8e03904dc0a33b7fc72385cfc50e9fa8195eab96e3da9ec9f9dfa332f6d9da",
+      "bytes": 12480
+    },
+    {
+      "path": "tests/test_strain_window.py",
+      "sha256": "91681c78e270c4703c6e52401042fa33dc1a9902cb2be59876a9db5c6e020312",
+      "bytes": 7444
+    },
+    {
+      "path": "tests/test_subpixel_equiv_advisor.py",
+      "sha256": "c817f6079e27ba61fc0d6b5199f287bfe5dbaf7582ade89f5c2c150c3c650322",
+      "bytes": 8623
+    },
+    {
+      "path": "tests/test_subset_csv_component_selection.py",
+      "sha256": "c4bb365bba1dfc70be4c25558dccf3b8d67a8d59d770257a6dc1cf7ff5f72838",
+      "bytes": 44597
+    },
+    {
+      "path": "tests/test_subset_csv_coordinates.py",
+      "sha256": "7b8cab54bc3c1effe5c13db605927abbfeebeb8e59fb35bf3ba05e3f4850f683",
+      "bytes": 5061
+    },
+    {
+      "path": "tests/test_subset_csv_export.py",
+      "sha256": "b3bd5dc750a8361764be1fa4e9a4326145555f3aa2ca341d69ce3c23f0c345bd",
+      "bytes": 18430
+    },
+    {
+      "path": "tests/test_subset_csv_fast_format.py",
+      "sha256": "c2bbc46969cca4d10de87193b4947c03e59082ca6c492f14cc2bffd100232490",
+      "bytes": 22408
+    },
+    {
+      "path": "tests/test_subset_graph_availability.py",
+      "sha256": "e4ace68191a8f48701a851fcd5adb017cd5c572410446cc6c5858947f5880fa6",
+      "bytes": 20314
+    },
+    {
+      "path": "tests/test_subset_marker_device_width.py",
+      "sha256": "684fc8264efc0ff95e82e67a15208b9276b934509808a65c9d60a039ff134d57",
+      "bytes": 20821
+    },
+    {
+      "path": "tests/test_temporal_filter.py",
+      "sha256": "444302e3e8cb28d4d35f62181c520dbcb1310e99f778bb63fa90ec030338a930",
+      "bytes": 23016
+    },
+    {
+      "path": "tests/test_temporal_gui_completion.py",
+      "sha256": "c988c3d65585a6107485654d53aba07ab910c0da4a5460cd6caae9e1dd0d145f",
+      "bytes": 12530
+    },
+    {
+      "path": "tests/test_temporal_integration.py",
+      "sha256": "53893313fce3d1de75fd1d5c3e18c37d12fecaabd8956678b4caa0159a0f8d87",
+      "bytes": 19518
+    },
+    {
+      "path": "tests/test_temporal_integration_panel.py",
+      "sha256": "8492364ec00949d1e22121989f9ddc53bf90f65c0e90641bed6acb960f0b4a46",
+      "bytes": 21181
+    },
+    {
+      "path": "tests/test_temporal_integration_project_io.py",
+      "sha256": "b3587f37b57859945c9c98d39d92d1f2e56fddde1c66e1dd55e74e05de9a32b9",
+      "bytes": 9900
+    },
+    {
+      "path": "tests/test_test_workspace.py",
+      "sha256": "add30085d932ba2d8e2dbe98fbd2066edc441faa5fd3fc29149681836c9b3dff",
+      "bytes": 4012
+    },
+    {
+      "path": "tests/test_tfilter_corrected_input.py",
+      "sha256": "5293c633583376f711ad3084c46feb036aade5b43d0d0be1b71c90b16ace42a1",
+      "bytes": 5907
+    },
+    {
+      "path": "tests/test_tfilter_cutoff_warning.py",
+      "sha256": "eca8d1624eab487356f74671393f2ed00a0fcb63cff0011fa227be6774e8f901",
+      "bytes": 19746
+    },
+    {
+      "path": "tests/test_tfilter_even_window_restore.py",
+      "sha256": "d29ce9f5d82b71c42c64a62bc44577f3d5a5951d488ec37d70702aa3b41356fa",
+      "bytes": 2652
+    },
+    {
+      "path": "tests/test_tfilter_legacy_cache_notice.py",
+      "sha256": "da607d8cb3786f6a18a971b34268567bad756fe0e78afd41dbcb2dfef47df13a",
+      "bytes": 14623
+    },
+    {
+      "path": "tests/test_tfilter_removed_options.py",
+      "sha256": "87ccd8476fc15aa67e5827d5127da33680b3f8b012512a74c4c82b34c5a6a7bf",
+      "bytes": 16221
+    },
+    {
+      "path": "tests/test_theme.py",
+      "sha256": "024b29bffa88727067aa324a63558efc066c15daa37ee44421e63923127228ef",
+      "bytes": 15597
+    },
+    {
+      "path": "tests/test_timeseries_axis_text.py",
+      "sha256": "5e23f5e466a80f46421d98945fedbd84c7e028a160c216076bd0bdd0e7eb072d",
+      "bytes": 3792
+    },
+    {
+      "path": "tests/test_timeseries_cursor.py",
+      "sha256": "73df77755f10963b411efe5b8ea650154a0af1ad75745a05ca73a0c9d32beae9",
+      "bytes": 5588
+    },
+    {
+      "path": "tests/test_timeseries_cursor_blit.py",
+      "sha256": "160e8e971d410666a98d8383247bedc40319de3804d936e5ccf64c61e786b870",
+      "bytes": 6999
+    },
+    {
+      "path": "tests/test_timeseries_extract_prefetch.py",
+      "sha256": "dea2f9e3d41cab7cb34a6aa56bd38a458e71a7fd811e5c805e8fb1c302743820",
+      "bytes": 6529
+    },
+    {
+      "path": "tests/test_timeseries_filter_ui.py",
+      "sha256": "3a20ffbcc3e057d35dd59f051f2b73e63f8c64946b58eaa68a70bebd2ae9d083",
+      "bytes": 27149
+    },
+    {
+      "path": "tests/test_timeseries_zoom.py",
+      "sha256": "62e6a6c80ea371ad99f02933c3aa13100cda5bf4195a2277dc429ba963246ca4",
+      "bytes": 13671
+    },
+    {
+      "path": "tests/test_tracking_jump_review.py",
+      "sha256": "11fddd55952a0d9dc5385568da680e7b7e13ab848d92adbc69c3c692bc929308",
+      "bytes": 15746
+    },
+    {
+      "path": "tests/test_ui_profile.py",
+      "sha256": "dd790e9bfe4b187f2cb24a43e5dcffad69529d379b6a49d0e50713f88638df86",
+      "bytes": 3809
+    },
+    {
+      "path": "tests/test_ui_profile_gui.py",
+      "sha256": "5e48d13d7727be6ef087e7e31a71c7bec688e26bc0ffe1be86386bbe975512be",
+      "bytes": 28094
+    },
+    {
+      "path": "tests/test_uint8_intensity_normalization.py",
+      "sha256": "f67cdf372beebd1b32f125cce9039d95750c0dcdd4e7ea5c55964017183b33f8",
+      "bytes": 20918
+    },
+    {
+      "path": "tests/test_update_reference.py",
+      "sha256": "58fcdaa07993c6076365c9d511ef4843e24c81d4db79dbd54b8421c84658cf87",
+      "bytes": 3950
+    },
+    {
+      "path": "tests/test_user_errors.py",
+      "sha256": "4b428cadb6dda9165e6632f425e1d04d2808b1a8bb62810790bedcca80d03059",
+      "bytes": 14413
+    },
+    {
+      "path": "tests/test_user_message_regressions.py",
+      "sha256": "223dc63ac2f7aa20e6bff4651d20b5fc6e068ca8387dd5993faf2cf5f9557efe",
+      "bytes": 7511
+    },
+    {
+      "path": "tests/test_video_export_contract.py",
+      "sha256": "115a061d7d8b4024d239c8525e01505d2451f8c3a13bb536b230c39502ab4688",
+      "bytes": 10905
+    },
+    {
+      "path": "tests/test_video_export_integration.py",
+      "sha256": "509e570dab7f0596f850de7cbb70994bcec88a56c905bcd6de27b493abd2eae5",
+      "bytes": 13042
+    },
+    {
+      "path": "tests/test_video_export_prepared.py",
+      "sha256": "376b8d45e74461672fd0ae487d182ceeabaa59ebd3aa7629428879ae372d9b32",
+      "bytes": 31851
+    },
+    {
+      "path": "tests/test_video_exporter.py",
+      "sha256": "5a47f4eb9193f3479a04e5c3279597e2349695ea0d6e2f5e21b37f422ab42398",
+      "bytes": 17984
+    },
+    {
+      "path": "tests/test_video_frame_reuse.py",
+      "sha256": "fa62b844cc56340a78f259bb08635fc9074e9aed7f7da68cb8315851543d73ee",
+      "bytes": 8855
+    },
+    {
+      "path": "tests/test_windows_launchers.py",
+      "sha256": "1a97a1d8e44af881352c565bfecb4cf1cdbed60724427d8ec839798c3991a125",
+      "bytes": 29493
+    },
+    {
+      "path": "THIRD_PARTY_LICENSES.md",
+      "sha256": "f00b9137e5ebefe2b30c0f818e9890dde01c28c54298d7265a721dd1228fabdd",
+      "bytes": 7293
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/challenge1_core.py",
+      "sha256": "c88ac09567d2f767db363bf078cae66d226659d3f3446b30688d27f1d98f00ac",
+      "bytes": 68732
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/challenge1_protocol.json",
+      "sha256": "27cddb77165bb00f9753e4ad803a3b2e2d574814b97a4884f8a0ecfe965825fb",
+      "bytes": 11566
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/challenge2_definition.py",
+      "sha256": "410c555604290446996302ab80bf217f1a8194f3b48a9e3a5d2cc2a2cc75952a",
+      "bytes": 15478
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/export_public_results.py",
+      "sha256": "2dbda060cf678b0e00774f701e07395d373fb1cec87fe28d806bef2a56594055",
+      "bytes": 146283
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/DATA_DICTIONARY.md",
+      "sha256": "ed34aa989eeb19739665e755b470eb02e5e0191ea0018f8d0aa9090c1f113b24",
+      "bytes": 17838
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/provenance.json",
+      "sha256": "87c9aa152c298d4379a1e1c2b005d67a0dade6f70cdf571293be4f76185a7cda",
+      "bytes": 3481
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/README.md",
+      "sha256": "cce28944a2b16f7e93dcf748e269b4bd67f9203c52565b946e72df7f724c24b0",
+      "bytes": 14324
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/sample1.dicproj",
+      "sha256": "babe01c54ace915a1c77463e685b263a4f3a61123ddd14d5d4c315b5bb8eb6af",
+      "bytes": 741148
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/settings.json",
+      "sha256": "2b1ff0cadec1c13b705d116a694def14e177030842098e766f03e086f71ec916",
+      "bytes": 74816
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/public_results/summary.json",
+      "sha256": "02f0369babdf859314b613d9a0e00c862b10262b2d16201ac9c8b1d66e684d12",
+      "bytes": 761213
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/README.md",
+      "sha256": "fceea189e07c062ebe8812ec07f0430e3563f462367be881f7e938f941c903d1",
+      "bytes": 12178
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/run_challenge1.py",
+      "sha256": "fd2e8a229b15439cb12d92d6ec46a16cd667a8a5881ce146ecc3e65e5ec90784",
+      "bytes": 77253
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/run_challenge2.py",
+      "sha256": "19d49152128f566401f8c49a28abe2c971fdb3252793a799f3af65973b362458",
+      "bytes": 39758
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/run_official_validation.py",
+      "sha256": "f311809b1449f1df7f4d796f52649f15b67481b556fa81b19fed816716f4e041",
+      "bytes": 156899
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/run_performance_strain.py",
+      "sha256": "1213d191ffd935f1d7818e4e90382ba3ce3a2fc1e48ada910f1659f6b2ee0dda",
+      "bytes": 10812
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/score_challenge1.py",
+      "sha256": "d615a772ad58aeb4db04666ea610a70aa7f9f527449a7403891b8a5840e3fa31",
+      "bytes": 83106
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/score_challenge2.py",
+      "sha256": "bd438a5706d563438201e7b838776319517f88a123d3492c89d4716f9063ecb7",
+      "bytes": 82389
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/score_participant_results.py",
+      "sha256": "fe2be47b569676eb4f7665891f43917d5cc23b3d924a9ecf3bd3eca6933fe64d",
+      "bytes": 45507
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/source_catalog.json",
+      "sha256": "8cfdd0d7d9943801e4384b2860a3767d3837a234c668ff029944e6251f8c714d",
+      "bytes": 93731
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_asset_contract.py",
+      "sha256": "397a55bdb508d81510f84f53da85310450a2e2316e8f0c7c7706162affe64a6a",
+      "bytes": 21673
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_challenge1_core.py",
+      "sha256": "4d219aca4c6d97adb4ad0fe6800b37b66f0c59d3e40f1ab48e6751aeb0588183",
+      "bytes": 79723
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_challenge2_runner.py",
+      "sha256": "2b7f479bd1e047945a59918db5e40c8d2e3480cac8a00bd216489570752539cf",
+      "bytes": 48241
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_official_orchestrator.py",
+      "sha256": "f0a639d8e1b8f856ab417317bb9a12be2ac27615c2e85ff2ae14721a16618067",
+      "bytes": 81962
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_performance_strain.py",
+      "sha256": "c35d2abd67a15c1707d3f6cb223e543581e4240659665005cf639c19aa89dbc9",
+      "bytes": 5276
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/tests/test_public_results.py",
+      "sha256": "3df89e0a3438199055281bacf4cdcdbe797f567e92927fc345a0d62394e81187",
+      "bytes": 174967
+    },
+    {
+      "path": "Validation_Test_Dataset/idics_official_validation_v1/verify_assets.py",
+      "sha256": "9306d5923d1823e5b64769fa186e88359ccdc11662328ef63d39343266fbded3",
+      "bytes": 30358
+    }
+  ]
+}

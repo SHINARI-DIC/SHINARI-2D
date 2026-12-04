@@ -1,0 +1,220 @@
+{
+  "schema": "shinari/idics-challenge-1-protocol/1",
+  "suite_id": "idics_official_validation_v1",
+  "challenge": "1.0",
+  "official_set_count": 19,
+  "official_tiff_count": 251,
+  "configuration_authority": "product_profile and reference_policy describe the runner baseline; run_challenge1._settings, PROFILES, and challenge1_core.CASE_SPECS define executable baselines. analysis_presets.set_overrides is read by the runner and overrides those baselines. The complete effective settings are frozen in each run plan.",
+  "product_profile": {
+    "method": "TplMatch",
+    "subset_size_px": 41,
+    "subpixel_method": "icgn",
+    "icgn_interp": "bspline5",
+    "search_range_px": 20,
+    "strain_source": "grid",
+    "strain_window_points": 5,
+    "displacement_smoothing_sigma_px": 0.0,
+    "displacement_regularization_lambda": 0.0,
+    "preprocessing": "disabled",
+    "static_layer_removal": "disabled",
+    "gpu": "disabled",
+    "full_step_size_px": 5,
+    "pilot_step_size_px": 20,
+    "smoke_step_size_px": 40
+  },
+  "reference_policy": {
+    "fixed_reference_sets": [
+      "sample1",
+      "sample2",
+      "sample3",
+      "sample3b",
+      "sample4",
+      "sample5",
+      "sample6",
+      "sample7",
+      "sample10",
+      "sample11",
+      "sample11b",
+      "sample14",
+      "sample15",
+      "sample16"
+    ],
+    "sequential_reference_sets": [
+      "sample8",
+      "sample9",
+      "sample12",
+      "sample13",
+      "sample17"
+    ],
+    "reason": "SHINARI uses sequential references for rotation and experimental time series in the common preset, and fixed references for the listed synthetic deformation and truth-field series; set-specific reference choices are listed in analysis_presets."
+  },
+  "analysis_presets": {
+    "common": {
+      "purpose": "One SHINARI product configuration for all 19 sets without set-specific overrides. Output spacing follows the selected execution profile: smoke 40 px, pilot 20 px, or full 5 px.",
+      "set_overrides": {}
+    },
+    "official_condition_fit_v1": {
+      "purpose": "SHINARI settings selected for the documented motion classes and sequence characteristics, with the set-specific overrides listed below. These are software-specific choices, not settings prescribed by the DIC Challenge.",
+      "selection_rule": "Overrides use documented commanded motion where available. For sets without numerical truth, search ranges and reference choices support execution and continuity diagnostics; they do not establish quantitative accuracy.",
+      "set_overrides": {
+        "sample3b": {
+          "step_size": 5,
+          "search_range": 20,
+          "reference_policy": "fixed",
+          "basis": "The documented shifts are at most 0.5 px. This SHINARI preset selects 5-px output spacing to sample the step profile."
+        },
+        "sample8": {
+          "step_size": 20,
+          "search_range": 70,
+          "reference_policy": "fixed",
+          "basis": "The documented 10-degree rotation about (256,256) corresponds to a maximum corner chord displacement of approximately 63.1 px. This SHINARI preset selects a 70-px search radius to cover that geometric displacement."
+        },
+        "sample9": {
+          "step_size": 20,
+          "search_range": 70,
+          "reference_policy": "fixed",
+          "basis": "The documented 10-degree rotation about (256,256) corresponds to a maximum corner chord displacement of approximately 63.1 px. This SHINARI preset selects a 70-px search radius to cover that geometric displacement."
+        },
+        "sample10": {
+          "step_size": 20,
+          "search_range": 40,
+          "reference_policy": "fixed",
+          "basis": "The distributed challenge package describes an increasing quasi-sinusoidal field without numerical pointwise truth or a maximum displacement. The 40-px search radius is a SHINARI diagnostic choice; its adequacy is not established by numerical truth."
+        },
+        "sample11": {
+          "step_size": 20,
+          "search_range": 40,
+          "reference_policy": "fixed",
+          "basis": "The distributed challenge package describes an increasing quasi-sinusoidal field without numerical pointwise truth or a maximum displacement. The 40-px search radius is a SHINARI diagnostic choice; its adequacy is not established by numerical truth."
+        },
+        "sample11b": {
+          "step_size": 5,
+          "search_range": 20,
+          "reference_policy": "fixed",
+          "basis": "The documented triangle amplitudes are 0.01 to 1 px. This SHINARI preset selects 5-px output spacing to sample displacement and strain roll-off."
+        },
+        "sample12": {
+          "step_size": 20,
+          "search_range": 20,
+          "reference_policy": "fixed",
+          "basis": "This experimental sequence has no numerical truth. This SHINARI preset uses a fixed reference for completion and continuity diagnostics; the common preset uses sequential references for comparison."
+        },
+        "sample13": {
+          "step_size": 20,
+          "search_range": 40,
+          "reference_policy": "sequential",
+          "basis": "This long experimental sequence is evaluated with sequential references and a 40-px search radius. These SHINARI choices support execution diagnostics; no numerical truth is supplied to establish accuracy or search-range adequacy."
+        },
+        "sample17": {
+          "step_size": 20,
+          "search_range": 20,
+          "reference_policy": "fixed",
+          "basis": "This SHINARI preset uses a fixed reference for interpolant and continuity diagnostics; the common preset uses sequential references for comparison. No numerical accuracy truth is claimed."
+        }
+      }
+    },
+    "precision_full_field_v1": {
+      "purpose": "Evaluate the full displacement and strain fields of Samples 14 and 15 on the published 5-pixel lattice. Other sets retain the baseline settings for the requested profile.",
+      "selection_rule": "SHINARI selected these settings after comparing known commanded fields. They are software-specific benchmark settings. The original common and condition-fit presets remain available for reproduction.",
+      "set_overrides": {
+        "sample14": {
+          "step_size": 5,
+          "subset_size": 87,
+          "icgn_shape": "quadratic",
+          "strain_source": "grid",
+          "strain_window": 3,
+          "disp_reg_lambda": 5.0,
+          "roi_offset_px": 2,
+          "reference_policy": "fixed",
+          "basis": "For the small sinusoidal displacements, a broad quadratic subset reduces noise and the strain estimate uses isotropic displacement regularization. Starting the rectangular ROI at (2, 2) aligns the subset centers with the published five-pixel lattice and covers the full scoring region."
+        },
+        "sample15": {
+          "step_size": 5,
+          "subset_size": 35,
+          "search_range": 12,
+          "icgn_shape": "quadratic",
+          "strain_source": "grid",
+          "strain_window": 3,
+          "disp_reg_lambda": 0.2,
+          "roi_offset_px": 3,
+          "reference_policy": "fixed",
+          "basis": "Use a quadratic displacement model to resolve the two strain concentrations. The 12-pixel search includes the commanded translation and the 35-pixel subset reduces within-line noise. Starting the ROI at (3, 3) retains all published full-field nodes."
+        }
+      }
+    }
+  },
+  "scoring_policy": {
+    "failed_frames": "Every planned TIFF remains in the frame denominator. A product exception is stored as a failed frame, never omitted.",
+    "failed_points": "Every planned subset center remains in valid-fraction and threshold-percentage denominators. The RMSE convention follows the distributed Sample15_rmse.m: RMSE is the square root of the finite squared-error sum divided by all planned centers in the scoring region. Valid counts accompany RMSE because missing points do not contribute squared error.",
+    "unknown_truth": "Truth-free sets are execution and diagnostic evidence only; they are never converted into a quantitative accuracy pass.",
+    "participant_bands": "Published participant ranges are descriptive context, not pass/fail thresholds and not a ranking."
+  },
+  "published_participant_bands": {
+    "source": {
+      "paper": "Reu et al., DIC Challenge: Developing Images and Guidelines for Evaluating Accuracy and Resolution of 2D Analyses",
+      "doi": "10.1007/s11340-017-0349-0",
+      "tables": [
+        5,
+        6,
+        8
+      ],
+      "range_definition": "Each two-value band is the minimum and maximum of the rounded values printed in the cited table. Code A through Code K are anonymous participant labels in that paper.",
+      "table_5": {
+        "sample": "sample14_l5",
+        "participants": "Code A through Code K (11 codes)",
+        "columns": {
+          "displacement_rmse_px": "RMSE u (pixel)",
+          "displacement_max_abs_bias_px": "Max Bias u (pixel)",
+          "strain_rmse_strain": "RMSE microstrain xx; divide by 1000000 for strain",
+          "strain_max_abs_bias_strain": "Max Bias microstrain xx; divide by 1000000 for strain"
+        }
+      },
+      "table_6": {
+        "sample": "sample14_l5",
+        "participants": "Code A through Code J (10 codes); Code K has no reported roll-off",
+        "columns": {
+          "displacement_spatial_resolution_95_percent_px": "Displacement Resolution, 95%, Spatial Res. (pixel)",
+          "strain_spatial_resolution_90_percent_px": "Strain Resolution, 90%, Spatial Res. (pixel)"
+        }
+      },
+      "table_8": {
+        "sample": "sample15_k250",
+        "participants": "Code A through Code K (11 codes)",
+        "columns": {
+          "displacement_rmse_px": "RMSE v (pixel)",
+          "displacement_max_abs_bias_px": "Max Bias v (pixel)",
+          "displacement_within_0_05_px_percent": "% within +/-0.05 pixels",
+          "strain_rmse_strain": "RMSE strain yy (pixel/pixel)",
+          "strain_max_abs_bias_strain": "Max Bias strain yy (pixel/pixel)",
+          "strain_within_10_percent_range_percent": "% within 10% max Strain; see strain_within_10_percent_range_definition"
+        }
+      }
+    },
+    "sample14_l5": {
+      "comparison_only": true,
+      "pass_fail": false,
+      "displacement_rmse_px": [0.010, 0.022],
+      "displacement_max_abs_bias_px": [0.050, 0.098],
+      "strain_rmse_strain": [0.000453, 0.001131],
+      "strain_max_abs_bias_strain": [0.002593, 0.004657],
+      "displacement_spatial_resolution_95_percent_px": [100, 716],
+      "strain_spatial_resolution_90_percent_px": [74, 410],
+      "spatial_resolution_note": "Code K is excluded only from the spatial-resolution band because the paper reports over-response without roll-off.",
+      "spatial_resolution_validation_status": "unverified_official_implementation_disagreement",
+      "code_a_array_order": ["displacement_95_percent_px", "strain_90_percent_px"],
+      "code_a_paper_table6_px": [716, 410],
+      "spatial_resolution_publication_eligible": false
+    },
+    "sample15_k250": {
+      "comparison_only": true,
+      "pass_fail": false,
+      "displacement_rmse_px": [0.023, 0.100],
+      "displacement_max_abs_bias_px": [0.089, 0.363],
+      "displacement_within_0_05_px_percent": [67, 97],
+      "strain_rmse_strain": [0.0042, 0.0058],
+      "strain_max_abs_bias_strain": [0.027, 0.043],
+      "strain_within_10_percent_range_definition": "Percentage of planned points whose absolute strain error is at most 10% of the full true strain range.",
+      "strain_within_10_percent_range_percent": [76, 94]
+    }
+  }
+}

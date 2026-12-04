@@ -1,0 +1,83 @@
+{
+  "analysis_commit": "453101dea15a9ae671d7cde6be9e7571358b35f1",
+  "environment": {
+    "numpy_version": "2.4.1",
+    "opencv_version": "4.13.0.92",
+    "python_version": "3.14.2",
+    "scipy_version": "1.17.0",
+    "shinari_version": "1.28.6",
+    "tifffile_version": "2026.3.3"
+  },
+  "exporter_sha256": "2dbda060cf678b0e00774f701e07395d373fb1cec87fe28d806bef2a56594055",
+  "full_execution_record_included": false,
+  "original_campaign_is_not_modified": true,
+  "original_final_seal_sha256": "3d89c950d342e8e88e20147c73593d603bcca19ce060c29720276a8429282bb1",
+  "original_final_summary_sha256": "ba62c412f5c1b2a6dfedd6a2cc21b345dff2b02d4ea0744172a0f1fb3f3e0df5",
+  "schema": "shinari/idics-public-provenance/1",
+  "source_files": [
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/challenge1_core.py",
+      "sha256": "c88ac09567d2f767db363bf078cae66d226659d3f3446b30688d27f1d98f00ac"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/challenge1_protocol.json",
+      "sha256": "27cddb77165bb00f9753e4ad803a3b2e2d574814b97a4884f8a0ecfe965825fb"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/challenge2_definition.py",
+      "sha256": "410c555604290446996302ab80bf217f1a8194f3b48a9e3a5d2cc2a2cc75952a"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/run_challenge1.py",
+      "sha256": "fd2e8a229b15439cb12d92d6ec46a16cd667a8a5881ce146ecc3e65e5ec90784"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/run_challenge2.py",
+      "sha256": "19d49152128f566401f8c49a28abe2c971fdb3252793a799f3af65973b362458"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/run_official_validation.py",
+      "sha256": "f311809b1449f1df7f4d796f52649f15b67481b556fa81b19fed816716f4e041"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/score_challenge1.py",
+      "sha256": "d615a772ad58aeb4db04666ea610a70aa7f9f527449a7403891b8a5840e3fa31"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/score_challenge2.py",
+      "sha256": "bd438a5706d563438201e7b838776319517f88a123d3492c89d4716f9063ecb7"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/score_participant_results.py",
+      "sha256": "fe2be47b569676eb4f7665891f43917d5cc23b3d924a9ecf3bd3eca6933fe64d"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/source_catalog.json",
+      "sha256": "8cfdd0d7d9943801e4384b2860a3767d3837a234c668ff029944e6251f8c714d"
+    },
+    {
+      "name": "Validation_Test_Dataset/idics_official_validation_v1/verify_assets.py",
+      "sha256": "9306d5923d1823e5b64769fa186e88359ccdc11662328ef63d39343266fbded3"
+    },
+    {
+      "name": "scripts/run_tests.ps1",
+      "sha256": "597b7dd61093960ebc913be5f933521aec06c7090b1c4b9b0e399fe48cb16bf8"
+    },
+    {
+      "name": "src/core/correction.py",
+      "sha256": "1dbe2c75762c3105b3fceedfe73d4393a8826ab68660538966ef938ddfe09e47"
+    },
+    {
+      "name": "src/core/dic_engine.py",
+      "sha256": "c6e2312aa60cebcd67d2494faced4d4bfa3c120f77aa0eb2beab55201eb3e93c"
+    },
+    {
+      "name": "src/core/progressive_dic.py",
+      "sha256": "ad973b135e5efed46edd78e7e2203633bc18a1d878370a4e954bfed09a47ec46"
+    },
+    {
+      "name": "src/version.py",
+      "sha256": "2fc8bf9088a2986913a57ce369f776bd1119e5270f330fdda05109013c54a421"
+    }
+  ]
+}

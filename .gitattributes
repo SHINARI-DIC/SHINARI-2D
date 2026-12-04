@@ -1,0 +1,5 @@
+# Use consistent line endings so file hashes can be verified on every platform.
+* text=auto eol=lf
+
+# The Windows command interpreter reads this file; keep its native line endings.
+/setup.bat text eol=crlf

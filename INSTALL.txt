@@ -1,0 +1,66 @@
+SHINARI-2D インストール手順 / Installation
+==========================================
+
+日本語
+------
+
+1. このフォルダの setup.bat をダブルクリックします。
+   ZIPを開いた画面の中からは実行できません。先にZIPを右クリックして
+   「すべて展開」を選び、展開したフォルダの setup.bat を開いてください。
+
+2. 黒い画面が出ます。終わるまで閉じずに待ちます。
+   初回は、必要な部品をインターネットから取得します。64ビット版の
+   Python 3.14 が無い場合は、セットアップが導入を試みます。
+   NVIDIA製のGPUがあるPCでは、参照画像1枚と、既知の変位を与えた画像2枚を解析して、GPUの動作も確認します。
+   その間、表示がしばらく変わらないことがあります。
+   GPUを使うには、Turing世代以降のNVIDIA製GPUと、580以降のドライバーが必要です。
+
+3. SHINARI-2D のウィンドウが自動で開けば、インストールは成功です。
+   初回は同梱のサンプルが開きます。黒い画面は閉じて構いません。
+
+次回からは、デスクトップの「SHINARI-2D」ショートカット、または
+SHINARI-2D フォルダの中の Start_SHINARI-2D.bat から起動します。
+アプリ本体と説明書は、すべて SHINARI-2D フォルダの中にあります。
+
+初めて保存するときは、種類ごとに User_Analysis_Output 内のフォルダが開きます。
+別の保存先を選ぶと、次回はその場所が開きます。setup.bat を再実行しても
+User_Analysis_Output の中身は変わりません。更新時は古い User_Analysis_Output の
+中身を新しいフォルダの User_Analysis_Output へ移してください。
+古い展開先を削除する前に、その中のほかの場所にも必要なファイルが残っていないか
+確認してください。詳しくは SHINARI-2D 内の GETTING_STARTED_JA.md の更新手順を参照してください。
+
+必要な環境: 64ビット版の Windows 10 バージョン1809以降、または Windows 11。
+詳しい説明と、うまくいかないときの対処:
+SHINARI-2D フォルダの GETTING_STARTED_JA.md
+
+English
+-------
+
+1. Double-click setup.bat in this folder.
+   It cannot run from inside a ZIP. First right-click the ZIP, choose
+   "Extract All", and open setup.bat in the extracted folder.
+
+2. A black window appears. Wait until it finishes, and do not close it.
+   The first setup downloads the required components from the internet.
+   If 64-bit Python 3.14 is missing, setup tries to install it.
+   On a PC with an NVIDIA GPU, setup also checks the GPU with three images (a reference and two images of known displacement). The window can show no new output for a while.
+   GPU use requires an NVIDIA GPU of the Turing generation or later and driver 580 or later.
+
+3. When the SHINARI-2D window opens automatically, setup has succeeded.
+   The bundled sample opens on the first start. You can then close the
+   black window.
+
+Later, start SHINARI-2D from the "SHINARI-2D" desktop shortcut, or from
+Start_SHINARI-2D.bat in the SHINARI-2D folder. The application and its
+documents are all in the SHINARI-2D folder.
+
+The first time you save a file of each type, the dialog opens a folder inside
+User_Analysis_Output. If you choose a different folder, the next save of that
+type starts there. Running setup.bat again leaves User_Analysis_Output unchanged.
+When updating, move the contents of the old User_Analysis_Output to
+User_Analysis_Output in the new folder. Before deleting the old extracted
+folder, check it for files you saved elsewhere inside it. See “Update to a new
+version” in SHINARI-2D/README.md for details.
+
+Requirements: 64-bit Windows 10 version 1809 or later, or Windows 11.
+Details and troubleshooting: README.md in the SHINARI-2D folder.

@@ -1,0 +1,4 @@
+# CPU-only dependency set for installing the GPU worker without CUDA (setup_runtime.ps1 -SkipCuda).
+numpy==2.4.1
+opencv-python==4.13.0.92
+setuptools==84.1.0
