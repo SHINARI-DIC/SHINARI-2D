@@ -4,6 +4,11 @@ SHINARI-2Dは、変形前後の画像の模様を比べ、面内の変位とひ�
 
 **バージョン 1.28.6**
 
+<p align="center">
+  <img src="assets/screenshots/ja/main_results.png" width="840" alt="スペックル画像にひずみのヒートマップを重ねたSHINARI-2Dのウィンドウ"><br>
+  <sub>上面の中央を押し込まれたブロックを数式で模した合成画像（配布物には入っていません）を解析した画面です。画像に重ねたヒートマップは［Eyy（y方向縦ひずみ）］です。</sub>
+</p>
+
 ## 目次
 
 - [動作に必要な環境](#動作に必要な環境)
@@ -31,6 +36,11 @@ SHINARI-2Dは、変形前後の画像の模様を比べ、面内の変位とひ�
 3. 展開先の`setup.bat`をダブルクリックし、「セットアップ / 更新が完了しました。」または対処方法が出るまで待ちます。完了すると、SHINARI-2Dが自動で起動します。SHINARI-2Dのウィンドウが表示されたら、セットアップは成功です。
 4. 次回から、またはウィンドウが表示されなかったときは、デスクトップの「SHINARI-2D」ショートカットか、展開先の`SHINARI-2D`フォルダにある`Start_SHINARI-2D.bat`をダブルクリックします。ショートカットを作れない環境でも後者から起動できます。
 
+<p align="center">
+  <img src="assets/screenshots/ja/first_launch.png" width="720" alt="初回の起動で同梱のサンプルを開いたSHINARI-2Dのウィンドウ"><br>
+  <sub>初回の起動では、同梱のサンプルが開き、体積一定を仮定して推定した奥行き方向ひずみ［ε_zz 線形］を表示します。サンプルの変位は数式で与えたもので、測定した結果ではありません。</sub>
+</p>
+
 Pythonが見つからない場合、セットアップはWindowsのwingetで導入を試みます。失敗した場合は、[Python公式サイトのWindows向けページ](https://www.python.org/downloads/windows/)から、Python 3.14.xの「Windows installer (64-bit)」を入れ、インストーラーで**Add python.exe to PATH**を選択して`setup.bat`を再実行してください。管理されたパソコンでは管理担当者に相談してください。
 
 起動時に実行環境の不足や修復が必要な状態を検出すると、セットアップ画面が自動で開きます。上記の手順と同様に、Pythonやパッケージをダウンロードする場合があります。
@@ -49,9 +59,16 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -SkipGpuSetup
 
 セットアップがダウンロードするパッケージには、それぞれの[ライセンス条件（英語）](THIRD_PARTY_LICENSES.md)が適用されます。wingetでPythonを導入するとき、セットアップはPythonのインストーラーと入手元（ソース）の使用許諾に自動で同意します。
 
+画面の言語は［設定］→［言語 / Language］で日本語、英語、フランス語から選べます。新しい言語は再起動の後に表示されます。
+
 ## サンプルを試す
 
 初回起動時は同梱の`samples/SHINARI-Logo-2D.dicproj`が開きます。表示する変位・ひずみ、フレーム、色の範囲を変え、画像上の点を右クリックして時系列グラフを見てください。［ヘルプ］タブに画面操作と各設定の説明があります。
+
+<p align="center">
+  <img src="assets/screenshots/ja/help_manual.png" width="720" alt="内蔵マニュアルのウィンドウ"><br>
+  <sub>［ヘルプ］タブから開いた内蔵マニュアルです。</sub>
+</p>
 
 サンプルの変位は数式で与えたもので、画像から測定した結果ではありません。操作練習に使えますが、測定精度の根拠にはなりません。詳しくは[サンプルの説明](samples/README.md)をご覧ください。
 
@@ -65,6 +82,67 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -SkipGpuSetup
 2. 最初は短いフレーム範囲と小さな解析領域を選び、参照画像、探索範囲、サブセット（模様を比較する小領域）の大きさを確認します。操作方法は［ヘルプ］タブで確かめられます。
 3. 少量を解析して、変位の向きと単位、画像と結果の位置関係、欠けた測定点がないかを確認します。
 4. 結果画面で各フレームの分布と点の時系列を見て、必要な図や数値を書き出します。保存したプロジェクトは、設定と結果をあとで見直すために使えます。
+
+解析の操作は次の①〜④です。下の図は、同梱の合成画像（`samples/SHINARI-Logo-2D.tif`）で②を行った画面です。続く結果の図は、配布物に入っていない別の合成画像を解析した画面です。
+
+- ①［入力］タブで動画、TIFF、画像フォルダのいずれかを開きます。フレームの範囲と［スケール mm/px:］も同じタブで設定します。
+- ②［入力］タブのいちばん下にある［ROI 有効化］をONにして［矩形選択］を押し、画像上で測る範囲をドラッグで囲みます。
+- ③［解析設定］タブで［サブセット:］（照合する正方形の領域の幅、px）、［グリッド間隔:］（測定点の間隔）、［探索範囲:］（対応する位置を探す広さ）を確かめます。
+- ④［実行］タブの［解析開始］を押します。書き出しのボタンも同じタブにあります。
+
+<p align="center">
+  <img src="assets/screenshots/common/step_region.png" width="380" alt="測る範囲を矩形で囲んだスペックル画像"><br>
+  <sub>②で、同梱の合成画像の上に測る範囲を矩形で囲んだところです。</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/ja/results_view.png" width="800" alt="ヒートマップとフレームのスライダー、再生ボタン、表示の設定"><br>
+  <sub>結果の画面です。フレームを再生し、［フィールド:］で表示する量を、［カラーバー:］で色の範囲を選びます。</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/common/playback.gif" width="380" alt="フレームごとに変わるひずみのヒートマップのアニメーション"><br><sub>全フレームを順に再生したところです。</sub></td>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/common/exported_image.png" width="380" alt="ヒートマップとカラーバーが入った書き出し画像"><br><sub>［静止画エクスポート］で書き出した画像です。カラーバーの見出しの measure=engineering は［工学ひずみ］のことです。</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/screenshots/ja/time_series.png" width="840" alt="ひずみのヒートマップ上の3つの測定点の印と、手前に重ねた点ごとの曲線が並ぶ［サブセット時系列］のウィンドウ"><br>
+  <sub>結果の画像上の点を右クリックすると、いちばん近い測定点の値のフレームごとの変化が［サブセット時系列］のウィンドウに出ます。Ctrl+右クリックで点を追加できます。選んだ測定点には画像上に印が付き、2点以上のときは各点の印がその点の曲線と同じ色になります。</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_exx.png" width="216" alt="Exx（x方向縦ひずみ）"><br><sub>Exx（x方向縦ひずみ）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_eyy.png" width="216" alt="Eyy（y方向縦ひずみ）"><br><sub>Eyy（y方向縦ひずみ）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_exy.png" width="216" alt="Exy（せん断ひずみ）"><br><sub>Exy（せん断ひずみ）</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_e1.png" width="216" alt="ε1（最大主ひずみ）"><br><sub>ε1（最大主ひずみ）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_e2.png" width="216" alt="ε2（最小主ひずみ）"><br><sub>ε2（最小主ひずみ）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_theta.png" width="216" alt="θ_p（主軸の角度）"><br><sub>θ_p（主軸の角度。ひずみが小さい所ではまだらになります）</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_corr.png" width="216" alt="相関（模様の一致度）"><br><sub>相関（模様の一致度。色の範囲は0.93〜1）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_u.png" width="216" alt="U（x方向変位）"><br><sub>U（x方向変位）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_v.png" width="216" alt="V（y方向変位）"><br><sub>V（y方向変位）</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><sub>［フィールド:］の主な量です。色の範囲は図ごとに違います。研究モードの［非圧縮仮定モード］がONのとき（同梱のサンプルはON）は、体積一定を仮定して推定した奥行き方向ひずみε_zzが加わります。［計算式:］が［線形近似］のときはγ_eq（等価せん断ひずみ）も加わります。</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_heatmap.png" width="216" alt="ヒートマップ"><br><sub>ヒートマップ</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_centers.png" width="216" alt="サブセット中心（追跡位置）"><br><sub>サブセット中心（追跡位置）</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_vectors.png" width="216" alt="変位ベクトル"><br><sub>変位ベクトル</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><sub>［表示:］で選べる表示の例です（画像の一部を拡大）。</sub></td>
+  </tr>
+</table>
 
 別のPCへ持ち出すときは、プロジェクト（`.dicproj`）と元の動画・画像列の両方を保管してください。プロジェクトには参照画像と解析結果が入りますが、元の画像列全体は入りません。移動後に元画像が見つからなくても、読み込みのあとに出るダイアログで［結果のみ表示］を押すと、保存した結果を表示・再生できます。元画像をまた使うには、［元画像の場所を選ぶ…］で移動先のフォルダ（動画・複数ページTIFFならファイル）を指定し、上書き保存すると次回から新しい場所を使えます。
 
@@ -80,9 +158,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -SkipGpuSetup
 
 ［最適化］のサブセット比較は、解析用にIC-GNを選んでいても、ガウス補間で照合できた点の割合から大きさを提案します。この推奨だけでは、一次と二次の形状関数のどちらが正確かは分かりません。推奨サイズは自動で解析設定に反映されません。
 
+<p align="center">
+  <img src="assets/screenshots/ja/optimization.png" width="720" alt="サブセットの大きさを比べたグラフ"><br>
+  <sub>［最適化］タブの［サブセットサイズの比較］の画面です。</sub>
+</p>
+
 等間隔格子で［変位正則化］を使うときは、［90%保持波長 [px]:］に画像上の波長を入力します。例えば50 pxなら、格子軸に沿った周期50 pxの正弦状の変位は、格子の内部で正則化前の振幅の90%を保ちます。細かな変形を残したいときは短い波長を選びます。最短波長からさらに1段下げると［全波長で90%以上］になり、正則化の重みは0になります。旧プロジェクトやプリセットの正則化係数は、読み込み時に対応する波長で表示されます。
 
-画像処理だけを使う場合は、展開先の`SHINARI-2D`フォルダにある`Start_Preprocess.bat`を起動します。TIFF連番画像の一括処理は画面の［一括処理…］から行えます。動画や複数ページTIFFも一括処理するときは、同じ`SHINARI-2D`フォルダでPowerShellを開き、次のコマンドで使い方を表示します。
+<p align="center">
+  <img src="assets/screenshots/ja/image_processing.png" width="720" alt="原画と処理後の画像を並べた画像処理のウィンドウ"><br>
+  <sub>［画像処理］タブの［画像処理画面を起動…］で開く画像処理の画面です。［原画］と［処理後］を見比べながら処理を組み立てます。</sub>
+</p>
+
+画像処理だけを使う場合は、展開先の`SHINARI-2D`フォルダにある`Start_Preprocess.bat`を起動します。TIFF連番画像の一括処理は、画面のツールバーの［一括処理］から行えます。動画や複数ページTIFFも一括処理するときは、同じ`SHINARI-2D`フォルダでPowerShellを開き、次のコマンドで使い方を表示します。
 
 ```powershell
 & "$env:LOCALAPPDATA\SHINARI-2D\venv\Scripts\python.exe" .\scripts\preprocess_batch.py --help
@@ -92,7 +180,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\setup.ps1 -SkipGpuSetup
 
 `--tiff-folder`は、`--inputs`の系列ごとに1フレーム1ファイルのTIFFを書き出します。`--frame-start`と`--frame-end`は、書き出すフレームを1始まりの番号で絞ります（終了の0は末尾）。`--bg-path`は［光学濃度（OD）］または［I0 補正］の背景の画像かフォルダを置き換え、`--bg-start`、`--bg-end`、`--bg-step`は［光学濃度（OD）］の背景フォルダから使う画像を選びます。
 
-AVIには再生速度（`--fps`）と、設定ファイル内で有効な［表示輝度範囲の測定］が必要で、どちらかが欠けるとコマンドは処理前に止まります。画面の［一括処理…］は、ダイアログで別の設定を読み込まない限り、画像処理の画面の現在の設定を使います。［8-bit AVI（確認用）］をONにしていて、その設定に有効な［表示輝度範囲の測定］がない場合は、［一括処理…］も処理前に止まります。
+AVIには再生速度（`--fps`）と、設定ファイル内で有効な［表示輝度範囲の測定］が必要で、どちらかが欠けるとコマンドは処理前に止まります。画面の［一括処理］は、ダイアログで別の設定を読み込まない限り、画像処理の画面の現在の設定を使います。［8-bit AVI（確認用）］をONにしていて、その設定に有効な［表示輝度範囲の測定］がない場合は、［一括処理］も処理前に止まります。
 
 ## 検証結果を読む
 

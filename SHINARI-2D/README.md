@@ -12,6 +12,11 @@ SHINARI-2D is an open-source Windows application for two-dimensional digital ima
 
 **Version 1.28.6**
 
+<p align="center">
+  <img src="assets/screenshots/en/main_results.png" width="840" alt="SHINARI-2D window showing a strain heatmap over a speckle image with settings on the left"><br>
+  <sub>Analysis of synthetic images of a block pressed down at the center of its top face, generated from a formula and not included with SHINARI-2D. The heatmap over the image shows <b>Eyy</b> (normal strain in y).</sub>
+</p>
+
 ## Contents
 
 - [Install and try it](#install-and-try-it)
@@ -29,6 +34,15 @@ You need 64-bit Windows 10 version 1809 or later, or Windows 11, and standard x6
 1. Normally, get the Portable ZIP (the distribution ZIP you extract and run) from [Releases](https://github.com/SHINARI-DIC/SHINARI-2D/releases). The Portable filename for this version is `SHINARI-2D-v1.28.6-Windows-Portable.zip`. A source ZIP from **Code → Download ZIP** reflects the repository at that time and may differ from the released version. Extract the whole ZIP into a writable folder; do not run it from File Explorer's compressed-folder view. In the extracted folder, `setup.bat` is the only file you open; a short installation note is beside it, and the `SHINARI-2D` folder holds the application and this guide.
 2. Double-click `setup.bat` in the extracted folder. First-time setup needs internet access. If x64 Python 3.14 is missing, setup tries to install it with winget. If that fails, open the [Windows page of python.org](https://www.python.org/downloads/windows/), choose the Python 3.14.x "Windows installer (64-bit)", select **Add python.exe to PATH** in the installer, then run setup again.
 3. When setup finishes, it starts SHINARI-2D; when the SHINARI-2D window appears, setup has succeeded. The bundled sample opens on first launch. Later, or if the window does not appear, start from the desktop shortcut or `Start_SHINARI-2D.bat` in the `SHINARI-2D` folder.
+
+<p align="center">
+  <img src="assets/screenshots/en/first_launch.png" width="720" alt="SHINARI-2D window with the bundled sample open on first launch"><br>
+  <sub>On first launch, SHINARI-2D opens the bundled sample and shows <b>ε_zz (linear)</b>, the out-of-plane strain estimated by assuming constant volume. The sample's displacement is defined by a formula, not measured.</sub>
+</p>
+
+SHINARI-2D starts in Japanese; the screenshots in this guide show the English interface. To switch, choose **設定 (Settings) → 言語 / Language → English** (or **Français**), then **はい** (Yes) when asked whether to restart now. If you choose **いいえ** (No), the new language appears at the next start.
+
+If SHINARI-2D asks you to choose **標準解析** or **研究モード** before you can switch, choose **標準解析** (Standard Mode). The sample opens only on first launch, so it does not reopen after the restart; to open it again, choose **File → Load project (.dicproj)…** and select the project in `samples`.
 
 If the launcher finds that the environment is missing or needs repair, it opens setup automatically. Setup may download Python and packages as described above.
 
@@ -61,6 +75,67 @@ Most setup messages are in Japanese; step headings and messages for common failu
 
 In **Standard Mode** (the default), you choose a reference image and, optionally, a region to measure. A new custom reference averages the first 10 images, or all available images when there are fewer than 10; saved and manually selected ranges are retained. SHINARI-2D then matches local image patterns, estimates subpixel displacement, calculates several strain measures, and lets you review the results, save the project, and export them. Keep raw and corrected results separate when judging the effects of processing. A high correlation value alone does not prove that displacement or strain is accurate.
 
+To analyze images, follow these steps. The screenshot below shows step 2 on the bundled synthetic images (`samples/SHINARI-Logo-2D.tif`); the results screenshots that follow show other synthetic images that are not included with SHINARI-2D.
+
+1. Open a video, a TIFF file, or an image folder on the **Input** tab. The same tab sets the frame range and **Scale mm/px:**.
+2. At the bottom of the **Input** tab, turn on **Enable ROI**, click **Pick rectangle**, and drag over the region to measure on the image.
+3. Check **Subset:** (width in px of the square patch that is matched), **Step size:** (spacing between measurement points), and **Search range:** (how far each patch is searched for its match) on the **Analysis** tab.
+4. Click **Start analysis** on the **Run** tab. The export buttons are on the same tab.
+
+<p align="center">
+  <img src="assets/screenshots/common/step_region.png" width="380" alt="Speckle image with a rectangle drawn around the region to measure"><br>
+  <sub>Step 2: a rectangle drawn around the region to measure on the bundled synthetic images.</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshots/en/results_view.png" width="787" alt="Heatmap with the frame slider, playback buttons, and display controls"><br>
+  <sub>Results: play the frames, choose the quantity in <b>Field:</b>, and set the color range in <b>Colorbar:</b>.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/common/playback.gif" width="380" alt="Animation of the strain heatmap changing from frame to frame"><br><sub>Playback through the frames.</sub></td>
+    <td width="50%" align="center" valign="top"><img src="assets/screenshots/common/exported_image.png" width="380" alt="Exported image with the heatmap and its colorbar"><br><sub>Image written by <b>Export image</b>. In the colorbar title, measure=engineering means <b>Small strain</b>.</sub></td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="assets/screenshots/en/time_series.png" width="840" alt="Three measurement points marked on the strain heatmap, with the Subset time series window in front showing one curve for each point"><br>
+  <sub>Right-click a point on the image in the results to open the <b>Subset time series</b> window, which plots the values at the nearest measurement point over the frames. Ctrl+right-click adds more points. Each chosen measurement point is marked on the image; with two or more points, each mark has the color of its curve.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_exx.png" width="216" alt="Exx (normal strain in x)"><br><sub>Exx (normal strain in x)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_eyy.png" width="216" alt="Eyy (normal strain in y)"><br><sub>Eyy (normal strain in y)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_exy.png" width="216" alt="Exy (shear strain)"><br><sub>Exy (shear strain)</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_e1.png" width="216" alt="ε1 (maximum principal strain)"><br><sub>ε1 (maximum principal strain)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_e2.png" width="216" alt="ε2 (minimum principal strain)"><br><sub>ε2 (minimum principal strain)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_theta.png" width="216" alt="θ_p (principal-axis angle)"><br><sub>θ_p (principal-axis angle; noisy where the strain is small)</sub></td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_corr.png" width="216" alt="Correlation (pattern similarity)"><br><sub>Correlation (pattern similarity; colors span 0.93 to 1)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_u.png" width="216" alt="U (displacement in x)"><br><sub>U (displacement in x)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/field_v.png" width="216" alt="V (displacement in y)"><br><sub>V (displacement in y)</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><sub>Main quantities in <b>Field:</b>; each panel has its own color range. When <b>Incompressibility mode</b> in Lab Mode is on (it is on in the bundled sample), ε_zz, the out-of-plane strain estimated by assuming constant volume, is added. With <b>Formula:</b> set to <b>Linear approximation</b>, γ_eq (equivalent shear strain) is also added.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_heatmap.png" width="216" alt="Heatmap"><br><sub>Heatmap</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_centers.png" width="216" alt="Subset center (tracked position)"><br><sub>Subset center (tracked position)</sub></td>
+    <td width="33%" align="center" valign="top"><img src="assets/screenshots/common/mode_vectors.png" width="216" alt="Displacement vector"><br><sub>Displacement vector</sub></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><sub>Examples of the display modes in <b>Display:</b> (part of the image, enlarged).</sub></td>
+  </tr>
+</table>
+
 Standard Mode keeps the selected reference image fixed. Each point starts the next match from its previous solution (**Incremental initial guess**). With **Replace outliers only**, Standard Mode can fill flagged points when enough neighboring displacements are available; a filled value is an estimate, not a new image measurement. Raw results stay unchanged.
 
 When moving to another PC, keep both the project (`.dicproj`) and the original video or image sequence. The project contains the reference image and measured results, but does not store every source frame. If the source images are not found after the move, press **Show results only** in the dialog that follows loading to show and play the saved results. To use the source images again, click **Locate source images…**, choose the moved folder (or the video or multi-page TIFF file), and save the project to remember the new location.
@@ -73,9 +148,19 @@ When a result frame still needs correction or strain conversion, the application
 
 The **Optimization** tab compares subset sizes by the share of points with usable matches. The comparison uses Gaussian peak fitting, even when you have selected IC-GN for analysis. The share is not a measure of accuracy and cannot tell you which shape function best recovers displacement or strain. The suggested size is not applied automatically. The built-in Help explains the comparison.
 
+<p align="center">
+  <img src="assets/screenshots/en/optimization.png" width="720" alt="Chart comparing subset sizes"><br>
+  <sub><b>Subset comparison</b> window from the <b>Optimization</b> tab.</sub>
+</p>
+
 When you enable **Regularize displacement** on a uniform grid, enter the **90% wavelength [px]** in image pixels. For example, at 50 px, a sinusoidal displacement with a 50 px period along a grid axis retains 90% of its amplitude after regularization in the grid interior. Choose a shorter wavelength to preserve finer deformation. Stepping down once from the shortest wavelength selects **All ≥90%** and sets the regularization weight to zero. When you open an older project or preset, the application displays the wavelength corresponding to its saved regularization coefficient.
 
-`Start_Preprocess.bat` in the `SHINARI-2D` folder opens image processing without the analysis window. **Batch…** applies a pipeline to multiple folders of numbered TIFF images. The command-line tool also accepts video and multi-page TIFF input. In PowerShell, from the `SHINARI-2D` folder:
+<p align="center">
+  <img src="assets/screenshots/en/image_processing.png" width="720" alt="Image processing window with the original and processed images side by side"><br>
+  <sub>Image processing window, opened with <b>Open image processing window…</b> on the <b>Image processing</b> tab: compare <b>Original</b> and <b>Processed</b> while building the processing steps.</sub>
+</p>
+
+`Start_Preprocess.bat` in the `SHINARI-2D` folder opens image processing without the analysis window. **Batch** on its toolbar applies a pipeline to multiple folders of numbered TIFF images. The command-line tool also accepts video and multi-page TIFF input. In PowerShell, from the `SHINARI-2D` folder:
 
 ```powershell
 & "$env:LOCALAPPDATA\SHINARI-2D\venv\Scripts\python.exe" .\scripts\preprocess_batch.py --help
@@ -85,9 +170,14 @@ Use `--preset` to pass a pipeline saved in the image processing window. The tool
 
 `--tiff-folder` writes one TIFF file per frame for each `--inputs` sequence. `--frame-start` and `--frame-end` limit the exported frames (1-based; an end of 0 means the last frame). `--bg-path` replaces the background image or folder of the **Optical density (OD)** or **Flat-field correction (I/I0)** step, and `--bg-start`, `--bg-end`, and `--bg-step` choose the images used from an **Optical density (OD)** background folder.
 
-An AVI requires a playback rate (`--fps`) and an enabled **Display range** step in the pipeline; if either is missing, the command stops before processing. The **Batch…** dialog applies the image processing window's current pipeline unless you load other settings in the dialog. When **8-bit AVI (for review)** is turned on there and that pipeline has no enabled **Display range** step, the dialog also stops before processing.
+An AVI requires a playback rate (`--fps`) and an enabled **Display range** step in the pipeline; if either is missing, the command stops before processing. The **Batch** dialog applies the image processing window's current pipeline unless you load other settings in the dialog. When **8-bit AVI (for review)** is turned on there and that pipeline has no enabled **Display range** step, the dialog also stops before processing.
 
 Select **Settings → Analysis mode → Lab Mode** to access experimental methods; see the built-in Help before using them for measurements.
+
+<p align="center">
+  <img src="assets/screenshots/en/help_manual.png" width="720" alt="Built-in manual window"><br>
+  <sub>Built-in manual opened from the <b>Help</b> tab.</sub>
+</p>
 
 ## Measurement evidence and limits
 
@@ -121,7 +211,7 @@ The destination may contain a `.shinari-output-transaction-<ID>` folder with sta
 2. Extract the new ZIP into a different folder.
 3. Run `setup.bat` there.
 
-Preferences are stored in `config` inside each extracted copy's `SHINARI-2D` folder, so the new folder starts with the default settings and opens the sample on first launch.
+Preferences are stored in `config` inside each extracted copy's `SHINARI-2D` folder, so the new folder starts with the default settings, including the Japanese interface, and opens the sample on first launch.
 
 Before deleting the old folder, move the contents of its `User_Analysis_Output` to `User_Analysis_Output` in the new folder. Also check its `SHINARI-2D` folder, including `output` and `presets`, for saved projects, images, and exports, and copy anything you need.
 
