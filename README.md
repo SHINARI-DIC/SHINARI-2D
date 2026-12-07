@@ -1,6 +1,11 @@
 # SHINARI-2D
 
 <p align="center">
+  <a href="https://github.com/SHINARI-DIC/SHINARI-2D/releases/download/v1.28.6/SHINARI-2D-v1.28.6-Windows-Portable.zip"><img src="SHINARI-2D/assets/screenshots/common/download_windows.png" width="320" alt="Download SHINARI-2D for Windows (Portable ZIP)"></a><br>
+  <sub>Version 1.28.6 for 64-bit Windows 10 (version 1809 or later) or Windows 11 · <a href="#install">Install steps</a> · <a href="https://github.com/SHINARI-DIC/SHINARI-2D/releases/tag/v1.28.6">Release notes and SHA-256</a></sub>
+</p>
+
+<p align="center">
   <img src="SHINARI-2D/assets/screenshots/common/banner.png" width="840" alt="SHINARI-2D logo and name beside the analysis window with a strain heatmap of synthetic images">
 </p>
 
@@ -27,7 +32,7 @@ More screenshots are in the [user guide](SHINARI-2D/README.md) and the [導入�
 
 ## Install
 
-1. Get the Portable ZIP from [Releases](https://github.com/SHINARI-DIC/SHINARI-2D/releases) and extract the whole ZIP into a writable folder.
+1. Download the Portable ZIP with the button above, or get `SHINARI-2D-v1.28.6-Windows-Portable.zip` from [Releases](https://github.com/SHINARI-DIC/SHINARI-2D/releases). Extract the whole ZIP into a writable folder.
 2. Double-click `setup.bat` in the extracted folder and wait for it to finish. First-time setup needs internet access.
 3. When the SHINARI-2D window opens automatically, setup has succeeded.
 

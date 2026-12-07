@@ -1,8 +1,8 @@
 {
-  "source_commit": "132227a63088328ec9bd1edb84f0d6919828e94f",
-  "exporter_sha256": "53e2e6255269f7bf2c614eee4955ce3db39e8b3568333c24d79f0be0c5d74c40",
-  "generated_at_utc": "2026-12-06T01:12:30.903795+00:00",
-  "file_count": 702,
+  "source_commit": "0881463fe81755650fe5a320722fcb9bb16f03ec",
+  "exporter_sha256": "510083be35c78be3c0af40bd6a361c814aa030ca9c6218479f86c2256a2bc139",
+  "generated_at_utc": "2026-12-07T09:45:43.235768+00:00",
+  "file_count": 703,
   "files": [
     {
       "path": ".gitattributes",
@@ -103,6 +103,11 @@
       "path": "assets/screenshots/common/banner.png",
       "sha256": "5059364c188272cfffd08874b22d128925ed770f38c6050a9db6a03d9f7fd369",
       "bytes": 491964
+    },
+    {
+      "path": "assets/screenshots/common/download_windows.png",
+      "sha256": "e377b508b7a1df7e3f35dcbbe2d0920624e5897fad67fe27507fec194b0fa2ea",
+      "bytes": 12978
     },
     {
       "path": "assets/screenshots/common/exported_image.png",
@@ -471,7 +476,7 @@
     },
     {
       "path": "SOURCE_COMMIT",
-      "sha256": "7ae78f0965ab15760a36b4f401ae536389da1c5f190935f2b1bbdfbbca9d1b83",
+      "sha256": "3206cb27e561cb719b671415efd8907a349c873bdb500a370c2969f49dec4141",
       "bytes": 41
     },
     {
